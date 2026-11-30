@@ -36,6 +36,9 @@ Add a card for the new project in the **Portfolio** section of `index.html` with
 ### D. Keep internal files off the site
 Notes, agent files, drafts and scripts that aren't meant for visitors go in the `exclude` list in `_config.yml` (GitHub Pages' Jekyll pass then doesn't publish them). Claims on a page must match what shipped: label lab work as lab work.
 
+### E. Keep `llms.txt` in step
+`llms.txt` and `llms-full.txt` are hand-written mirrors of the pages for AI agents. In the same change that adds a page or changes a fact on one, update its entry in `llms.txt` and its text in `llms-full.txt`.
+
 ---
 
 ## 2. Design System & Tech Standards

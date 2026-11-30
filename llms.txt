@@ -1,0 +1,57 @@
+# BlankFrame Technologies
+
+> AI software and edge hardware, built and tested in Bangladesh.
+
+BlankFrame Technologies builds infrastructure that reduces human cognitive load: AI-assisted software, embedded hardware, and ambient intelligence that disappears into everyday life. The work sits in three layers: intelligent software (agentic workflows and AI-assisted tools), embedded systems (sensors, controllers and edge devices), and ambient intelligence (devices and services that coordinate in the background). The site lists products in beta, live tools and lab work; each entry below gives the status the site states for it. The full text of the home page and every project page is in https://www.blankframe.tech/llms-full.txt.
+
+## Services
+
+- [Websites in 7 days](https://www.blankframe.tech/web/): Websites for shops, clinics, workshops and new businesses in Bangladesh: up to 5 pages in Bangla and English, WhatsApp, call and Messenger buttons, Google Business Profile set up, an enquiry form, live on your domain in 7 days. ৳15,000 one-time build; optional care ৳2,000/month. Branding (logo, style guide, templates, promo posters) quoted in writing on request.
+
+## Products and tools
+
+- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Android beta.
+- [Install ThrottleIQ](https://www.blankframe.tech/throttle-iq/install/): How to ask to join ThrottleIQ's private Android and iPhone testing.
+- [MacBook Pre-Purchase Checker](https://www.blankframe.tech/mac-check/): Field inspection guide, hardware testers, model benchmarks and a cash negotiation calculator for buying used MacBooks in Bangladesh. Live tool.
+- [Bijoy to Unicode](https://www.blankframe.tech/tools/bijoy-to-unicode/): Converts Bijoy (SutonnyMJ) Word files to Unicode Bangla in the browser; files are never uploaded. Live tool.
+- [Taka Note Check](https://www.blankframe.tech/tools/taka-check/): Feel-tilt-hold checklist for spotting fake new-series ৳1000, ৳100, ৳50 and ৳20 notes, from Bangladesh Bank's guide. English and Bangla. Live tool.
+- [TRACON](https://www.blankframe.tech/tracon/): Local, read-only radar for Claude Code and Antigravity sessions on a Mac; flags sessions waiting on you and two sessions editing the same file. Beta, macOS.
+- [PoreDekho VTO](https://www.blankframe.tech/poredekho-vto/): Phone-camera try-on for earrings and necklaces in the browser, for Bangladeshi online jewellery sellers. Free pilot.
+- [ReserveMyTokens](https://www.blankframe.tech/reserve-my-tokens/): A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. Concept.
+
+## Research
+
+- [r1_Fuel](https://www.blankframe.tech/research/r1_Fuel/): Open research on Bangladesh's 21 September 2026 Tk 20/litre fuel hike: a sourced impact analysis, costed study designs and a 3,883-article discourse corpus. Seeking collaborators.
+- [r1_Fuel: the analysis](https://www.blankframe.tech/research/r1_Fuel/findings/): The sourced impact analysis: inflation, fares, the Boro irrigation shock, RMG and LDC graduation, the power loop and the pay-scale wedge.
+- [r1_Fuel: research plan](https://www.blankframe.tech/research/r1_Fuel/proposal/): Open research questions and six costed study designs.
+- [r1_Fuel: data and method](https://www.blankframe.tech/research/r1_Fuel/data/): What has been built, including the news corpus, the discourse pipeline and what doesn't work yet.
+- [r1_Fuel: status](https://www.blankframe.tech/research/r1_Fuel/status/): What is done, what is blocked, and a public changelog including corrections.
+- [r1_Fuel: collaborate](https://www.blankframe.tech/research/r1_Fuel/collaborate/): Six open roles, what each one owns, and what is already built.
+
+## Experiments
+
+- [The lab](https://www.blankframe.tech/experiments/): Early work that hasn't earned a spot with the products yet; new ideas start here.
+- [FretGPS](https://www.blankframe.tech/fret-gps/): A positioning system for the guitar fretboard: which string and fret every note came from, bends and mutes, as a live fret map. Idea stage; the phone-only experiment is built and measured.
+- [Indriyo](https://www.blankframe.tech/indriyo/): Rear blind-spot and closing-vehicle warnings for motorcyclists from a tail camera. Archived lab project: a lab benchmark, not shipped.
+- [ITL_Reserver](https://www.blankframe.tech/itl-reserver/): Agentic coordination for the Intelligent Labs network. Concept, coming soon.
+- [Protiti](https://www.blankframe.tech/brand/protiti/): Research prototype evidence vault for women facing online harassment in Bangladesh (DKC Fellowship 2026). Not for real use; this page describes its design.
+- [FlowTrace](https://github.com/the-abraar/FlowTrace): Local positioning and agentic analytics for physical venues, from passive BLE tracking. Experiment; source on GitHub.
+
+## From collaborators
+
+- [Terracotta Tales](https://www.blankframe.tech/shifa/terracotta-tales/): Terracotta craft micro-enterprise founded by Farzana Reza Shifa to self-fund her university education.
+- [Field Research & Ethnography](https://www.blankframe.tech/shifa/research/): Field study by Farzana Reza Shifa on migratory beekeepers and litchi honey value chains in Panchagarh.
+
+## Contact
+
+- [Email](mailto:hello@blankframe.tech): hello@blankframe.tech, for work enquiries and corrections.
+- [Newsletter](https://blankframe.substack.com/subscribe): Build notes on Substack: new products and how they're built. Four emails a month at most.
+- [GitHub](https://github.com/blankframe-tech): The blankframe-tech organisation.
+- [LinkedIn](https://www.linkedin.com/in/abraar3/): Linked from the site footer.
+
+## Optional
+
+- [For agents](https://www.blankframe.tech/agents/): How to read this site as text.
+- [Brand](https://www.blankframe.tech/brand/): Logo, colour, type and the design tokens shared by BlankFrame products, as CSS, Tailwind and Flutter.
+- [Privacy](https://www.blankframe.tech/privacy/): What the site collects: cookie-free page counts with GoatCounter, and nothing from the tools.
+- [Now](https://www.blankframe.tech/now/): What is happening at BlankFrame this month.
