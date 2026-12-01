@@ -65,16 +65,41 @@
   .foot{ display:flex; flex-wrap:wrap; gap: 8px 24px; justify-content:space-between; }
 
 
-  /* Intro film: timed title cards over the stage. Skipped for reduced motion and no-JS. */
-  .film{ position:fixed; inset:0; z-index:5; display:flex; align-items:center; justify-content:center; padding:24px; text-align:center; background:rgba(0,0,0,.35); transition:opacity .9s var(--bf-ease); }
-  .film.done{ opacity:0; pointer-events:none; }
-  .film p{ margin:0; max-width:18ch; font:700 clamp(2.2rem,7vw,5.4rem)/1.05 var(--bf-font-display); letter-spacing:-.03em; opacity:0; transform:translateY(12px); transition:opacity .9s var(--bf-ease), transform 1.2s var(--bf-ease); }
-  .film p.on{ opacity:1; transform:none; }
-  .film p em{ font:italic 400 1.06em var(--bf-font-serif); letter-spacing:0; color:var(--accent); }
-  .film button{ position:absolute; right:20px; bottom:20px; background:none; border:1px solid var(--line); color:var(--muted); font:500 .85rem var(--bf-font-body); padding:8px 16px; border-radius:999px; cursor:pointer; }
-  .film button:hover{ color:var(--ink); border-color:var(--faint); }
-  .film button:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
-  .film[hidden]{ display:none; }
+  /* Intro film: silent video + DOM captions + CSS viewfinder. Hidden unless JS starts it; skipped for reduced motion. */
+  .reel{ position:fixed; inset:0; z-index:5; background:#000; overflow:hidden; color:#fff; transition:opacity .9s var(--bf-ease), background .05s; }
+  .reel[hidden]{ display:none; }
+  .reel.out{ opacity:0; pointer-events:none; }
+  .reel video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .reel.white{ background:#fff; color:#0E0E10; }
+  .reel.white video{ visibility:hidden; }
+  .reel .brand{ position:absolute; top:28px; left:max(16px, calc((100% - 1140px) / 2)); z-index:2; }
+  .reel .brand-mark{ border-color:currentColor; }
+  .vf{ position:absolute; inset:clamp(18px, 5vmin, 48px); pointer-events:none; }
+  .vf i{ position:absolute; width:clamp(22px, 6vmin, 56px); height:clamp(22px, 6vmin, 56px); border:0 solid rgba(255,255,255,.9); opacity:0; }
+  .vf i:nth-child(1){ top:0; left:0; border-top-width:2px; border-left-width:2px; }
+  .vf i:nth-child(2){ top:0; right:0; border-top-width:2px; border-right-width:2px; }
+  .vf i:nth-child(3){ bottom:0; left:0; border-bottom-width:2px; border-left-width:2px; }
+  .vf i:nth-child(4){ bottom:0; right:0; border-bottom-width:2px; border-right-width:2px; }
+  .reel.on .vf i{ animation: draw 1.4s var(--bf-ease) forwards; }
+  .reel.on .vf i:nth-child(2){ animation-delay:.15s } .reel.on .vf i:nth-child(3){ animation-delay:.3s } .reel.on .vf i:nth-child(4){ animation-delay:.45s }
+  .reel.white .vf{ display:none; }
+  @keyframes draw{ from{ opacity:0; transform:scale(1.8) } to{ opacity:1; transform:none } }
+  .card, .sub{ position:absolute; margin:0; }
+  .card{ inset:0; display:flex; align-items:center; justify-content:center; padding:8vmin; text-align:center; font:700 clamp(2rem, 6.5vw, 5rem)/1.05 var(--bf-font-display); letter-spacing:-.03em; }
+  .sub{ left:50%; bottom:clamp(40px, 11vh, 110px); transform:translateX(-50%); width:max-content; max-width:min(90vw, 34ch); padding:.45em .9em; background:rgba(0,0,0,.62); text-align:center; font:400 clamp(1.05rem, 2.2vw, 1.6rem)/1.35 var(--bf-font-body); }
+  .reel [hidden]{ display:none; }
+  .end{ position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:20px; padding:8vmin; text-align:center; animation: rise .9s var(--bf-ease) both; }
+  .end h2{ margin:0; font:700 clamp(2.2rem, 7vw, 5.4rem)/1.04 var(--bf-font-display); letter-spacing:-.035em; }
+  .end h2 em{ display:block; font:italic 400 1.06em var(--bf-font-serif); letter-spacing:0; color:#2563EB; }
+  .end button{ background:none; border:0; padding:6px 2px; font:500 1rem var(--bf-font-body); color:inherit; cursor:pointer; text-decoration:underline; text-underline-offset:5px; }
+  .end button.quiet{ color:#52525B; font-size:.85rem; text-decoration:none; }
+  .reel .skip{ position:absolute; top:20px; left:50%; transform:translateX(-50%); background:none; border:1px solid rgba(255,255,255,.35); color:rgba(255,255,255,.8); font:500 .85rem var(--bf-font-body); padding:8px 16px; border-radius:999px; cursor:pointer; }
+  .reel.white .skip{ display:none; }
+  .reel button:focus-visible{ outline:2px solid #60A5FA; outline-offset:3px; }
+  .sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .linkbtn{ background:none; border:0; padding:0; font:inherit; color:inherit; cursor:pointer; text-decoration:underline; text-decoration-color:var(--faint); text-underline-offset:4px; }
+  .linkbtn:hover{ color:var(--accent); }
+  .linkbtn[hidden]{ display:none; }
   main, footer{ transition:opacity .9s var(--bf-ease); }
   .playing main, .playing footer{ opacity:0; }
 
@@ -90,9 +115,19 @@
   <div class="wrap"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>BlankFrame</a></div>
 </header>
 
-<div class="film" id="film" role="region" aria-label="Intro film" hidden>
-  <p id="film-line"></p>
-  <button type="button" id="film-skip">Skip</button>
+<div class="reel" id="reel" role="region" aria-label="Intro film" hidden>
+  <video id="reel-video" muted playsinline preload="auto" aria-hidden="true" src="/intro/reel.mp4"></video>
+  <a class="brand" href="/" aria-hidden="true" tabindex="-1"><span class="brand-mark"></span>BlankFrame</a>
+  <div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <p class="card" id="reel-card" aria-hidden="true" hidden></p>
+  <p class="sub" id="reel-sub" aria-hidden="true" hidden></p>
+  <div class="end" id="reel-end" hidden>
+    <h2>We build the frame. <em>You create what matters.</em></h2>
+    <button type="button" id="reel-enter">blankframe.tech</button>
+    <button type="button" class="quiet" id="reel-again">Replay</button>
+  </div>
+  <button type="button" class="skip" id="reel-skip">Skip</button>
+  <ol class="sr" id="reel-script"></ol>
 </div>
 
 <main>
@@ -129,46 +164,79 @@
 <footer>
   <div class="wrap foot">
     <span>© <span id="year"></span> BlankFrame Technologies</span>
-    <span><a href="/privacy/">Privacy</a></span>
+    <span><button type="button" class="linkbtn" id="replay" hidden>Watch the film</button> · <a href="/privacy/">Privacy</a></span>
   </div>
 </footer>
 
 <script>
 (function(){
-  var film = document.getElementById('film'), line = document.getElementById('film-line');
-  var cards = [
-    'Every tool starts as a <em>blank frame.</em>',
-    'Most ask you to fill it.',
-    'We build the frame.',
-    'So you can create <em>what matters.</em>',
-    'Built and tested in <em>Bangladesh.</em>'
+  var reel = document.getElementById('reel'), v = document.getElementById('reel-video'),
+      card = document.getElementById('reel-card'), sub = document.getElementById('reel-sub'),
+      end = document.getElementById('reel-end'), again = document.getElementById('replay');
+  // Times are seconds on the video clock. Cards type in; subtitles land word by word.
+  var CUES = [
+    [0.5, 9.5, 'card', 'Everything begins as a blank frame.'],
+    [10.3, 17.5, 'sub', 'A page. A screen. A road no one has driven yet.'],
+    [18, 23.5, 'sub', 'It looks like nothing.'],
+    [24, 29.7, 'sub', 'It is where every useful thing starts.'],
+    [38.3, 43.7, 'card', 'Most tools rush to fill it.'],
+    [44.2, 51.5, 'sub', 'They arrive with answers before anyone has asked.'],
+    [52, 57.5, 'sub', 'We started somewhere quieter.'],
+    [58, 62.5, 'sub', 'Build the frame first.'],
+    [63, 69.7, 'sub', 'The part that holds the weight.'],
+    [70, 72.7, 'sub', 'Strong enough to carry the work...'],
+    [72.7, 75.4, 'sub', '...simple enough to disappear...'],
+    [75.4, 77.9, 'sub', '...so the people inside it can think.'],
+    [78.3, 81.8, 'card', 'Think.'],
+    [82.2, 85, 'sub', 'That is the whole idea.']
   ];
-  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var seen = false; try { seen = sessionStorage.getItem('bf-intro') === '1'; } catch(e){}
-  if (calm || seen) return;          // film stays hidden; the page is already complete underneath
-  film.hidden = false;
-  document.body.classList.add('playing');
-  var i = 0, timers = [];
-  function later(fn, ms){ timers.push(setTimeout(fn, ms)); }
-  function end(){
-    timers.forEach(clearTimeout);
-    film.classList.add('done');
-    document.body.classList.remove('playing');
-    try { sessionStorage.setItem('bf-intro', '1'); } catch(e){}
-    later(function(){ film.hidden = true; }, 1000);
+  var script = document.getElementById('reel-script');          // full text for screen readers
+  CUES.forEach(function(c){ var li = document.createElement('li'); li.textContent = c[3]; script.appendChild(li); });
+
+  var raf = 0, hideT = 0, guard = 0;
+  function caption(t){
+    var cur = null;
+    for (var i = 0; i < CUES.length; i++) if (t >= CUES[i][0] && t < CUES[i][1]) { cur = CUES[i]; break; }
+    card.hidden = !(cur && cur[2] === 'card'); sub.hidden = !(cur && cur[2] === 'sub');
+    if (!cur) return;
+    var el = cur[2] === 'card' ? card : sub, p = t - cur[0], txt;
+    if (cur[2] === 'card') txt = cur[3].slice(0, Math.floor(p * 26));
+    else { var w = cur[3].split(' '); txt = w.slice(0, 1 + Math.floor(p * 6)).join(' '); }
+    if (el.textContent !== txt) el.textContent = txt;
   }
-  function next(){
-    line.classList.remove('on');
-    later(function(){
-      if (i >= cards.length) return end();
-      line.innerHTML = cards[i++];   // static strings above, not user input
-      line.classList.add('on');
-      later(next, 3000);
-    }, 700);
+  function tick(){
+    caption(v.currentTime);
+    if (v.ended || v.currentTime >= (v.duration || 95) - 0.06) return flip();
+    raf = requestAnimationFrame(tick);
   }
-  document.getElementById('film-skip').addEventListener('click', end);
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') end(); });
-  next();
+  function flip(){                                              // hard cut to white, the release
+    cancelAnimationFrame(raf); v.pause();
+    card.hidden = sub.hidden = true; reel.classList.add('white'); end.hidden = false;
+    document.getElementById('reel-enter').focus({ preventScroll: true });
+  }
+  function close(){
+    cancelAnimationFrame(raf); clearTimeout(guard); v.pause();
+    reel.classList.add('out'); document.body.classList.remove('playing');
+    clearTimeout(hideT); hideT = setTimeout(function(){ reel.hidden = true; }, 1000);
+  }
+  function play(){
+    clearTimeout(hideT); cancelAnimationFrame(raf);
+    reel.classList.remove('out', 'white', 'on'); end.hidden = true; card.hidden = sub.hidden = true;
+    reel.hidden = false; document.body.classList.add('playing');
+    v.currentTime = 0;
+    guard = setTimeout(close, 6000);                            // never trap a visitor behind a stalled video
+    var p = v.play(); if (p && p.catch) p.catch(close);         // autoplay refused: show the page instead
+  }
+  v.addEventListener('playing', function(){ clearTimeout(guard); reel.classList.add('on'); again.hidden = false; cancelAnimationFrame(raf); tick(); });
+  v.addEventListener('error', close);
+  document.getElementById('reel-skip').addEventListener('click', close);
+  document.getElementById('reel-enter').addEventListener('click', close);
+  document.getElementById('reel-again').addEventListener('click', play);
+  again.addEventListener('click', function(){ window.scrollTo(0, 0); play(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !reel.hidden) close(); });
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { again.hidden = false; return; }  // page stays; film is opt-in
+  play();
 })();
 </script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
