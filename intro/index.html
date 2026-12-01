@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlankFrame Technologies — Intro</title>
+<meta name="description" content="AI software and edge hardware, built and tested in Bangladesh. Research and products from BlankFrame Technologies.">
+<link rel="canonical" href="https://www.blankframe.tech/intro/">
+<meta property="og:title" content="BlankFrame Technologies — Intro">
+<meta property="og:description" content="AI software and edge hardware, built and tested in Bangladesh.">
+<meta property="og:url" content="https://www.blankframe.tech/intro/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.blankframe.tech/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brand/tokens.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+  /* Always dark, like a quiet lab door: pin the token values the dark theme uses. */
+  :root{ color-scheme: dark; --bg:#000; --ink:#F4F4F5; --soft:#D4D4D8; --muted:#A1A1AA; --faint:#71717A; --line:#2A2A2E; --accent:#60A5FA; }
+  *{ box-sizing: border-box; }
+  html,body{ margin:0; }
+  body{
+    min-height: 100vh; display: flex; flex-direction: column;
+    background: var(--bg); color: var(--ink);
+    font-family: var(--bf-font-body); line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  /* The "movie": slow drifting light plus film grain, fixed behind everything. CSS only, no video file. */
+  .stage{ position:fixed; inset:0; z-index:-1; overflow:hidden; background:#000; }
+  .stage i{ position:absolute; width:55vmax; height:55vmax; border-radius:50%; filter:blur(90px); opacity:.5; animation: drift 26s ease-in-out infinite alternate; }
+  .stage i:nth-child(1){ background:#1d4ed8; left:-15vmax; top:-20vmax; }
+  .stage i:nth-child(2){ background:#0ea5e9; right:-20vmax; top:10vh; opacity:.32; animation-duration:34s; animation-delay:-9s; }
+  .stage i:nth-child(3){ background:#6d28d9; left:25vw; bottom:-35vmax; opacity:.35; animation-duration:41s; animation-delay:-17s; }
+  .stage::after{ content:""; position:absolute; inset:0; opacity:.16; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    animation: grain 1s steps(4) infinite; }
+  @keyframes drift{ to{ transform: translate(14vmax, 10vmax) scale(1.25) } }
+  @keyframes grain{ 25%{ transform:translate(-3%,2%) } 50%{ transform:translate(2%,-3%) } 75%{ transform:translate(-2%,-1%) } }
+  @media (prefers-reduced-motion: reduce){ .stage i, .stage::after{ animation:none } }
+  a{ color: inherit; text-decoration-color: var(--faint); text-underline-offset: 4px; }
+  a:hover{ color: var(--accent); text-decoration-color: var(--accent); }
+  a:focus-visible{ outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+  .wrap{ width: min(1140px, 100% - 32px); margin-inline: auto; }
+
+  header{ padding: 28px 0; }
+  .brand{ display:inline-flex; align-items:center; gap:10px; font: 600 1.05rem var(--bf-font-display); text-decoration:none; letter-spacing:-.01em; }
+  .brand-mark{ width:18px; height:18px; border:2px solid var(--ink); border-radius:5px; }
+
+  main{ flex: 1; display:flex; align-items:center; padding: clamp(40px, 10vh, 120px) 0; }
+  h1{
+    margin:0; max-width: 20ch;
+    font: 700 clamp(2.6rem, 8vw, 6.2rem)/1.02 var(--bf-font-display); letter-spacing:-.035em;
+  }
+  h1 .dim{ color: var(--faint); }
+  h1 em{ display:block; font: italic 400 1.06em var(--bf-font-serif); letter-spacing:0; color: var(--accent); }
+
+  .cols{ display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px; margin-top: clamp(48px, 9vh, 96px); padding-top: 32px; border-top: 1px solid var(--line); }
+  .cols h2{ margin:0 0 12px; font: 500 .78rem var(--bf-font-body); letter-spacing:.14em; text-transform:uppercase; color: var(--muted); }
+  .cols p, .cols li{ margin:0; color: var(--soft); }
+  .cols ul{ margin:0; padding:0; list-style:none; display:grid; gap:6px; }
+  .cols small{ color: var(--muted); }
+
+  footer{ border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size:.9rem; }
+  .foot{ display:flex; flex-wrap:wrap; gap: 8px 24px; justify-content:space-between; }
+
+
+  /* Intro film: timed title cards over the stage. Skipped for reduced motion and no-JS. */
+  .film{ position:fixed; inset:0; z-index:5; display:flex; align-items:center; justify-content:center; padding:24px; text-align:center; background:rgba(0,0,0,.35); transition:opacity .9s var(--bf-ease); }
+  .film.done{ opacity:0; pointer-events:none; }
+  .film p{ margin:0; max-width:18ch; font:700 clamp(2.2rem,7vw,5.4rem)/1.05 var(--bf-font-display); letter-spacing:-.03em; opacity:0; transform:translateY(12px); transition:opacity .9s var(--bf-ease), transform 1.2s var(--bf-ease); }
+  .film p.on{ opacity:1; transform:none; }
+  .film p em{ font:italic 400 1.06em var(--bf-font-serif); letter-spacing:0; color:var(--accent); }
+  .film button{ position:absolute; right:20px; bottom:20px; background:none; border:1px solid var(--line); color:var(--muted); font:500 .85rem var(--bf-font-body); padding:8px 16px; border-radius:999px; cursor:pointer; }
+  .film button:hover{ color:var(--ink); border-color:var(--faint); }
+  .film button:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
+  .film[hidden]{ display:none; }
+  main, footer{ transition:opacity .9s var(--bf-ease); }
+  .playing main, .playing footer{ opacity:0; }
+
+  .rise{ animation: rise .8s var(--bf-ease) both; }
+  .rise.d1{ animation-delay:.12s } .rise.d2{ animation-delay:.24s }
+  @keyframes rise{ from{ opacity:0; transform: translateY(14px) } to{ opacity:1; transform:none } }
+  @media (prefers-reduced-motion: reduce){ .rise{ animation:none } }
+</style>
+</head>
+<body>
+<div class="stage" aria-hidden="true"><i></i><i></i><i></i></div>
+<header>
+  <div class="wrap"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>BlankFrame</a></div>
+</header>
+
+<div class="film" id="film" role="region" aria-label="Intro film" hidden>
+  <p id="film-line"></p>
+  <button type="button" id="film-skip">Skip</button>
+</div>
+
+<main>
+  <div class="wrap">
+    <h1 class="rise">Fundamental research. <span class="dim">Real products.</span> <em>Made in Bangladesh.</em></h1>
+
+    <div class="cols rise d2">
+      <section>
+        <h2>Research</h2>
+        <p>Field studies and lab experiments on AI, edge hardware and the problems around us. Lab work is labelled as lab work.</p>
+        <p><a href="/research/r1_Fuel/">Fuel research →</a> · <a href="/experiments/">Experiments →</a></p>
+      </section>
+      <section>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="/throttle-iq/">ThrottleIQ</a></li>
+          <li><a href="/indriyo/">Indriyo ADAS</a></li>
+          <li><a href="/poredekho-vto/">PoreDekho VTO</a></li>
+          <li><a href="/mac-check/">MacBook Checker</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Find us</h2>
+        <ul>
+          <li><a href="https://github.com/blankframe-tech">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/abraar3/">LinkedIn</a></li>
+          <li><a href="/">Full site →</a></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> BlankFrame Technologies</span>
+    <span><a href="/privacy/">Privacy</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var film = document.getElementById('film'), line = document.getElementById('film-line');
+  var cards = [
+    'Every tool starts as a <em>blank frame.</em>',
+    'Most ask you to fill it.',
+    'We build the frame.',
+    'So you can create <em>what matters.</em>',
+    'Built and tested in <em>Bangladesh.</em>'
+  ];
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var seen = false; try { seen = sessionStorage.getItem('bf-intro') === '1'; } catch(e){}
+  if (calm || seen) return;          // film stays hidden; the page is already complete underneath
+  film.hidden = false;
+  document.body.classList.add('playing');
+  var i = 0, timers = [];
+  function later(fn, ms){ timers.push(setTimeout(fn, ms)); }
+  function end(){
+    timers.forEach(clearTimeout);
+    film.classList.add('done');
+    document.body.classList.remove('playing');
+    try { sessionStorage.setItem('bf-intro', '1'); } catch(e){}
+    later(function(){ film.hidden = true; }, 1000);
+  }
+  function next(){
+    line.classList.remove('on');
+    later(function(){
+      if (i >= cards.length) return end();
+      line.innerHTML = cards[i++];   // static strings above, not user input
+      line.classList.add('on');
+      later(next, 3000);
+    }, 700);
+  }
+  document.getElementById('film-skip').addEventListener('click', end);
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') end(); });
+  next();
+})();
+</script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<!-- GoatCounter Analytics (Privacy-friendly, 0 cookies) -->
+<script data-goatcounter="https://blankframe.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
