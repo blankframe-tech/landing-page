@@ -1,0 +1,857 @@
+# BlankFrame Technologies
+
+> AI software and edge hardware, built and tested in Bangladesh.
+
+BlankFrame Technologies builds infrastructure that reduces human cognitive load: AI-assisted software, embedded hardware, and ambient intelligence that disappears into everyday life. The work sits in three layers: intelligent software (agentic workflows and AI-assisted tools), embedded systems (sensors, controllers and edge devices), and ambient intelligence (devices and services that coordinate in the background). The site lists products in beta, live tools and lab work; each entry below gives the status the site states for it. This file is the index from https://www.blankframe.tech/llms.txt followed by the full text of the home page and every project page.
+
+## Services
+
+- [Websites in 7 days](https://www.blankframe.tech/web/): Websites for shops, clinics, workshops and new businesses in Bangladesh: up to 5 pages in Bangla and English, WhatsApp, call and Messenger buttons, Google Business Profile set up, an enquiry form, live on your domain in 7 days. ৳15,000 one-time build; optional care ৳2,000/month. Branding (logo, style guide, templates, promo posters) quoted in writing on request.
+
+## Products and tools
+
+- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Android beta.
+- [Install ThrottleIQ](https://www.blankframe.tech/throttle-iq/install/): How to ask to join ThrottleIQ's private Android and iPhone testing.
+- [MacBook Pre-Purchase Checker](https://www.blankframe.tech/mac-check/): Field inspection guide, hardware testers, model benchmarks and a cash negotiation calculator for buying used MacBooks in Bangladesh. Live tool.
+- [Bijoy to Unicode](https://www.blankframe.tech/tools/bijoy-to-unicode/): Converts Bijoy (SutonnyMJ) Word files to Unicode Bangla in the browser; files are never uploaded. Live tool.
+- [Taka Note Check](https://www.blankframe.tech/tools/taka-check/): Feel-tilt-hold checklist for spotting fake new-series ৳1000, ৳100, ৳50 and ৳20 notes, from Bangladesh Bank's guide. English and Bangla. Live tool.
+- [TRACON](https://www.blankframe.tech/tracon/): Local, read-only radar for Claude Code and Antigravity sessions on a Mac; flags sessions waiting on you and two sessions editing the same file. Beta, macOS.
+- [PoreDekho VTO](https://www.blankframe.tech/poredekho-vto/): Phone-camera try-on for earrings and necklaces in the browser, for Bangladeshi online jewellery sellers. Free pilot.
+- [ReserveMyTokens](https://www.blankframe.tech/reserve-my-tokens/): A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. Concept.
+
+## Research
+
+- [r1_Fuel](https://www.blankframe.tech/research/r1_Fuel/): Open research on Bangladesh's 21 September 2026 Tk 20/litre fuel hike: a sourced impact analysis, costed study designs and a 3,883-article discourse corpus. Seeking collaborators.
+- [r1_Fuel: the analysis](https://www.blankframe.tech/research/r1_Fuel/findings/): The sourced impact analysis: inflation, fares, the Boro irrigation shock, RMG and LDC graduation, the power loop and the pay-scale wedge.
+- [r1_Fuel: research plan](https://www.blankframe.tech/research/r1_Fuel/proposal/): Open research questions and six costed study designs.
+- [r1_Fuel: data and method](https://www.blankframe.tech/research/r1_Fuel/data/): What has been built, including the news corpus, the discourse pipeline and what doesn't work yet.
+- [r1_Fuel: status](https://www.blankframe.tech/research/r1_Fuel/status/): What is done, what is blocked, and a public changelog including corrections.
+- [r1_Fuel: collaborate](https://www.blankframe.tech/research/r1_Fuel/collaborate/): Six open roles, what each one owns, and what is already built.
+
+## Experiments
+
+- [The lab](https://www.blankframe.tech/experiments/): Early work that hasn't earned a spot with the products yet; new ideas start here.
+- [FretGPS](https://www.blankframe.tech/fret-gps/): A positioning system for the guitar fretboard: which string and fret every note came from, bends and mutes, as a live fret map. Idea stage; the phone-only experiment is built and measured.
+- [Indriyo](https://www.blankframe.tech/indriyo/): Rear blind-spot and closing-vehicle warnings for motorcyclists from a tail camera. Archived lab project: a lab benchmark, not shipped.
+- [ITL_Reserver](https://www.blankframe.tech/itl-reserver/): Agentic coordination for the Intelligent Labs network. Concept, coming soon.
+- [Protiti](https://www.blankframe.tech/brand/protiti/): Research prototype evidence vault for women facing online harassment in Bangladesh (DKC Fellowship 2026). Not for real use; this page describes its design.
+- [FlowTrace](https://github.com/the-abraar/FlowTrace): Local positioning and agentic analytics for physical venues, from passive BLE tracking. Experiment; source on GitHub.
+
+## From collaborators
+
+- [Terracotta Tales](https://www.blankframe.tech/shifa/terracotta-tales/): Terracotta craft micro-enterprise founded by Farzana Reza Shifa to self-fund her university education.
+- [Field Research & Ethnography](https://www.blankframe.tech/shifa/research/): Field study by Farzana Reza Shifa on migratory beekeepers and litchi honey value chains in Panchagarh.
+
+## Contact
+
+- [Email](mailto:hello@blankframe.tech): hello@blankframe.tech, for work enquiries and corrections.
+- [Newsletter](https://blankframe.substack.com/subscribe): Build notes on Substack: new products and how they're built. Four emails a month at most.
+- [GitHub](https://github.com/blankframe-tech): The blankframe-tech organisation.
+- [LinkedIn](https://www.linkedin.com/in/abraar3/): Linked from the site footer.
+
+## Optional
+
+- [For agents](https://www.blankframe.tech/agents/): How to read this site as text.
+- [Brand](https://www.blankframe.tech/brand/): Logo, colour, type and the design tokens shared by BlankFrame products, as CSS, Tailwind and Flutter.
+- [Privacy](https://www.blankframe.tech/privacy/): What the site collects: cookie-free page counts with GoatCounter, and nothing from the tools.
+- [Now](https://www.blankframe.tech/now/): What is happening at BlankFrame this month.
+
+---
+
+# Full text
+
+The text of the home page and each project page above, copied from the pages on 30 November 2026. Text only: interactive demos, simulated dashboards, image galleries and navigation are left out. Links are relative to https://www.blankframe.tech/. If this file and a page disagree, the page is right.
+
+---
+
+## Home page
+
+URL: https://www.blankframe.tech/
+
+# AI software and edge hardware, built and tested in Bangladesh.
+
+[Work with us](mailto:hello@blankframe.tech?subject=Work%20with%20BlankFrame) · [See our products](#products)
+
+Topics: Agentic workflows · Embedded systems · On-device LLMs · Ambient intelligence · Edge computing · Cognitive load, reduced
+
+### Portfolio: What we're building.
+
+Products in beta, live tools and lab work. 11 projects.
+
+- **01 · Mobility · [ThrottleIQ](/throttle-iq/)**: Ride recording with a riding score, maintenance by the kilometre, rider places and group rides. Offline-first, in English and বাংলা. Status: Android beta.
+- **02 · Diagnostic · [MacBook Pre-Purchase Checker](/mac-check/)**: Field inspection guide, hardware stress testers, model benchmarks and a cash negotiation calculator for the BD market. Status: Live tool.
+- **03 · Open research · [r1_Fuel](/research/r1_Fuel/)**: Open research on the 21 September 2026 Tk 20/litre fuel hike: a sourced impact analysis, five costed study designs and a 3,883-article discourse corpus. Status: Seeking collaborators.
+- **04 · Utility · [Bijoy to Unicode](/tools/bijoy-to-unicode/)**: Turns Bijoy-encoded Word files into Unicode Bangla in your browser. Files are never uploaded. Status: Live tool.
+- **05 · Utility · [Taka Note Check](/tools/taka-check/)**: Is this note real? A feel-tilt-hold checklist for the new ৳1000, ৳100, ৳50 and ৳20 notes, from Bangladesh Bank's own guide. Status: Live tool.
+- **06 · Developer tool · [TRACON](/tracon/)**: Air traffic control for your AI coding agents: a local, read-only radar for Claude Code and Antigravity sessions that flags who's waiting on you. Status: Beta.
+- **07 · Retail · [PoreDekho VTO](/poredekho-vto/)**: Phone-camera try-on for earrings and necklaces, in the browser. Testing with Bangladeshi online jewellery sellers. Status: Free pilot.
+- **08 · Music R&D · [FretGPS](/fret-gps/)**: A positioning system for your fretboard: which string and fret every note came from, bends and mutes, as a live fret map. Status: Idea stage.
+- **09 · AI infra · [ReserveMyTokens](/reserve-my-tokens/)**: A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. Status: Concept.
+- **Experiments · [The lab](/experiments/)**: Early work that hasn't earned a spot up front yet. Everything new starts here and graduates to products once it matures. Status: Early-stage.
+- **Lab (archived) · [Indriyo (ইন্দ্রিয়)](/indriyo/)**: Rear blind-spot and closing-vehicle warnings for motorcyclists, from a tail camera. A lab benchmark on recorded dashcam clips. Status: Not shipped.
+
+From our collaborators:
+
+- **Enterprise & craft · [Terracotta Tales](/shifa/terracotta-tales/)**: Artisanal terracotta micro-enterprise founded by Farzana Reza Shifa. Generated ৳2.5L in one year to self-fund her university education.
+- **Economic fieldwork · [Field Research & Ethnography](/shifa/research/)**: Applied field study by Farzana Reza Shifa on migratory beekeeping entrepreneurs and informal litchi honey value chains in Panchagarh.
+
+### Philosophy
+
+The best infrastructure is invisible. We build it, it disappears, and what's left is your time.
+
+- What we build: Infrastructure that carries context, so you don't have to repeat yourself.
+- What it does: Automates the repetitive thinking that sits between you and the work.
+- What you get back: Time — for building, exploring, riding, making, and living.
+
+### Capabilities: Three layers, one intent — reduce cognitive load.
+
+- **Intelligent Software**: Agentic workflows and AI-assisted tools that handle the decisions and busywork standing between an idea and its execution. (Agents, Automation, AI tooling)
+- **Embedded Systems**: Sensors, controllers, and edge devices built to run reliably in the physical world — from a single board to a full deployment. (Sensors, Edge devices, Firmware)
+- **Ambient Intelligence**: Devices and services that coordinate with each other in the background, surfacing only when a decision actually needs a human. (Coordination, Quiet systems, Context)
+
+### Principles: What we optimize for.
+
+Not features — commitments that decide what we build and what we say no to.
+
+1. Human first: Systems answer to the person using them, not the other way around.
+2. Invisible by design: The best infrastructure is the kind you stop noticing.
+3. Built to last: Reliability over novelty. Calm over hype.
+4. Own your infrastructure: Long-term ownership over vendor lock-in, always.
+
+### Vision
+
+A future where intelligent systems quietly coordinate in the background — so people can spend their attention on life itself. (Create · Explore · Travel · Ride · Make music · Build · Live)
+
+### Clients: People we've worked with.
+
+- [Maya Ride](https://mayaride.com.bd/)
+- [Bangladesh Motocross Club and Academy](https://bdmotocross.com/)
+- [Helix Biology](https://helixbiology.sch.ac/)
+- [NJN Perio and Implant Center](https://njndental.com/)
+- [Farzana Reza Shifa](https://farzana.sch.ac/)
+
+### Newsletter: Build notes, straight from the workbench.
+
+Cool updates only: new products as they ship, and how they're built. Architecture, trade-offs and the parts that broke. Written for developers.
+
+- 4 emails a month, max
+- New products + their architecture
+- No spam, unsubscribe anytime
+
+[Subscribe on Substack](https://blankframe.substack.com/subscribe)
+
+### Let's build the invisible.
+
+If quiet, dependable systems are your kind of thing, tell us what you want built. [hello@blankframe.tech](mailto:hello@blankframe.tech)
+
+Footer: © BlankFrame Technologies · [GitHub](https://github.com/blankframe-tech) · [LinkedIn](https://www.linkedin.com/in/abraar3/) · [Privacy](/privacy/) · [Brand](/brand/)
+
+---
+
+## Websites in 7 days (/web/)
+
+URL: https://www.blankframe.tech/web/
+
+# Your business online in 7 days.
+
+For shops, clinics, workshops and new businesses in Bangladesh. A fast website that works on every phone, shows up on Google Maps and sends customers straight to your WhatsApp. One fixed price, one fixed date, and it's yours.
+
+- ৳15,000 one-time build. ৳2,000/month care, optional.
+- Bangla and English · Your own .com · On Google Maps · One tap to WhatsApp
+
+### Everything that's included
+
+All of this is in the ৳15,000. The only other cost is your domain, which we buy in your name at cost.
+
+- Up to 5 pages: home, services and prices, about, gallery, contact.
+- Fast on every phone, built phone-first and kept light.
+- Bangla and English, with the text written with you from a short call.
+- A WhatsApp, call and Messenger button on every page.
+- Google Business Profile set up or fixed, so you show on Maps with photos, hours and your site.
+- Enquiry or booking form that lands in your email.
+- Share previews for Facebook and WhatsApp.
+- Your .com (or .com.bd) connected with HTTPS.
+- Two rounds of changes before it goes live.
+
+### Pricing
+
+- Website build: ৳15,000 one-time. ৳10,000 to start, ৳5,000 when your site goes live.
+- Monthly care: ৳2,000/month, optional. Hosting and HTTPS, up to 5 small changes a month, a monthly check of the site and Google listing, backups and domain renewal, reply within one working day. Skip it and we hand you the files and show you how to host them for free.
+- Just starting your business? We check your name is free as a .com and on Facebook, register the domain in your name, set up your Google Business Profile and WhatsApp link, and put your colours and fonts on one sheet, at no extra cost.
+
+### How the 7 days go
+
+- Day 0, Talk: a 15-minute call, then a short checklist (photos, prices, hours).
+- Day 1–2, Design: you see the first design on your own phone.
+- Day 3–5, Build: pages, both languages, buttons and form; your two rounds of changes.
+- Day 6, Check: tested on real phones; Google listing and share previews set up.
+- Day 7, Live: on your domain.
+
+Our promise: the 7 days start once we have your photos, text and the advance. If we're late because of us, your first month of care is free.
+
+### Branding
+
+Brand identity, logo, style guide, ready-made Canva templates, promo posters and print-ready files. Already have a logo? We build the guide and templates around it. Priced by what you need and quoted in writing before we start.
+
+### Sites we've built
+
+- Bangladesh Motocross Club & Academy: https://bdmotocross.com/
+- NJN Perio & Implant Center: https://njndental.com/
+- Rafat Emon (film and video editor portfolio): https://rafatemon.site/
+- Helix Biology (biology coaching, classes 9 to 12): https://helixbiology.sch.ac/
+- Farzana Reza Shifa (researcher's site, Bangla and English): https://farzana.sch.ac/
+
+### Questions
+
+- Is it really 7 days? Yes, counted from the day we have your photos, text and the ৳10,000 advance.
+- Do I own the website? Yes. The domain is registered in your name and the content is yours.
+- Can customers pay online? Not in the ৳15,000 package. Online payment (bKash or card) and shops with a cart are quoted separately.
+- How do I pay? bKash or bank transfer. Care is billed monthly from the month after launch.
+
+Contact: WhatsApp 01327 045005 · hello@blankframe.tech
+
+---
+
+## ThrottleIQ
+
+URL: https://www.blankframe.tech/throttle-iq/
+
+Machine memory for motorcycles · Offline-first
+
+# Every car has a black box. Now your motorcycle does too.
+
+Cars get trip computers and service reminders. Riders get guesswork. ThrottleIQ turns your phone into your motorcycle's memory: background GPS plus motion sensors read 20 times a second, a riding score for every ride, maintenance tracked by the kilometre, and 1,200+ fuel stations, garages and parts shops around Dhaka. It works offline, in English and বাংলা.
+
+[Join the Android beta](/throttle-iq/install/)
+
+2,500+ tests passing · 20 Hz motion sensors · Zero ad SDKs. 2,500+ tests run before every push. Accelerometer and gyroscope read 20 times a second. 100% offline: local SQLite is the source of truth. 2 languages: English and বাংলা, offline.
+
+### Why cycling and running apps fail motorcyclists.
+
+Motorcycles endure extreme lateral acceleration, rapid lean angles, high-speed braking zones, and strict mechanical upkeep. Generic sports trackers simply don't understand two-wheeled physics.
+
+#### Hold to ride. Everything else is automatic.
+
+Fitness apps are built for runners and cyclists. ThrottleIQ records GPS continuously in the background and reads the accelerometer and gyroscope 20 times a second, then turns it into a riding score, speed and elevation charts, jam time and ride cost.
+
+- Keeps recording: a foreground service records with the screen locked, and a ride survives the app being killed.
+- Cockpit alerts: hard braking, harsh throttle, overspeed, and a break reminder after 90 minutes.
+- Jitter filtering: discards poor-accuracy fixes (>25 m GPS drift) and cleanly separates idle stops from true moving velocity.
+
+#### Let people find you. Tell strangers how to help.
+
+Safety, what ships today: a live location link, the SafeQR medical card, and emergency contacts saved in the app. Crash detection is built but switched off while we calibrate it on real rides. It does not alert anyone yet. Don't rely on ThrottleIQ to call for help.
+
+If a rider goes down on an empty road, the first question is where they are and who to call. ThrottleIQ answers both with tools that work today.
+
+- Live location link: share it from the ride screen. Family see your position in any browser, no app or account needed, and you can stop sharing at any time.
+- SafeQR: a QR with your blood group, allergies, conditions, medications and first emergency contact. Any phone camera reads it.
+- Crash detection, in testing: the detector runs in shadow mode on beta phones to collect calibration data. Alerts come after it is proven on real rides.
+
+### More than a ride log.
+
+Five tabs: Social, Places, Record, Rides and Garage. Don't want some of it? Settings → Advanced → Your ThrottleIQ turns off the community, Places, or ride tracking itself, down to a maintenance-only app that never uses your location.
+
+1. Year in review (new): total distance, ride time, your busiest month and the change on last year, with your favourite bike. Share it as a 9:16 image.
+2. Replay and import (new): watch a ride play back on the map. Bring old rides in from GPX, and mark a trip as "not a motorcycle ride" to keep your stats clean.
+3. Fuel, garages, parts (1,200+ places): a rider-rated directory around Dhaka with tags like octane 95 or puncture repair. Saved places work offline, and nearby places show on the ride map.
+4. Routes: save a ride as a route, browse routes other riders made public, and follow one with simple turn prompts while it records.
+5. Group rides: start a group ride with a 6-letter code. Everyone shows on one live map, and push-to-talk voice notes keep the group in touch.
+6. Social: share rides with photos, ask owners of your bike model in the forums, follow riders by QR code and message them directly. Badges and streaks for the long haul.
+
+### Track motorcycle upkeep by distance, not memory.
+
+Pick your bike (Pulsar, Hornet, FZ, R15/MT-15, Gixxer, Apache, or a schedule by engine size) and ThrottleIQ counts every kilometre you ride. It tells you what's due next by km or by date, keeps service visits with receipts, warns before your papers expire, logs fuel for real km/L, and exports a PDF service record.
+
+Example intervals (the app uses your bike's own schedule): chain lubrication every 500 km; engine oil and filter every 3,000 km; brake fluid and pads every 5,000 km; spark plugs and valve every 8,000 km.
+
+### Screens from the current beta.
+
+Two themes, Calming light and Carbon Mono dark, following your phone or set by hand. Every screen in English and বাংলা.
+
+### Your rides are yours. Your home stays off the map.
+
+- GPX, CSV and JSON, in and out: export your rides as GPX, CSV or JSON, and import old rides from GPX. GPX opens in most navigation and mapping apps (Calimoto, Kurviger, OsmAnd, Garmin BaseCamp, Gaia GPS, TomTom Rider).
+- Automatic privacy zones: when you share a ride to the feed, ThrottleIQ clips its start and end inside a 200–349 m zone, so your home and workplace aren't on the map. Private data is readable only by you. No ad SDK.
+
+### From helmet strap-on to post-ride debrief.
+
+1. Pick your bike, hold to start. No signal needed: the ride is written to your phone first. Or turn on auto-tracking and ThrottleIQ logs your daily trips on its own.
+2. Mount it or pocket it. Recording carries on with the screen locked. You get cockpit alerts for hard braking and overspeed, and a break reminder after 90 minutes.
+3. Review, sync, and inspect. Hold to end. See your riding score, speed bands, jam time and ride cost. Your bike's odometer and service checks update by themselves.
+
+### Offline-first local SQLite, cloud-synced when ready.
+
+Cellular service drops constantly on mountain twisties and forest roads. ThrottleIQ never drops a packet because the local database is the single source of truth.
+
+On the bike (Flutter and SQLite):
+- Local SQLite (`sqflite`): high-throughput motion points and metadata stored in real transactional SQLite.
+- Riverpod state: independent providers managing ride recording, motion calculus, and live sync queues.
+- Accuracy gating: rejects inaccurate points (>25 m GPS spread) to prevent speed spikes.
+
+In the cloud (Firebase and Cloudinary):
+- Firestore sync: SyncManager detects unsynced records (`synced=0`) on app resume and at 5-minute intervals.
+- User-owned security rules: strict Firestore security rules verify rider ownership before allowing writes or queries.
+- Cloudinary CDN: storage for bike garage photos and community place reviews.
+
+### Built by a rider, for riders.
+
+ThrottleIQ is in a real-road beta on Android through Google Play testing. There is no public store listing yet. We're looking for riders in Bangladesh to test it, and contributors for code and Bangla review.
+
+TSAL v1.1 source-available · 2,500+ automated tests · English + বাংলা
+
+[Join the beta](/throttle-iq/install/) · [Source on GitHub](https://github.com/blankframe-tech/ThrottleIQ) · [Report an issue or request a feature](https://github.com/blankframe-tech/ThrottleIQ/issues)
+
+### Common questions
+
+**Does ThrottleIQ need cellular service while riding?** No. ThrottleIQ was architected offline-first from day one. All GPS coordinates, accelerometer spikes, distance stats, and service logs are committed immediately to your phone's local SQLite database. When you return to cellular or Wi-Fi range, the app automatically uploads pending records to the cloud.
+
+**Does ThrottleIQ detect crashes?** Not yet. The detector is built and runs in shadow mode on beta phones so we can calibrate it on real rides, but it does not alert anyone. Don't rely on ThrottleIQ to call for help. What works today: the live location link, saved emergency contacts and the SafeQR medical card.
+
+**Can my family see where I am during a ride?** Yes. Tap Share live location on the ride screen to get a link that shows your position in any browser, with no app or account. You can stop sharing at any time.
+
+**Can I manage maintenance for more than one motorcycle?** Yes. The Garage feature allows you to register your entire bike fleet (e.g. daily commuter, adventure bike, track machine). Each motorcycle maintains its own odometer, service logs, and custom maintenance intervals.
+
+**How do I delete my data?** In the app: Settings → Delete account. Your sign-in and the data on your phone go at once, and we remove your cloud data by hand within 30 days. You can also [send a deletion request](/throttle-iq/accdel.html). No ride data is sold to insurers or advertisers.
+
+**Is there an iPhone version?** Not in the App Store yet. Android testers get ThrottleIQ through Google Play testing; the iPhone version is in private testing. [Ask to join](/throttle-iq/install/).
+
+**Can I use it only for maintenance?** Yes. Settings → Advanced → Your ThrottleIQ can turn off the community (or keep forums only), Places, or ride tracking. With tracking off, ThrottleIQ is a maintenance-only app that never uses your location.
+
+### Install ThrottleIQ
+
+URL: https://www.blankframe.tech/throttle-iq/install/
+
+Ride tracking, maintenance and riding buddies, built for Bangladesh. ThrottleIQ isn't public on Google Play or the App Store yet; the Android and iPhone versions are in private testing. To join, [ask on GitHub](https://github.com/blankframe-tech/ThrottleIQ/issues).
+
+---
+
+## MacBook Pre-Purchase Checker (MacPreCheck)
+
+URL: https://www.blankframe.tech/mac-check/
+
+MacPreCheck: Universal Pre-Purchase Diagnostic & Negotiation Suite, for Apple Silicon MacBooks (M1, M2, M3, M4). An all-in-one pre-purchase inspection guide, hardware testers, model benchmarks, and negotiation calculator for buying used Apple Silicon MacBooks in Bangladesh.
+
+### Idiot-Proof MacBook Inspector
+
+Standing at a reseller shop? Follow these 10 verified steps in order before paying. Spot corporate MDM locks, fake batteries, degraded SSDs, and negotiate fair discounts in Bangladesh.
+
+Steps: 1. MDM Lock · 2. Serial Match · 3. Battery & Brick · 4. SSD Speed · 5. Screen & Pixels · 6. Keyboard · 7. Audio & Media · 8. Ports & Heat · 9. Diagnostics · 10. BD Negotiation
+
+### Terminal Output Decoder ("Paste & Decode")
+
+Did you run check_mac.sh or native terminal commands on the target Mac? Paste the text to decode it into a plain-English health scorecard. Runs 100% locally in the browser. No private serials or logs leave your computer.
+
+### Interactive Mac Keyboard Matrix Tester
+
+Press keys on the physical MacBook keyboard. They highlight yellow and turn green. Test the corners of the spacebar and the modifier keys. Tricky physical keys to check:
+
+- Spacebar corners: click the far-left and far-right tips to verify the scissor stabilizer bars.
+- Caps Lock LED: confirm the green hardware indicator light turns on when pressed.
+- Fn / Globe key: tap to verify the macOS emoji / input switcher pops up.
+- Touch ID button: click mechanically to ensure the spring rebound is firm.
+
+### Display Uniformity & Dead Pixel Inspector
+
+Spot dead sub-pixels, flexgate stage-lighting shadows, and aftermarket screen replacements.
+
+- Pure white screen: inspect for black dead pixels, bottom edge "stage light" shadows (flex cable tear), and dirty screen patches.
+- Pure black screen: check in dim lighting for bright stuck sub-pixels, edge backlight bleeding, or Mini-LED dimming zone failures.
+- True Tone verification: open System Settings > Displays. If the True Tone toggle is absent, the display was swapped with a counterfeit panel.
+- ProMotion 120Hz (Pro): on MacBook Pro models, verify Refresh Rate shows ProMotion (120Hz). A 60Hz lock indicates a fake screen swap.
+
+### Audio, Microphone & Camera Inspector
+
+Test microphones, speakers at 100% volume, and the FaceTime HD camera directly in your browser.
+
+### Model Benchmark Targets & Red Flags
+
+Select the exact MacBook model you are inspecting to see expected Geekbench scores, SSD speeds, and known generation pitfalls.
+
+### Bangladesh Reseller Negotiation & Cash Memo Guide
+
+Calculate price deductions in ৳ BDT based on defects found, based on Dhaka market replacement part rates, and generate cash memo warranty clauses. Check off defects found to generate ready-to-use bargaining scripts in Bangla. Never accept verbal promises — get it written. Resellers frequently offer a useless "Service Warranty" (labor only). Demand a 7 to 10 days unconditional replacement warranty and make sure the clauses are handwritten or printed with the shop seal.
+
+---
+
+## r1_Fuel
+
+URL: https://www.blankframe.tech/research/r1_Fuel/
+
+Open research · Bangladesh · 2026
+
+# Tk 20 a litre, overnight. The part nobody is measuring.
+
+On 21 September 2026 Bangladesh raised diesel, petrol, octane and kerosene by Tk 20 a litre — the third move in five months. What that does to prices is now reasonably well documented, including [here](/research/r1_Fuel/findings/). What nobody has captured is what it does to people: who cuts food first, whose daughter stops taking the bus, who gets blamed, and who quietly absorbs the shock on everyone else's behalf.
+
+r1_Fuel is an open, independent research programme built to measure that. Everything here is public: the analysis, the derivations, the limitations.
+
+**Correction · 8 November 2026.** After publication on 21 September, the figures in this analysis were checked against their sources. What changed:
+
+- Removed: a comparison that placed Bangladesh in a cross-country "fuel poverty" band alongside named countries. It came from an earlier unverified pass and has no published source.
+- Removed: share-of-income figures that relied on an average salary and a median income we could not source. The tank price itself stands: 50 litres of octane at Tk 165 costs Tk 8,250.
+- Corrected: the National Pay Scale 2026 covers about 24 lakh serving civilian and military employees, plus about 9.25 lakh retirees and other beneficiaries. Earlier text counted all of them as employees. Informal workers are about 5.8 crore, roughly 84% of the employed.
+- Withdrawn: the illustrated PDF report, until it is corrected, and the frame-coded discourse CSVs, until two human coders have validated the frames.
+
+Two more points were revised: furnace oil was cut back to Tk 96.86 in September (about 38% above March, not +62%), and the pricing formula was applied in part in April and June rather than frozen. Everything else is as published on 21 September and is being re-checked.
+
+[Read the analysis](/research/r1_Fuel/findings/) · [Work on it](/research/r1_Fuel/collaborate/)
+
+Key numbers ("est." marks a derived figure; its method is shown on the site):
+
+- +35%: diesel since March. Tk 100 → Tk 135. Buses, trucks, irrigation pumps, generators, trawlers. This is the macro variable.
+- Tk 8,250: one 50-litre tank of octane at Tk 165 a litre. Two-thirds of the RMG minimum wage of Tk 12,500. est.
+- Tk 52: still unclosed, per litre. BPC's own formula says diesel should be Tk 187. The Tk 20 hike closed 27.8% of the gap. est.
+- Tk 32.44: duty and tax on diesel, per litre, in August: about 24% of the new pump price, a lever the state has not used.
+
+### 01 · What happened: Three hikes in five months, and the one nobody reports
+
+The automatic pricing formula, introduced in March 2024, is supposed to adjust monthly. It was not applied between March and September 2026 while global prices doubled. Six months of suppressed adjustment were then released in a single Tk 20 move. The volatility people are experiencing is manufactured by the decision to freeze — not by the formula.
+
+Furnace oil is the line that gets missed. It went Tk 70.10 → 94.69 → 113.54 between March and May — +62% in two months — and it is the fuel now carrying the power grid. That is the cost base underneath every loadshedding story, and underneath the next electricity tariff. (See the 8 November correction above.)
+
+The driver: the Hormuz conflict. Strait throughput collapsed from 21.6 to 4.9 million barrels a day between Q4 2025 and Q2 2026 — a 77% fall. Brent has traded $92–104 through September. QatarEnergy, which supplies roughly 60% of Bangladesh's LNG, declared force majeure, and the Moheshkhali FSRU fire on 21 July compounded it. Bangladesh imports essentially all of its liquid fuel, so the shock itself is imported. How it is distributed is entirely a domestic choice.
+
+### 02 · The analysis: Five things the headline number gets wrong
+
+Each of these is worked through, with sources and derivations, in [the full analysis](/research/r1_Fuel/findings/).
+
+1. **Octane is the headline. Diesel and kerosene are the economy.** The "% of income per 50-litre tank" index is useful for ranking countries and useless for predicting household distress here, because private car ownership in Bangladesh is a top-decile phenomenon. Almost nobody in the affected population buys 50 litres of octane. The transmission runs through diesel (bus fares, freight, irrigation, generators, trawlers), kerosene — the most regressive line in the gazette and the least commented on, burned by the poorest households for light during 7–10 hour rural outages — and furnace oil, which sets the electricity tariff.
+
+2. **This hike is roughly a quarter of the adjustment.** BPC asked for Tk 187 diesel and got Tk 135. The flat Tk 20 design over-recovers on petrol, octane and kerosene — taxing the motorcyclist and the kerosene user to partly cross-subsidise diesel — and still leaves diesel Tk 52 short. BPC's working capital was Tk 12,368 crore on 6 September against a stated need of Tk 15,000–20,000 crore, and it has already drained Tk 19,500 crore out of development project accounts. A second hike, or an equivalent duty cut, is near-certain before end-2026. Anyone planning on Tk 135 diesel being the new normal through the Boro season is planning on the wrong number. The Tk 20 buys roughly Tk 700–750 crore a month of cash flow (est.) against a loss run-rate near Tk 3,800 crore a month.
+
+3. **There is an unused lever sitting in the middle of it.** Duties and taxes on diesel were Tk 32.44 a litre in August — about 24% of the new pump price. The state collects Tk 32 at the revenue window while losing roughly Tk 69 at the BPC window: a net public-sector loss of about Tk 37 a litre (est.) with a Tk 32 wedge inside it. Zeroing the diesel duty would close 62% of the remaining gap (est.) with no increase in the pump price at all. That it has not been done is a revenue-protection choice, and it is the most defensible thing to criticise about the design.
+
+4. **The food shock hasn't happened yet. It's a November decision.** About 70% of irrigation pumps run on diesel; Boro is around 55% of national rice output; peak irrigation is December to March, and planting is decided in November. The cost is already incurred; the price effect arrives in 2027. This hike adds roughly Tk 420 per bigha, the full move since March about Tk 840 — some Tk 2,140 crore across the coming crop (est.). Meanwhile the government held the Boro procurement price at the old level. Rising input cost against a fixed output price compresses margin, and margin decides acreage.
+
+5. **Two policies landed 48 hours apart.** The National Pay Scale was published on 19 September; the hike took effect on the 21st. About 24 lakh serving public employees, plus about 9.25 lakh pensioners and other beneficiaries, got a pay award — the first in eleven years. The roughly 5.8 crore workers in informal employment did not. National wage growth is 8.05% against 8.26% inflation, so real wages were already negative before this hike. That is the honest form of the grievance, and it is also, for a researcher, an unusually clean natural split. The pay award did not cause the fuel hike — Hormuz did. It removed the fiscal cushion that would have let the state phase the shock more gently, and it did so in favour of about 24 lakh serving employees and 9 lakh pensioners, the group most insulated from the consequences.
+
+### 03 · The mechanism: Autorickshaws flooding the roads and the lights going out are one problem, not two
+
+The fuel hike tightens a loop that was already running. Reading it as two coincidental nuisances is what makes the standard policy response — crack down on the rickshaws — actively harmful.
+
+The operating-cost wedge that drives it: at Tk 165 a litre and about 15 km/l, a petrol three-wheeler costs roughly Tk 11 per km in fuel (est.). A battery three-wheeler draws 4–9 kWh a day for 100+ km — about Tk 0.4–0.8 per km (est.), and for the 93% of Dhaka charging points that are unauthorised (48,136 against 3,300 legal ones) the marginal cost to the operator is effectively zero. The wedge was already 15 to 1. This hike widened it by another 14%.
+
+Second loop: loadshedding pushes diesel demand up exactly when BPC cannot pay for it. Factories and shops fire up generators, diesel demand rises precisely when BPC cannot fund October letters of credit, physical shortage follows, and black-market premiums appear — diesel has been selling Tk 15–80 above the regulated price in rural markets. Tk 135 is a floor, not a ceiling, wherever supply is short. Which is exactly where the people with the least buying power are.
+
+The part that cuts against the obvious reading: the e-rickshaw surge is the poor's hedge, not just a nuisance. It is the mechanism by which a household on Tk 12,000 a month keeps moving through a 38% petrol shock. Around 21% of battery-rickshaw drivers are ex-farmers — and farm incomes are being squeezed by the same diesel shock. Suppressing the fleet without a substitute would transmit the oil shock to the informal poor far more completely than it currently does. The fix is metering and charging infrastructure, not prohibition: it converts 500 MW–1 GW of theft into billed revenue, makes the load visible to dispatch planning, and leaves the livelihood intact.
+
+### 04 · What happens next: The calendar that decides how bad 2027 is
+
+- October 2026 — BPC letter-of-credit funding runs out. Forces a cash injection, a duty cut, or another hike. August import spend was Tk 7,603 crore against Tk 2,741 crore a year earlier — up 177%.
+- October–November 2026 — The first CPI prints with the hike in them. Inflation had eased two months running. Expect that trend to break, with non-food leading. Projected path: 9.5–10.5% by December–January (est.).
+- October 2026 — Gazetted bus and launch fare revision. Watch the gap between the gazette and what conductors actually charge. April's pass-through was 0.30 of the diesel move; realised fares ran far above it.
+- 24 November 2026 — LDC graduation. A cost shock meets preference erosion. Buyers price forward and reallocate sourcing now, even though grace periods run to 2029.
+- November–December 2026 — Boro planting decisions. 15 lakh shallow tube wells, 8.5 million diesel-irrigated acres. Acreage chosen here sets 2027 food prices, rice imports, forex demand — and the next fuel bill in taka.
+- December 2026 – March 2027 — Peak irrigation into a funding-constrained BPC. Grid loadshedding eases as cooling demand falls, then irrigation load brings it back. PDB is already seeking Tk 9,750 crore to clear dues before the season.
+- April–June 2027 — The Boro harvest lands. Where the whole chain becomes visible — or doesn't, if nobody measured the decision that produced it.
+
+Scenarios (est.): Base (~55%) — Brent $95–110, a further Tk 10–20 or an equivalent duty cut by December, inflation peaking 9.5–10.5%. Adverse (~30%) — Brent above $120, diesel to Tk 160–180, inflation 12%+, rationing, Boro contraction, serious unrest risk. Relief (~15%) — Hormuz reopens, Brent falls to the $70s. But BPC's Tk 22,876 crore hole means relief passes through far more slowly than pain did. Expect that asymmetry, and expect people to notice it.
+
+### 05 · Why this project exists
+
+The economics says what the hike does to prices. It cannot say what it does to people. How households cope, what they give up first, who inside the house absorbs the cut, whom they blame, and whether they think it is fair — none of that is in a CPI print. That is the gap r1_Fuel is built to fill.
+
+1. A natural experiment fell out of the calendar. Two policies, 48 hours apart, split the population cleanly by occupation: about 24 lakh public employees given a pay award, about 5.8 crore informal workers not. Relative deprivation is usually hard to identify. Here it was handed to us, dated and gazetted.
+2. More is coming, which makes this a baseline moment. Another adjustment is likely, and Boro will pass irrigation costs through after that. A household baseline collected before the next price event is a genuine before-and-after.
+3. Bangladesh's last shock was never properly studied. The 2022 hike (diesel +42.5%) produced protests, fare disputes and a lot of commentary — and very little systematic household-level sociology. 2026 can be done properly, and compared back to 2022 using panels that already exist.
+
+Six proposals, any of which can stand alone. P1 is the backbone the others can attach to. P4 needs no fieldwork and has already started. Full designs, sampling, instruments, analysis plans and ethics are in [the research plan](/research/r1_Fuel/proposal/). Costs are indicative and built from per-interview rates, not a target.
+
+| # | Study | The question it answers | Indicative cost | State |
+|---|---|---|---|---|
+| P1 | The Fuel Shock Panel: 1,500–2,500 households, 5 phone waves to mid-2027 | How coping, well-being and trust in the state move over the shock cycle — and how that path differs between public, formal-private and informal households. Carries an embedded framing experiment on perceived fairness. | $35–60k | Needs a host + ethics approval |
+| P2 | Charging the City: ethnography, 4 sites, 60–80 life histories | How drivers, garage owners, charging-point operators and local power brokers govern an illegal energy economy — and how the hike redistributes risk along that chain. | $15–30k | Scoping |
+| P3 | Boro Decisions: 6 villages, ~600 plots, pre-plant and post-harvest | How diesel cost, supply uncertainty and a frozen procurement price change how much Boro gets planted — and who in the agrarian hierarchy absorbs it. | $20–35k | Must field before planting |
+| P4 | Who Gets the Blame? Bangla + English news corpus, 2022 vs 2026 | How responsibility and fairness are framed in public discourse, and which frames track offline protest. | $5–15k | Corpus built · 3,883 articles |
+| P5 | Cash or Cheap Fuel? Conjoint experiment, n≈2,000 | Whether people prefer universal cheap fuel or targeted cash, and how trust and perceived corruption shape that — directly informing the choice the government faces this quarter. | $8–15k | Can embed in P1 |
+| P6 | Whose Mobility? Gender module, paired-respondent subsample | How the fuel shock reshapes gender inequality inside the household — who cuts back first, whose mobility is curtailed, and the gender gap in awareness. | $20–35k | Pairs with P1 |
+
+### 06 · Three ways in: What would actually help
+
+- If you research: bring an institutional home. Almost every serious funder needs a PhD-holding PI or an institutional host, so that is the binding constraint — ahead of money. A sampling frame, IRB cover, or a senior co-investigator unblocks everything downstream. Sociologists, anthropologists and agricultural economists especially: the economics is the easy half. [What's open](/research/r1_Fuel/collaborate/)
+- If you just read this: send it to one person who can act. A journalist covering the next CPI print. Someone at BIGD, SANEM, CPD or PPRC. A programme officer at a funder. A friend who farms.
+- Or reply with a correction. Every derived figure on this site is marked est. and its method is shown. If one of them is wrong, that is worth more to the project than agreement. Corrections get logged in public. [Email the project](mailto:hello@blankframe.tech?subject=r1_Fuel)
+
+More pages: [the analysis](/research/r1_Fuel/findings/) · [research plan](/research/r1_Fuel/proposal/) · [data and method](/research/r1_Fuel/data/) · [status and changelog](/research/r1_Fuel/status/) · [collaborate](/research/r1_Fuel/collaborate/) · [funding](/research/r1_Fuel/support/) (r1_Fuel is independently funded and is not seeking donations or grants).
+
+---
+
+## Bijoy to Unicode converter
+
+URL: https://www.blankframe.tech/tools/bijoy-to-unicode/
+
+Turn Bijoy (SutonnyMJ) Word files into Unicode Bangla, with the layout kept. The conversion runs in your browser: your files are never uploaded.
+
+Only .docx files. For an old .doc or .dot file, open it in Word, choose File → Save As → Word Document (.docx), then use that file. The result uses the Nirmala UI font. Words listed under "check by hand" may have converted wrongly, so read them against the original, especially in legal text.
+
+---
+
+## Taka Note Check
+
+URL: https://www.blankframe.tech/tools/taka-check/
+
+The page is in English and Bangla; the English text is below. The exact check list changes with the note you pick (৳1000, ৳100, ৳50 or ৳20).
+
+# Is this taka note real?
+
+Pick your note, then go through the checks: feel it, tilt it, hold it to the light. A forger can copy one or two features. A real note has all of them. New series · ৳1000, ৳100, ৳50, ৳20. Coloured boxes on the note pictures mark where each security feature sits.
+
+### 1. Feel it
+
+Run your thumb over the front of the note. No tools needed.
+
+- Raised lines (intaglio print): six slanted lines on the right side of the front stand up from the paper. You can feel them with a fingertip.
+- Raised circles for the visually impaired (six on the ৳1000, three on the ৳100, two on the ৳50): bottom right of the front. Made for blind users, so they must be bumpy, not flat.
+
+### 2. Tilt it
+
+Move the note back and forth under a light and watch the colours change.
+
+- Colour-shifting 1000: the big "1000" in the top-right corner of the front turns from magenta to green, and a small hidden "1000" appears inside it at an angle.
+- Colour-shifting 100: the big "100" in the top-right corner of the front turns from gold to green.
+- Security thread: the thread on the left of the front shows the note's value and changes from red to green as you tilt. On the 1000, it also carries the Bangladesh Bank monogram.
+- Shiny gold stripe (iridescent stripe): on the back, a light golden vertical stripe reads "BANGLADESH BANK".
+- Hidden value (hidden text): hold the note flat at eye level and look along the black patch in the middle of the bottom border on the front. The value appears.
+
+### 3. Hold it up to the light
+
+Look through the note at a window or a bulb.
+
+- Tiger watermark: a Royal Bengal Tiger's face, with a brighter value and the Bangladesh Bank monogram below it.
+- See-through number (see-through image): just right of the governor's signature, broken marks on the front and back line up into the value.
+
+### 4. With a magnifier or UV light
+
+A magnifying glass, a phone camera zoomed in, or the UV detector at a shop or bank.
+
+- Tiny text (microprint), ৳1000: front, left side: "BANGLADESH BANK" printed vertically under the "BANGLADESH BANK" label. Back: behind the "1000" at top left and bottom, "BANGLADESH BANK" and "ONE THOUSAND TAKA" repeat in tiny letters.
+- Tiny text (microprint), ৳100: front, left of the security thread: "BANGLADESH BANK" and "100 Taka" printed vertically. Back: "BANGLADESH BANK" and the value.
+- Tiny text (microprint), ৳50: front: "BANGLADESH BANK" on both sides of the caption "Ahsan Manzil, Dhaka". Back: "BANGLADESH BANK" and the value.
+- Tiny text (microprint), ৳20: front right and back left: "BANGLADESH BANK" printed vertically inside the fine wavy pattern.
+- Glow under UV (UV invisible fluorescence ink), ৳1000: under a UV lamp, a blooming water lily (shapla) with leaves and a bud glows magenta in the background of the front.
+
+### If a check fails
+
+- Compare it side by side with a note you got from a bank or ATM. Most fakes look wrong next to a real one.
+- Don't pass it on. Take it to a bank branch and ask the teller to check it.
+- This list covers the new series only (governor Ahsan H. Mansur's signature, theme "Historical and Archaeological Architecture of Bangladesh"). Older notes have different features: see [Bangladesh Bank's note guide](https://www.bb.org.bd/en/index.php/currency/note).
+
+---
+
+## TRACON
+
+URL: https://www.blankframe.tech/tracon/
+
+# TRACON
+
+Air traffic control for your AI coding agents. TRACON watches every Claude Code and Antigravity session on your Mac, across all your Claude profiles, and shows each one as a flight on a radar. You see which agent is working, which one is waiting on you, and when two of them are editing the same file.
+
+Beta 0.1 · macOS · MIT licensed. [Download beta for macOS](https://github.com/the-abraar/TRACON/releases/tag/beta_0.1) · [Source on GitHub](https://github.com/the-abraar/TRACON)
+
+### Why it exists
+
+Running one agent is easy. Running several, across a few accounts and terminal tabs, means an agent can sit for an hour on a [y/n] prompt you never saw, two sessions can quietly write the same file, and tokens burn where you can't see them. TRACON keeps the whole picture so you don't have to.
+
+### What it does today
+
+- Live fleet radar: one card per active session: callsign, plan, state, the tool running right now, subagents, burn rate and token totals.
+- Holding alerts: when a session stops to wait for you, its card pulses amber, a chime plays and your Mac shows a notification.
+- Collision warnings: two sessions writing the same file within five minutes get a red card, before it turns into a merge conflict.
+- Execution graph: open any session to see its turns, tool calls and subagents as a graph, with latency and token badges on each step.
+- Terminal too: run `tracon` for a live radar right in your terminal, or `tracon status` for a one-shot snapshot.
+- Many profiles, two runtimes: reads every Claude Code config folder on the machine plus Antigravity transcripts, side by side.
+
+### Answer from anywhere
+
+Leave long sessions running at home and answer them from your phone or another laptop. The Flight Deck installs as an app on iOS, Android, Windows, Linux and macOS. It lists every question, plan approval and permission prompt your Claude sessions are holding, sends your answer back, and the session carries on.
+
+- Only while you're away: by default prompts go to your phone after three minutes without keyboard or mouse input on the Mac. Touch the Mac and they go back to the terminal.
+- Private by design: devices connect over your own Tailscale network, with a device token on every request. Nothing is exposed to the internet, and pushes are end-to-end encrypted.
+- Opt-in: answering remotely needs `tracon hooks install`. Without it, or when TRACON isn't running, Claude Code behaves exactly as before.
+
+Antigravity sessions show as holding but can only be answered at the Mac.
+
+### Read-only, local only
+
+TRACON reads session transcripts from your Claude Code and Antigravity folders. It never writes to them and needs no changes to your CLI tools. The engine listens on 127.0.0.1, so the data stays on your machine. The one exception is opt-in: `tracon hooks install` adds two hooks to each profile's settings (with backups), and `tracon hooks uninstall` removes exactly those two.
+
+### Get the beta
+
+With Homebrew (no Gatekeeper warning, picks the right chip):
+
+    brew install the-abraar/tap/tracon && tracon
+
+Or download a zip from the [beta release](https://github.com/the-abraar/TRACON/releases/tag/beta_0.1): arm64 for Apple Silicon, x64 for Intel. It is one self-contained file, no Node or git needed.
+
+1. Unzip it. The build isn't notarized yet, so run `xattr -d com.apple.quarantine tracon` once in that folder.
+2. `./tracon` opens the radar in your terminal. Press w for the browser Flight Deck, q to quit.
+3. `./tracon start` runs the browser Flight Deck instead.
+
+Beta: macOS only, Windows untested. The pixel-art "Ops Lounge" view, file heatmap and rate-limit forecasting are planned, not built yet.
+
+---
+
+## PoreDekho VTO
+
+URL: https://www.blankframe.tech/poredekho-vto/
+
+# PoreDekho try-on.
+
+Your shoppers open a link, point their phone's front camera at themselves, and see your earrings or necklace on their own face before they order. It runs in the browser, so there is no app to install.
+
+- Free pilot for Bangladeshi online jewellery sellers: up to 5 products, 4 to 6 weeks, no charge.
+- We turn your product photos into try-on links you can post on Facebook, Instagram or WhatsApp.
+- The camera picture is processed on the shopper's phone. It is never uploaded.
+- This is an early lab project. We want to learn whether try-on cuts returns, and we will share what we find with you.
+
+[Ask for a free pilot](mailto:hello@blankframe.tech?subject=PoreDekho%20free%20pilot) · [Try it on yourself](https://the-abraar.github.io/PoreDekho-VTO/tryon.html)
+
+---
+
+## ReserveMyTokens
+
+URL: https://www.blankframe.tech/reserve-my-tokens/
+
+Status on the home page: Concept. The page is a concept preview.
+
+# An AI Capacity Cooperative.
+
+Give when idle. Use when needed. Donate what matters. Turn your unused AI subscription and local compute into a shared public good.
+
+The rest of the page is a "Live Network Status" dashboard that, as the page says, simulates a high-scale network. Its numbers (users, tokens, compute, settlements, open-source project routing) are simulated, not real usage, and are left out here.
+
+---
+
+## The lab (Experiments)
+
+URL: https://www.blankframe.tech/experiments/
+
+One layer beneath the website.
+
+# The lab.
+
+New ideas land here first. Once they mature, they move up to [Products](/#products).
+
+- **PoreDekho VTO** (Computer Vision, free pilot): Phone-camera try-on for earrings and necklaces, in the browser. Testing with Bangladeshi online jewellery sellers: free pilot. [See the pilot](/poredekho-vto/)
+- **ReserveMyTokens** (AI Infrastructure, concept): A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. [View preview](/reserve-my-tokens/)
+- **FlowTrace** (Edge Analytics, experiment): Invisible local positioning and agentic analytics for physical venues, powered by passive BLE tracking. [View on GitHub](https://github.com/the-abraar/FlowTrace)
+- **Protiti** (Civic Tech, experiment): Protiti (প্রতীতি) — project for the DKC Fellowship 2026. [View project](/brand/protiti/)
+- **FretGPS** (Hardware, R&D): A positioning system for your fretboard: which string and fret every note came from, bends and mutes, as a live fret map. [View project](/fret-gps/)
+- **ITL_Reserver** (Systems, concept): Agentic resource coordination for complex, high-demand lab environments. [View idea](/itl-reserver/)
+- **Indriyo (ইন্দ্রিয়)** (Lab, archived): Rear blind-spot and closing-vehicle warnings for motorcyclists, from a tail camera. A lab benchmark on recorded dashcam clips, not shipped. [See the lab notes](/indriyo/)
+
+---
+
+## FretGPS
+
+URL: https://www.blankframe.tech/fret-gps/
+
+# FretGPS
+
+A positioning system for your fretboard. You play, and your phone shows which string and fret every note came from, how far you bent it, and which strings you muted, as a live animated fret map.
+
+Idea stage · Phase 0 measured · Open source. [Source on GitHub](https://github.com/the-abraar/FretGPS) · [Read the plan](https://github.com/the-abraar/FretGPS/blob/main/docs/PLAN.md)
+
+### Audio knows the pitch, not the place
+
+On a guitar the same E4 can be played in five spots: e 0, B 5, G 9, D 14, A 19. Every tuner, tab app and learning app has to guess which one you used.
+
+FretGPS measures the place. A removable clip at the bridge holds one sensor per string, so the string is measured instead of guessed. The pitch on that channel gives the fret, and the pitch curve gives the bend.
+
+Every sensing source, phone or hardware, emits the same note event, so the app doesn't care where it came from:
+
+    {"t": 12.48, "dur": 0.31, "string": 3, "fret": 5, "note": "C4", "hz": 261.6, "bend_cents": 100}
+
+### Can a phone skip the hardware?
+
+Phase 0 tested whether a plain recording of the guitar can produce the fret map. The prototype, fretmap.py, was scored against [GuitarSet](https://zenodo.org/records/3371780): 360 real acoustic-guitar recordings with the true string and fret of every note.
+
+- 82% notes found: single notes, note F1 with Basic Pitch. 71% for chord notes. A simulated cheap phone costs only 3.6 points.
+- 43% right string, audio alone: on lead lines, even with perfect pitches, using a least-hand-movement rule. A tuner app's "lowest fret" gets 31%.
+- 79–89% with a position hint: one "I'm around fret N" per take gives 79%; a rolling hint, like a camera would see, gives 89%. Ideal hints, so upper bounds.
+
+From a phone recording alone: which notes, single lines — mostly (82% F1); which notes, chords — partly (71% F1); which string and fret — a guess (43% on solos; 79–89% with a hand-position hint); bend amount in cents — yes, straight from the pitch curve; which strings are muted — no, audio only shows that a note stopped.
+
+On one GuitarSet solo: mic alone put 10 of 30 notes on the right string, the shape right and the place wrong. Adding "around fret 6": 23 of 30.
+
+Verdict: a phone gets you the notes and the bends, but only guesses the string. The string guess is mostly a "where is the hand" problem, which gives three tiers worth building in this order:
+
+1. Phone only. Free. Notes, bends, replay. The app's first data source.
+2. Phone + position hint. Tap the neck, let the camera watch your hand, or add a few-dollar distance sensor on the headstock. Tested next.
+3. The String-ID clip. Muting, exactly which strings rang, and a ≥ 95% string ID. The premium tier.
+
+Full write-up, recording protocol and sources: [phone-audio-experiment.md](https://github.com/the-abraar/FretGPS/blob/main/docs/phone-audio-experiment.md).
+
+### The String-ID clip
+
+Six piezo sensors, one per string, feed a buffer and band-pass filter, a multichannel audio ADC and an ESP32-S3 that tracks pitch per string and streams note events to the app over BLE.
+
+- No modification: clips onto the bridge. No drilling or glue, and it moves between guitars.
+- String before pitch: each channel tracks one string, so a chord becomes six easy monophonic problems instead of one hard polyphonic one.
+- Muting becomes visible: a muted string's channel goes quiet, something no phone-only method can report.
+
+The page shows concept art and a concept poster; treat their numbers as the starting point, not the spec. What the concept art gets wrong: six 20–27 mm discs don't fit in the ~55 mm across the strings at the bridge. A TL072 isn't rated for 3.3 V, and 40–60 dB of gain would likely clip a piezo. An 80 Hz high-pass cuts the low E (82.4 Hz); use ~60 Hz. The ADS1115 is far too slow for audio. The app mock's "196.0 Hz, fret 3" on the G string is the open string. The real build is an MCP6004-class rail-to-rail op-amp, audio ADCs, an ESP32-S3, and a budget of ~$60–100, not "< $50". Details in [PLAN.md §6](https://github.com/the-abraar/FretGPS/blob/main/docs/PLAN.md#6-hardware-v0-the-concept-art-corrected).
+
+### Roadmap
+
+Every phase ends with a measurement, not a demo.
+
+| Phase | What | Exit criterion | Status |
+|---|---|---|---|
+| 0 | Phone only: audio → notes → string and fret guess | Note F1 ≥ 80% on single-note lines from your own phone | Prototype + GuitarSet measurement done; own recordings next |
+| 0b | Real position hints: your "around N", phone camera, headstock distance sensor | Right string ≥ 85% on your riffs | Next |
+| 1 | One piezo on the bench | Clean pitch on all six open strings and the 12th fret | Not started |
+| 2 | Two-channel crosstalk go/no-go | ≥ 12 dB separation between adjacent strings at the attack | Not started |
+| 3 | Six-channel clip + ESP32-S3 + BLE event stream | ≥ 95% string + fret · ≤ 50 ms pluck to screen · moves between guitars in < 10 s | Not started |
+| 4 | App: live fret map, bend meter, mute markers, replay, tab export | The replay matches what you played in a real practice session | Not started; can start now on phone-audio events |
+
+Parked until Phase 3 passes: the capacitive fretboard overlay, teacher dashboard, AI coach, analytics and cloud. "GPS" is a metaphor; there is no GPS module.
+
+### Would you use it?
+
+Before building any hardware, the page asks who wants this: three questions, no name and no email.
+
+### Try the phone-only prototype
+
+Python 3.11 and ffmpeg. Record a riff on your phone and get ASCII tab or JSON note events.
+
+    git clone https://github.com/the-abraar/FretGPS && cd FretGPS/experiments/phone-audio
+    python3.11 -m venv .venv && source .venv/bin/activate
+    pip install -r requirements.txt   # also needs ffmpeg (brew install ffmpeg)
+    python test_fretmap.py                             # self-check on a synthesized riff
+    python fretmap.py ~/Downloads/riff.m4a             # any phone recording → ASCII tab
+    python fretmap.py ~/Downloads/riff.m4a --around 7  # tell it roughly where your hand is
+    python fretmap.py ~/Downloads/riff.m4a --json
+
+---
+
+## Indriyo (ইন্দ্রিয়)
+
+URL: https://www.blankframe.tech/indriyo/
+
+Lab project (archived) · Lab benchmark, not shipped
+
+# The Sixth Sense for Motorcyclists.
+
+A lab prototype that explored turning a tail camera into blind-spot and closing-vehicle warnings with computer vision. It was benchmarked on recorded rear-camera clips, never shipped, and is archived. Nothing here is a safety device.
+
+Lab figures: 1.78 ms per frame (lab benchmark on an Apple M4 laptop, not on the pod hardware) · 170° dual tail field of view · ৳2,850 proof-of-concept hardware bill of materials. Product images on the page are concept renders, not a shipped product.
+
+The page has an in-browser simulator of how Indriyo tracks approaching vehicles, detects blind-spot occupancy, and triggers amber and red warnings.
+
+### The Indriyo architecture
+
+- Active Blind Spot Detection (BSD): monitors vehicles lingering in the 120°–165° left and right rear quadrants. Triggers a solid amber peripheral border so you know a vehicle is there without breaking head posture.
+- Predictive Time-to-Collision (TTC): uses optical expansion (tau theory) and relative velocity vectoring. Differentiates between a car pacing safely behind and a high-speed vehicle on a collision course (< 1.8 s TTC).
+- Context-adaptive telemetry: connects to bike speed via OBD-II, GPS, or ThrottleIQ middleware. Scales sensitivity dynamically: stopped at a red light, approaching traffic triggers alerts from further away.
+- Peripheral UX: solid amber draws gentle attention; rapidly flashing red calls for evasive action.
+- Stealth tail pod design: dual waterproof miniature lenses tuck beneath the pillion seat or license plate bracket.
+- ThrottleIQ smartphone bridge: the mounted phone is the AI brain via a drop-in Flutter module. The phone ingests the ESP32 Wi-Fi feed, runs YOLO inference, and provides helmet audio warnings.
+
+The page also compares Indriyo's design with Ride Vision 2, Garmin Varia Radar and the Chigee AIO-5 smart dash (left out here; see the page).
+
+### Build your prototype in Bangladesh
+
+Off-the-shelf components sourced locally (TechShopBD, BDTronics, Daraz). Estimated hardware cost: ৳2,850.
+
+Motorcycle-safe wiring: the switched 12 V line (license plate / tail light) goes through a 3 A inline fuse to an LM2596 buck converter, whose 5.1 V output feeds the left and right ESP32-CAM boards, each with a 1000 µF capacitor across power and ground.
+
+1. Calibrate the potentiometer first. Factory buck converters often ship set to 10–12 V. Turn the adjustment screw until a multimeter reads exactly 5.1 V before plugging in the ESP32s.
+2. Anti-brownout capacitors. Solder one 1000 µF 16 V electrolytic capacitor across the 5 V and GND pins of each ESP32 board to absorb Wi-Fi transmission spikes and stop reboots.
+3. Vibration locking. Engine vibration can drift adjustment screws. Add a drop of clear nail polish or silicone adhesive to lock the screw head.
+
+### 3D models, quantized AI and road benchmarks
+
+- Dual-camera tail pod (STL, 14.4 KB): tail pod with 15° outward splay for dual ESP32-CAMs, rain lens visors, cable relief canal, and M4 mounting brackets. [Download](/indriyo/assets/downloads/dual_cam_tail_pod.stl)
+- Handlebar display hood (STL, 16.9 KB): anti-glare cradle for a 5" display or phone with a 28 mm glare hood, USB cable pass-through, and 22 mm / 28 mm bar clamps. [Download](/indriyo/assets/downloads/handlebar_display_hood.stl)
+- Real-road benchmark (HTML report): lab benchmark of 180 frames of recorded motorcycle rear dashcam footage (day and night), run on an Apple M4 laptop, not on the pod hardware. 1.78 ms average per frame. Not shipped. [View report](/indriyo/benchmark_report.html)
+- Quantized INT8 model (ONNX, 3.34 MB): YOLOv8n object detection quantized for mobile CPUs and edge NPUs. [View on GitHub](https://github.com/blankframe-tech/Indriyo)
+
+Concept renders and cockpit UI captures from the lab prototype are on the page. Indriyo did not launch.
+
+---
+
+## ITL_Reserver
+
+URL: https://www.blankframe.tech/itl-reserver/
+
+# ITL_Reserver
+
+Coming soon. Agentic coordination for the Intelligent Labs network. (On the lab page: agentic resource coordination for complex, high-demand lab environments. Concept.)
+
+---
+
+## Protiti
+
+URL: https://www.blankframe.tech/brand/protiti/
+
+# Protiti
+
+প্রতীতি — from doubt to certitude. A prototype evidence vault for women facing online harassment in Bangladesh. It keeps screenshots, photos and notes in an encrypted vault and drafts a General Diary text for manual filing. Research prototype; Flutter (DKC Fellowship).
+
+Research prototype. It is not for real use: unsafe for survivors until a security expert and a field partner have reviewed it, and no lawyer has reviewed whether its output is admissible. The page describes the design only (its look, colour and type within the BlankFrame brand).
+
+---
+
+## Terracotta Tales (from our collaborators)
+
+URL: https://www.blankframe.tech/shifa/terracotta-tales/
+
+Artisan craft · Student micro-enterprise
+
+# Handcrafted Earth. Self-Funded Independence.
+
+In one year, sociology undergraduate Farzana Reza Shifa turned heritage Bengal terracotta pottery into a thriving independent business—generating ৳2.5 Lakhs BDT (250,000 BDT) in revenue to completely finance her university tuition and living costs at SUST.
+
+As stated on the page: 1-year revenue ৳2.5L (over ৳2,50,000 BDT through direct retail and bespoke gift packages); 100% self-funded university fees, housing and food at SUST without student debt; sourced from regional master potters and distributed across Dhaka, Sylhet and Chittagong; under 1% transit breakage with straw-cushioned organic packing.
+
+### Turning Bengal silt into financial freedom.
+
+Most student ventures begin with drop-shipping or digital gigs. Terracotta Tales was rooted in physical earth, negotiating directly with master craftspersons, mastering supply chain fragility, and creating a modern appetite for sustainable earthenware.
+
+1. The catalyst and vision. Moving from Viqarunnisa Noon in Dhaka to Shahjalal University of Science & Technology (SUST) in Sylhet, Shifa faced the sudden economic reality of funding university life independently. Rather than taking loans or relying on family, she noticed the timeless elegance of local artisan pottery and identified an untapped urban market for aesthetic, non-toxic, handmade clayware.
+2. Artisan partnerships. She traveled directly to potter communities (pal para / mrittika shilpi), skipping predatory middlemen. Shifa worked alongside traditional potters to co-design modern silhouettes: ergonomic tea mugs with geometric relief carvings, botanical planter pots with internal moisture balance, and glazed culinary mortar sets.
+3. The fragility equation. Shipping fired clay across Bangladesh courier networks is an operational nightmare. Through systematic drop-testing, Shifa engineered an all-natural packaging system using compressed rice straw, corrugated pulp, and biodegradable bindings. The result was an under-1% damage rate across hundreds of shipments.
+4. Organic digital storytelling. With a phone camera, natural window light, and an eye for warmth, Shifa produced calm, honest product videos. By demonstrating morning tea rituals and succulent potting, she generated customer interest without paid ad spend, building a community of repeat buyers.
+5. Notion-powered operations. Every transaction, vendor lead time, profit margin, and customer address was logged in a custom-built Notion database. This gave angel backers and collaborators full transparency into cash flows and unit-level margins.
+6. Self-funded graduation. Terracotta Tales grossed over 2.5 Lakhs BDT in its first 12 months. Every penny earned paid for semester tuition, books, rent, and daily living. It also gave Shifa first-hand operational experience.
+
+"Raising money is one problem. Turning that money into a business that actually survives is a bigger one — I've solved both for myself, and I want to help other entrepreneurs solve the second." — Farzana Reza Shifa, Founder, Terracotta Tales · SUST Sociology Graduate
+
+The page includes a photo gallery of the pieces: tea cups, planters, a mortar and pestle, a cutout clay lamp, a folk-art wall plate and a rickshaw-art vessel.
+
+Farzana is a Sociology graduate from Shahjalal University of Science & Technology (SUST). Her experience building Terracotta Tales—from seed fundraising and artisan negotiations to packaging and social media growth—informs her current work in entrepreneurship development, market linkages, and digital business infrastructure. [Full CV](/shifa/)
+
+---
+
+## Field Research & Ethnography (from our collaborators)
+
+URL: https://www.blankframe.tech/shifa/research/
+
+Applied economic ethnography · Rural enterprise
+
+# Ground-Level Truths. Unseen Value Chains.
+
+Fieldwork by Farzana Reza Shifa on informal micro-economies across Bangladesh. Investigating how nomadic producers, rural artisans, and independent entrepreneurs survive market asymmetries, seasonal shocks, and middleman capture.
+
+Featured field site: Panchagarh, the northernmost border district and the epicenter of the seasonal commercial litchi bloom. Harvest window: 18–22 days of floral nectar before flower-drop. Wholesale vs retail: a 3.8× gap — beekeepers receive ৳280–৳350/kg; urban retail commands ৳1,000–৳1,400/kg. Pollination bonus: apiaries increase orchard fruit set without a fee (+25%).
+
+### Case study 01: Lichur Modhu — the migratory beekeepers of Panchagarh
+
+Every spring, when hundreds of acres of commercial litchi orchards across Panchagarh burst into flower, an informal army of nomadic apiarists arrives with truckloads of beehive boxes. This is the micro-economy of unifloral litchi honey (লিচুর মধু).
+
+1. The ecological and agrarian symbiosis. Orchard leasers and beekeepers operate an informal barter pact. The beekeepers place dozens of multi-tier wooden apiary boxes under the litchi canopy. While worker bees gather nectar from the blossoms, their pollination activity boosts fruit set by 20% to 30%. Neither party charges the other a fee.
+2. The hyper-compressed harvest window. Unlike mustard honey (Shorishar Modhu), which blooms across winter, litchi flowers last barely three weeks. A single prolonged hailstorm or sudden heat wave can scorch the blossoms overnight. Beekeepers work around the clock, uncapping honeycomb frames with hot knives and spinning them in centrifugal extractors inside field tents.
+3. Middleman monopsony and distress selling. Because beekeepers must quickly migrate their colonies to the Sundarbans or Dinajpur once the bloom ends, they cannot afford heavy drum storage or long-term logistics. Intermediaries from metropolitan processing brands buy raw honey in 40 kg plastic barrels at distressed prices (৳250–৳350/kg), capturing most of the consumer surplus.
+4. The "A Solid Modhu" micro-retail model. In response, local beekeepers like Mahmud have begun piloting on-orchard retail stalls, with banners stating "Own farm 100% pure litchi honey" (এ সলিড মধু). By retailing directly to highway travelers and regional buyers at ৳600/kg, they double their margins while educating consumers on the natural crystallizing of raw litchi honey.
+
+"When raw litchi honey crystallizes into a smooth, creamy texture in winter, urban buyers panic and accuse farmers of adding sugar. That single consumer misunderstanding gives corporate aggregators the excuse to over-heat and pasteurize honey—destroying the very enzymes people pay for." — Field notes, Panchagarh orchard log
+
+The page includes field video of an apiary inspection in the orchard, and photos of the farm banner, the colony, the hive boxes and interviews with apiarists.
+
+### Field studies and informal economies
+
+- Lichur Modhu: Migratory Apiaries (active case study): the seasonal micro-economics, wholesale margins, and value chain capture of unifloral litchi honey in Panchagarh, North Bengal.
+- Terracotta Craft & Potter Settlements (applied micro-enterprise): direct sourcing from pal para artisans, packaging logistics, and generating ৳2.5L to self-fund university studies. [View showcase](/shifa/terracotta-tales/)
+- Women's Financial Inclusion & Micro-Retail (in fieldwork / upcoming): how female micro-entrepreneurs navigate microfinance repayment schedules, emergency liquidity, and household bargaining power. Field log publishing soon, 2026.
