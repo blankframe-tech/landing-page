@@ -8,6 +8,11 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 
 - [Websites in 7 days](https://www.blankframe.tech/web/): Websites for shops, clinics, workshops and new businesses in Bangladesh: up to 5 pages in Bangla and English, WhatsApp, call and Messenger buttons, Google Business Profile set up, an enquiry form, live on your domain in 7 days. ৳15,000 one-time build; optional care ৳2,000/month. Branding (logo, style guide, templates, promo posters) quoted in writing on request.
 
+## Teaching
+
+- [AI Coding for Software Engineers](https://www.blankframe.tech/teach/ai-coding/): Free, open course by Abrar Masud Nafiz on coding with AI agents without vibe coding: plan, test and review what the agent writes, get real work out of free and low-cost models, and take it to production. Ten modules and a capstone; lessons 1 (the six-step loop) and 2 (token costs, with a calculator) published, the rest outlined. A paid six-week cohort adds code review; dates and price not set.
+- [AI Coding for Software Engineers, in Bangla](https://www.blankframe.tech/teach/ai-coding-bn/): The same course and lessons in Bangla.
+
 ## Products and tools
 
 - [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Android beta.

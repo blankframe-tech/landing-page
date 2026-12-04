@@ -747,6 +747,11 @@
   .flows span{ font-weight: 600; border-radius: 999px; padding: 4px 12px; background: #fff; border: 1px solid var(--line); }
   .flows .in{ color: #15803D; } .flows .out{ color: #C2410C; } .flows .give{ color: var(--accent); }
 
+  /* Teaching: the six-step loop as chips; the agent's step is filled */
+  .d-teach{ flex-direction: row; flex-wrap: wrap; align-content: center; justify-content: center; gap: 8px; padding: 0 24px; }
+  .d-teach span{ font-weight: 600; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; color: var(--ink-soft); }
+  .d-teach .ag{ background: var(--accent); border-color: var(--accent); color: #fff; }
+
   /* The lab */
   .lab-grid{ display: grid; grid-template-columns: repeat(7, 14px); gap: 12px; }
   .lab-grid i{ width: 14px; height: 14px; border-radius: 4px; background: var(--line); animation: blink 3.6s infinite; }
@@ -925,6 +930,7 @@
       <a href="#capabilities">Capabilities</a>
       <a href="#clients">Clients</a>
       <a href="/web/">Web &amp; brand</a>
+      <a href="/teach/ai-coding/">Teach</a>
       <a href="#newsletter">Newsletter</a>
     </div>
     <a class="btn" href="mailto:hello@blankframe.tech">Get in touch</a>
@@ -1110,6 +1116,18 @@
           <h3>ReserveMyTokens</h3>
           <p class="desc">A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source.</p>
           <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Concept</span><span class="prod-go">View preview</span></div>
+        </div>
+      </a>
+
+      <a class="prod" href="/teach/ai-coding/">
+        <div class="demo d-teach" aria-hidden="true">
+          <span>define done</span><span>slice</span><span>brief</span><span class="ag">agent writes</span><span>verify</span><span>review</span>
+        </div>
+        <div class="prod-body">
+          <div class="prod-meta"><span class="focus-num">10</span><span class="focus-tag">Teaching</span></div>
+          <h3>AI Coding for Software Engineers</h3>
+          <p class="desc">A free, open course in English and Bangla: plan, test and review what a coding agent writes, and get real work out of free and low-cost models.</p>
+          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Lessons 1&ndash;2 out</span><span class="prod-go">Start lesson 1</span></div>
         </div>
       </a>
 
