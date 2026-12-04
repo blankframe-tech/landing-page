@@ -8,6 +8,11 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 
 - [Websites in 7 days](https://www.blankframe.tech/web/): Websites for shops, clinics, workshops and new businesses in Bangladesh: up to 5 pages in Bangla and English, WhatsApp, call and Messenger buttons, Google Business Profile set up, an enquiry form, live on your domain in 7 days. ৳15,000 one-time build; optional care ৳2,000/month. Branding (logo, style guide, templates, promo posters) quoted in writing on request.
 
+## Teaching
+
+- [AI Coding for Software Engineers](https://www.blankframe.tech/teach/ai-coding/): Free, open course by Abrar Masud Nafiz on coding with AI agents without vibe coding: plan, test and review what the agent writes, get real work out of free and low-cost models, and take it to production. Ten modules and a capstone; lessons 1 (the six-step loop) and 2 (token costs, with a calculator) published, the rest outlined. A paid six-week cohort adds code review; dates and price not set.
+- [AI Coding for Software Engineers, in Bangla](https://www.blankframe.tech/teach/ai-coding-bn/): The same course and lessons in Bangla.
+
 ## Products and tools
 
 - [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Android beta.
@@ -209,6 +214,34 @@ Brand identity, logo, style guide, ready-made Canva templates, promo posters and
 - How do I pay? bKash or bank transfer. Care is billed monthly from the month after launch.
 
 Contact: WhatsApp 01327 045005 · hello@blankframe.tech
+
+---
+
+## AI Coding for Software Engineers (/teach/ai-coding/)
+
+URL: https://www.blankframe.tech/teach/ai-coding/ · Bangla: https://www.blankframe.tech/teach/ai-coding-bn/
+
+# Code with AI. Stay the engineer.
+
+A free, open course on building real software with AI coding agents: plan before you prompt, make the agent prove its work, read every line you merge, and do it on free or low-cost models. Written for students and junior engineers who pay for tokens out of their own pocket. About 80% is free on the page, in English and Bangla; every lesson ends in an exercise on a real repo. It is not a power-user tour of one tool: parallel agents and custom tool servers come up once, near the end.
+
+The loop: 1 define done, 2 slice, 3 brief, 4 agent writes, 5 verify, 6 review and commit. The agent owns one step of six.
+
+Syllabus (10 modules + capstone; 01 and 02 published, the rest outlined):
+- Part A, Foundations: 01 The loop, not the vibe · 02 Tokens cost money · 03 A setup that costs nothing
+- Part B, The habits: 04 Plan before you prompt · 05 Make the agent prove it · 06 Read what you didn't write · 07 Teach the repo to the agent
+- Part C, Learn and ship: 08 Build to learn, not only to ship · 09 From prototype to production · 10 When one agent isn't enough
+- Capstone: ship a small real project with a plan, a test gate, a review log and a cost log.
+
+Lesson 1, The loop, not the vibe: vibe coding is fine for throwaways but fails for anything you ship or want to learn from. The explain-back rule: if you can't explain a line to a teammate, it doesn't get merged. Commit before every agent step; two failed attempts at the same slice means revert and re-brief. Verify the truth, not just the build. Exercise: one feature in three or more loops, with a loop log.
+
+Lesson 2, Tokens cost money: an agent re-sends its whole context every turn, so total input grows with the square of session length (example: one 40-turn session at 15k starting context and +3k a turn sends about 2.94M input tokens; four 10-turn sessions send about 1.14M). Five levers: one task per session, feed less, fail fast, keep the prompt prefix stable for caching, route by difficulty (strong model plans, cheap or free model builds, you plus a second model review). Free tiers change often; free often means prompts become training data, so never paste keys, client or employer code. Exercise: the same task on a frontier model, a budget or free model, and plan-strong/build-cheap, with a cost log. The page has an interactive cost calculator with example prices.
+
+Cohort (paid, optional): six weeks, one live session a week, review of pull requests and logs, office hours, capstone feedback and a demo day. Dates and price not set; reduced rate for students.
+
+Teacher: Abrar Masud Nafiz, product engineer in Dhaka and founder of BlankFrame. Built a live in-app AI chatbot alone with Claude Code and Botpress in two weeks; ThrottleIQ runs 2,100+ automated tests behind one command; enforced code-quality checks on AI-generated modules at Samsung R&D Institute Bangladesh; built TRACON; taught Python and Logic Design workshops at Dhaka University and mentored 50+ students.
+
+Contact: hello@blankframe.tech · WhatsApp 01327 045005
 
 ---
 

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Coding for Software Engineers: stay the engineer, on a budget · BlankFrame</title>
+<meta name="description" content="A free, open course on coding with AI agents without becoming a vibe coder: plan, test and review what the agent writes, get real work out of free and low-cost models, and take it to production. Syllabus and the first two lessons, free.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://www.blankframe.tech/teach/ai-coding/">
+<link rel="alternate" hreflang="en" href="https://www.blankframe.tech/teach/ai-coding/">
+<link rel="alternate" hreflang="bn" href="https://www.blankframe.tech/teach/ai-coding-bn/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="AI Coding for Software Engineers: stay the engineer, on a budget">
+<meta property="og:description" content="Plan, test and review what the agent writes. Get real work out of free and low-cost models. Syllabus and the first two lessons, free.">
+<meta property="og:url" content="https://www.blankframe.tech/teach/ai-coding/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlankFrame">
+<meta property="og:image" content="https://www.blankframe.tech/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/brand/tokens.css">
+<link rel="stylesheet" href="/teach/ai-coding/course.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+  <a class="home" href="/"><img src="/favicon.svg" width="26" height="26" alt=""><span>BlankFrame</span></a>
+  <nav class="lang" aria-label="Language"><span aria-current="page">English</span><a href="/teach/ai-coding-bn/" hreflang="bn" lang="bn">বাংলা</a></nav>
+</div>
+
+<header class="hero">
+  <div>
+    <p class="eyebrow"><span class="chip">Free, open course</span><span class="chip">10 modules + capstone</span><span class="chip done">Lessons 1–2 published</span></p>
+    <h1>Code with AI. <span class="serif">Stay the engineer.</span></h1>
+    <p class="lede">A practical course on building real software with AI coding agents: plan before you prompt, make the agent prove its work, read every line you merge, and do it on free or low-cost models. Written for students and junior engineers who pay for tokens out of their own pocket, and useful to anyone who wants to stay in the loop instead of vibe coding.</p>
+    <div class="row">
+      <a class="btn ink" href="#lesson-1">Start lesson 1</a>
+      <a class="btn light" href="#journey">See the syllabus</a>
+    </div>
+    <ul class="ticks">
+      <li>About 80% free, on this page</li>
+      <li>English and বাংলা</li>
+      <li>Every lesson ends in an exercise on a real repo</li>
+    </ul>
+  </div>
+  <figure class="bare">
+    <svg viewBox="0 0 320 320" role="img" aria-labelledby="loop-t loop-d">
+      <title id="loop-t">The loop</title>
+      <desc id="loop-d">Six steps in a circle around you: define done, slice, brief, generate, verify, review and commit. Only generate is the agent's step.</desc>
+      <circle class="s-line" cx="160" cy="160" r="118" stroke-width="2" stroke-dasharray="4 6"/>
+      <g class="spin"><circle class="f-accent" cx="278" cy="160" r="5"/></g>
+      <circle class="f-ink" cx="160" cy="160" r="54"/>
+      <text class="t-on t-bold" x="160" y="156" text-anchor="middle" font-size="18">YOU</text>
+      <text class="t-on" x="160" y="176" text-anchor="middle" font-size="9.5" opacity="0.8">intent · judgment</text>
+      <text class="t-on" x="160" y="188" text-anchor="middle" font-size="9.5" opacity="0.8">accountability</text>
+      <g font-size="12" text-anchor="middle">
+        <rect class="f-card" x="112" y="25" width="96" height="34" rx="17"/><text x="160" y="46">1 Define done</text>
+        <rect class="f-card" x="206" y="84" width="110" height="34" rx="17"/><text x="261" y="105">2 Slice</text>
+        <rect class="f-card" x="206" y="202" width="110" height="34" rx="17"/><text x="261" y="223">3 Brief</text>
+        <rect class="f-accent" x="112" y="261" width="96" height="34" rx="17"/><text class="t-on t-bold" x="160" y="282">4 Agent writes</text>
+        <rect class="f-card" x="4" y="202" width="110" height="34" rx="17"/><text x="59" y="223">5 Verify</text>
+        <rect class="f-card" x="4" y="84" width="110" height="34" rx="17"/><text x="59" y="105">6 Review, commit</text>
+      </g>
+    </svg>
+    <figcaption>The loop. The agent owns one step of six; the other five are yours.</figcaption>
+  </figure>
+</header>
+
+<nav class="toc" aria-label="On this page">
+  <a href="#why">Why this course</a><a href="#journey">The journey</a><a href="#lesson-1">Lesson 1: The loop</a><a href="#lesson-2">Lesson 2: Tokens cost money</a><a href="#free">What's free</a><a href="#teacher">Who's teaching</a><a href="#join">Join</a>
+</nav>
+
+<section id="why" aria-labelledby="why-h">
+  <h2 id="why-h">Most AI coding courses assume a <span class="serif">big budget</span>.</h2>
+  <p class="lede">The best ones are taught by engineers with decades of mileage, pushing frontier models to their limits: parallel subagents, custom tool servers, big monthly plans. Learn from them if you can. This course covers the part they skip: the habits that make an agent useful when every token comes out of your own pocket.</p>
+  <div class="grid">
+    <div class="card"><h3>Stay in the loop</h3><p>Vibe coding is fine for a throwaway. For anything you ship or want to learn from, you plan, slice, verify and review. The agent types; you stay the engineer.</p></div>
+    <div class="card"><h3>Make cheap models work</h3><p>Free tiers, budget APIs and local models can do real work with a tight brief and short sessions. They also punish vague prompts faster than frontier models do, which makes them good teachers.</p></div>
+    <div class="card"><h3>Build things you learn from</h3><p>If the agent writes everything, you finish with a project and none of the skill. You'll learn which parts to hand off and which to write yourself.</p></div>
+    <div class="card"><h3>Take it to production</h3><p>A prototype is the easy part. Tests, CI gates, secrets, deploys and rollbacks are what make agent-written code safe to run for real users.</p></div>
+  </div>
+  <div class="callout"><p><strong>What this course is not:</strong> a power-user tour of one tool. Running agents in parallel and wiring custom tool servers come up once, near the end, and only as much as a solo engineer needs.</p></div>
+</section>
+
+<section id="journey" aria-labelledby="journey-h">
+  <h2 id="journey-h">The <span class="serif">journey</span>.</h2>
+  <p class="lede">Ten modules in three parts, then a capstone. Each module lists what you'll be able to do and the exercise that proves it. Lessons go up here as they're written; open any stop to see its plan.</p>
+  <ol class="journey">
+    <li class="part-row"><span class="part">Part A · Foundations</span></li>
+    <li><span class="stop done">01</span><details open><summary><h3>The loop, not the vibe</h3><span class="chip done">Published</span></summary><p><b>You'll be able to</b> run a six-step loop around an agent, spot when you've slipped into vibe mode, and undo a bad step in seconds.</p><p><b>Exercise:</b> ship one small feature in at least three loops and keep a loop log. <a href="#lesson-1">Read it</a></p></details></li>
+    <li><span class="stop done">02</span><details><summary><h3>Tokens cost money</h3><span class="chip done">Published</span></summary><p><b>You'll be able to</b> estimate what a session costs before you start, cut it with five levers, and route work between a strong model and a cheap one.</p><p><b>Exercise:</b> run one task on two models with the same brief and fill in a cost log. <a href="#lesson-2">Read it</a></p></details></li>
+    <li><span class="stop">03</span><details><summary><h3>A setup that costs nothing</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> set up an open-source agent harness with a free or budget model, keep keys and private code out of prompts, and use git as your undo button.</p><p><b>Exercise:</b> fork the course starter repo, get the agent to pass its first failing test, and commit.</p></details></li>
+    <li class="part-row"><span class="part">Part B · The habits</span></li>
+    <li><span class="stop">04</span><details><summary><h3>Plan before you prompt</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> write a one-page PRD and a build plan the agent works from, slice it into verifiable steps, and keep the plan file updated as the work moves.</p><p><b>Exercise:</b> plan a small app before writing any code; a classmate (or a second model) reviews the plan.</p></details></li>
+    <li><span class="stop">05</span><details><summary><h3>Make the agent prove it</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> write the test first and let the agent make it pass, put the whole project behind one check command, and refuse "done" without green output.</p><p><b>Exercise:</b> add a <code>check.sh</code> gate to your project and fix everything it catches.</p></details></li>
+    <li><span class="stop">06</span><details><summary><h3>Read what you didn't write</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> review an agent's diff with a checklist, use a second cheap model as a reviewer, and check output for truth as well as for whether it compiles.</p><p><b>Exercise:</b> review three agent-written pull requests and find what each one got wrong.</p></details></li>
+    <li><span class="stop">07</span><details><summary><h3>Teach the repo to the agent</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> write a short <code>AGENTS.md</code> with your conventions, commands and no-go zones, so a small model makes fewer wrong guesses and spends fewer tokens exploring.</p><p><b>Exercise:</b> measure the same task before and after adding an instructions file.</p></details></li>
+    <li class="part-row"><span class="part">Part C · Learn and ship</span></li>
+    <li><span class="stop">08</span><details><summary><h3>Build to learn, not only to ship</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> pick the core of a project and write it yourself, hand off the scaffolding, and use the agent as a tutor that asks you questions instead of giving you answers.</p><p><b>Exercise:</b> build one project where you hand-write the core and can explain every line of it.</p></details></li>
+    <li><span class="stop">09</span><details><summary><h3>From prototype to production</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> add CI, manage secrets and environments, deploy, watch errors, roll back, and budget what an AI feature costs once real users hit it.</p><p><b>Exercise:</b> deploy your project with a gate in CI and a rollback you've actually tried once.</p></details></li>
+    <li><span class="stop">10</span><details><summary><h3>When one agent isn't enough</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> run two agents on separate git worktrees, keep track of what each one is waiting on, and decide when a second agent is worth it (usually later than you think).</p><p><b>Exercise:</b> split one feature across two agents without a merge conflict.</p></details></li>
+    <li><span class="stop cap">★</span><details><summary><h3>Capstone: ship a real thing</h3><span class="chip">Outline</span></summary><p>A small project that real people use, with a plan, a test gate, a review log and a cost log. You present what the agent did, what you did, and what it all cost.</p></details></li>
+  </ol>
+  <div class="table-wrap">
+    <table>
+      <caption class="sr-only">How the modules map onto a six-week cohort</caption>
+      <thead><tr><th>As a cohort (6 weeks)</th><th>Modules</th><th>Live</th></tr></thead>
+      <tbody>
+        <tr><td>Week 1</td><td>01 to 03: the loop, token budgets, setup</td><td>Kick-off, set up together</td></tr>
+        <tr><td>Week 2</td><td>04: plan before you prompt</td><td>Plan reviews in small groups</td></tr>
+        <tr><td>Week 3</td><td>05: make the agent prove it</td><td>Live test-first session</td></tr>
+        <tr><td>Week 4</td><td>06 and 07: review, instruction files</td><td>Review clinic on your pull requests</td></tr>
+        <tr><td>Week 5</td><td>08 and 09: build to learn, production</td><td>Deploy day</td></tr>
+        <tr><td>Week 6</td><td>10 and the capstone</td><td>Demo day</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ LESSON 1 ============ -->
+<section id="lesson-1" class="lesson" aria-labelledby="l1-h">
+  <div class="lesson-head">
+    <span class="chip done">Lesson 1 of 10</span>
+    <h2 id="l1-h">The loop, <span class="serif">not the vibe</span>.</h2>
+    <p class="meta">About 20 minutes to read, 2 to 3 hours for the exercise.</p>
+  </div>
+
+  <p>In early 2025 Andrej Karpathy named a way of working that many of us had already slipped into: <em>vibe coding</em>. You describe what you want, accept whatever the model writes, paste the error back when it breaks, and "forget that the code even exists." For a weekend toy that's fine. It's fast, and if it breaks nobody gets hurt.</p>
+  <p>It goes wrong in two places. The first is <strong>anything you ship</strong>: someone has to answer for that code when it fails at 2 a.m., and "the model wrote it" doesn't fix anything. The second is <strong>anything you're trying to learn from</strong>: if you never read the code, you finish with a working project and none of the skill that should have come with it.</p>
+  <p>This lesson gives you the alternative, a loop of six steps. The agent owns one of them.</p>
+
+  <figure>
+    <svg viewBox="0 0 640 282" role="img" aria-labelledby="vv-t vv-d">
+      <title id="vv-t">Vibe coding against the loop</title>
+      <desc id="vv-d">Top: a chain of prompt, accept all, still broken, prompt, accept all, question marks, with no checkpoints. Bottom: a git line of small verified commits, one bad attempt reverted.</desc>
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--bf-faint)"/></marker></defs>
+      <text class="t-bold" x="0" y="22" font-size="14">Vibe coding</text>
+      <g font-size="12" text-anchor="middle">
+        <rect class="f-bg" x="0" y="38" width="92" height="32" rx="16"/><text x="46" y="58">prompt</text>
+        <rect class="f-bg" x="108" y="38" width="92" height="32" rx="16"/><text x="154" y="58">accept all</text>
+        <rect class="f-bg" x="216" y="38" width="92" height="32" rx="16"/><text x="262" y="58">"still broken"</text>
+        <rect class="f-bg" x="324" y="38" width="92" height="32" rx="16"/><text x="370" y="58">prompt</text>
+        <rect class="f-bg" x="432" y="38" width="92" height="32" rx="16"/><text x="478" y="58">accept all</text>
+        <rect class="s-warn" x="540" y="38" width="92" height="32" rx="16" stroke-width="2"/><text class="t-warn t-bold" x="586" y="58">???</text>
+      </g>
+      <g class="s-muted" stroke-width="1.5" marker-end="url(#ar)"><line x1="93" y1="54" x2="106" y2="54"/><line x1="201" y1="54" x2="214" y2="54"/><line x1="309" y1="54" x2="322" y2="54"/><line x1="417" y1="54" x2="430" y2="54"/><line x1="525" y1="54" x2="538" y2="54"/></g>
+      <text class="t-muted" x="0" y="96" font-size="12">No checkpoints. Nobody can explain the code. Every retry re-reads a bigger context.</text>
+
+      <text class="t-bold" x="0" y="150" font-size="14">In the loop</text>
+      <line class="s-ink" x1="20" y1="215" x2="620" y2="215" stroke-width="3"/>
+      <path class="s-warn" d="M300 215 C 330 215, 340 175, 362 170" stroke-width="2" stroke-dasharray="5 4"/>
+      <text class="t-warn" x="368" y="168" font-size="13" font-weight="700">✕</text>
+      <text class="t-warn" x="386" y="168" font-size="11">rate limit, bad attempt: reverted</text>
+      <g font-size="11" text-anchor="middle">
+        <circle class="f-accent" cx="60" cy="215" r="9"/><text class="t-accent" x="60" y="196">✓ test</text><text class="t-muted" x="60" y="245">add route</text>
+        <circle class="f-accent" cx="180" cy="215" r="9"/><text class="t-accent" x="180" y="196">✓ test</text><text class="t-muted" x="180" y="245">validate input</text>
+        <circle class="f-accent" cx="300" cy="215" r="9"/><text class="t-accent" x="300" y="196">✓ test</text><text class="t-muted" x="300" y="245">log requests</text>
+        <circle class="f-accent" cx="440" cy="215" r="9"/><text class="t-accent" x="440" y="196">✓ test</text><text class="t-muted" x="440" y="245">rate limit, re-briefed</text>
+        <circle class="f-accent" cx="560" cy="215" r="9"/><text class="t-accent" x="560" y="196">✓ test</text><text class="t-muted" x="560" y="245">error message</text>
+      </g>
+      <text class="t-muted" x="0" y="278" font-size="12">Every step verified and committed. Any step can be undone in one command.</text>
+    </svg>
+    <figcaption>Same feature, two ways to build it. The loop is slower per step and much faster overall, because you never debug a pile.</figcaption>
+  </figure>
+
+  <h3>The six steps</h3>
+  <ol>
+    <li><strong>Define done.</strong> Before you write a prompt, write down how you'll know it worked: a test that should pass, a command whose output you can check, a page that should show a value. If you can't say what done looks like, the agent can't either.</li>
+    <li><strong>Slice.</strong> Cut the work into the smallest step you can verify by itself, about one commit. "Add rate limiting" is a project. "Reject the 61st request in a minute from the same key with a 429" is a step.</li>
+    <li><strong>Brief.</strong> Give the agent the goal, the files that matter, the constraints and the done-check from step 1. A good brief is short and specific. Examples below.</li>
+    <li><strong>Agent writes.</strong> Let it work. Don't interrupt to steer every line, but stop it if it starts touching files your brief didn't mention.</li>
+    <li><strong>Verify.</strong> Run the check yourself. "All tests pass" from the agent is a claim, not evidence. Look at the actual output.</li>
+    <li><strong>Review and commit.</strong> Read the diff, every line. If you can explain it, commit it. If not, ask the agent to explain it, rewrite it, or revert it. Then go back to step 2 for the next slice.</li>
+  </ol>
+
+  <div class="callout"><p><strong>The explain-back rule:</strong> if you can't explain a line to a teammate, it doesn't get merged. This one rule separates an engineer using an agent from an agent using an engineer.</p></div>
+
+  <h3>What a brief looks like</h3>
+  <div class="vs">
+    <div class="bad"><h4>Vibe brief</h4><pre>add rate limiting to the api, make it production ready</pre><p class="small muted">No done-check, no files, no limits. The agent will guess at all three, and "production ready" invites it to rewrite half the project.</p></div>
+    <div class="good"><h4>Loop brief</h4><pre>Goal: limit /ask to 60 requests per minute per API key.
+Files: app/routes/ask.py, app/limits.py (new).
+Constraints: in-memory is fine for now; no new dependencies; don't touch auth.
+Done when: tests/test_limits.py passes. The 61st call within a minute returns 429 with a Retry-After header. Write the test first.</pre><p class="small muted">Small enough to check in one sitting, and the agent knows when to stop.</p></div>
+  </div>
+
+  <h3>Five signs you've slipped into vibe mode</h3>
+  <ul>
+    <li>You've typed some version of "still broken, fix it" three times in a row.</li>
+    <li>The diff is 400 lines and you scrolled instead of reading.</li>
+    <li>You don't know which files changed.</li>
+    <li>You're re-running the same prompt, hoping this time will be different.</li>
+    <li>You haven't committed in an hour, so you can't go back to the last good state.</li>
+  </ul>
+  <p>The fix is the same for all five: stop, <code>git diff</code>, decide what you actually know, and either commit what works or revert to the last commit and write a better brief.</p>
+
+  <h3>The revert reflex</h3>
+  <p>Commit before every agent step. Then a bad step costs one command, <code>git restore .</code> (or <code>git reset --hard</code> to drop a commit), instead of an hour of untangling. A useful rule: <strong>two failed attempts at the same slice means revert and re-brief</strong>, not a third patch on top. Patches stacked on a misunderstanding make the misunderstanding bigger, and as Lesson 2 shows, each patch costs more tokens than the last.</p>
+
+  <div class="callout warn"><p><strong>Verify the truth, not just the build.</strong> I run a writing pipeline where an agent drafts blog posts from my notes. The drafts read well. They also invented first-person experiences I never had and cited almost nothing. Everything "worked"; the output was still wrong. Agents fill gaps with confident guesses, in prose and in code. Review is where you catch them.</p></div>
+
+  <div class="exercise">
+    <h3>Exercise 1: one feature, three loops</h3>
+    <p>Pick a small repo you own (or the course starter repo, published with Lesson 3). Choose a feature that takes three or more slices, for example input validation, a new endpoint, or a settings screen.</p>
+    <ol>
+      <li>Write the done-check for each slice before you start.</li>
+      <li>Run each slice through all six steps. Commit after each one.</li>
+      <li>Keep a loop log, one row per slice: the brief you sent, the files that changed, how you verified it, kept or reverted, and roughly how many prompts it took.</li>
+      <li>At the end, pick the hardest line in the feature and explain it in writing without asking the agent.</li>
+    </ol>
+    <p class="small muted">Hand in: the commit history, the loop log, and your explanation. In the cohort I review these one by one.</p>
+  </div>
+  <h3>Remember</h3>
+  <ul>
+    <li>The agent owns one step of six. Defining done, slicing, briefing, verifying and reviewing are yours.</li>
+    <li>Small verified commits beat big hopeful ones.</li>
+    <li>Two failures on the same slice: revert and re-brief.</li>
+  </ul>
+</section>
+
+<!-- ============ LESSON 2 ============ -->
+<section id="lesson-2" class="lesson" aria-labelledby="l2-h">
+  <div class="lesson-head">
+    <span class="chip done">Lesson 2 of 10</span>
+    <h2 id="l2-h">Tokens <span class="serif">cost money</span>.</h2>
+    <p class="meta">About 25 minutes to read, 2 hours for the exercise.</p>
+  </div>
+
+  <p>A $20 monthly plan is a rounding error for an engineer in San Francisco. For a student in Dhaka, Lagos or Lahore it's a real part of a month's budget, and API pay-as-you-go bills can be worse because nothing caps them. This lesson is about getting real work out of free and low-cost models, and it starts with where the tokens actually go.</p>
+
+  <h3>Why sessions get expensive</h3>
+  <p>A coding agent has no memory between turns. On every turn it sends the model <em>everything so far</em>: its instructions, your files, every tool result, every earlier message. So turn 30 doesn't cost what turn 1 cost. It costs turn 1 plus everything the 29 turns before it added. Total input grows with the square of the session length, not in a straight line.</p>
+  <p>Play with it. The bars are the context sent on each turn. The dark blue part is what's billed at full price; the light part is context the provider served from its cache at a discount.</p>
+
+  <figure id="calc">
+    <div class="calc">
+      <div>
+        <label>Price per million tokens (examples, not quotes)
+          <select id="preset">
+            <option value="3,15">Frontier: $3 in / $15 out</option>
+            <option value="0.3,1.2">Budget: $0.30 in / $1.20 out</option>
+            <option value="0,0">Free tier: $0</option>
+            <option value="custom">Custom</option>
+          </select>
+        </label>
+        <div class="two">
+          <label>Input $ per M<input id="pin" type="number" min="0" step="0.01" value="3"></label>
+          <label>Output $ per M<input id="pout" type="number" min="0" step="0.01" value="15"></label>
+        </div>
+        <div class="two">
+          <label>Turns<input id="turns" type="number" min="1" max="200" value="40"></label>
+          <label>Fresh session every<input id="split" type="number" min="1" max="200" value="40"></label>
+        </div>
+        <div class="two">
+          <label>Starting context (k tokens)<input id="start" type="number" min="0" value="15"></label>
+          <label>Added per turn (k tokens)<input id="growth" type="number" min="0" value="3"></label>
+        </div>
+        <div class="two">
+          <label><input id="cache" type="checkbox" style="display:inline;width:auto;margin-right:6px">Provider caches repeated context</label>
+          <label>$1 in taka<input id="rate" type="number" min="0" value="122"></label>
+        </div>
+      </div>
+      <div>
+        <svg id="stairs" viewBox="0 0 600 200" role="img" aria-label="Context sent on each turn of the session" preserveAspectRatio="none" style="height:200px"></svg>
+        <p class="small muted" style="margin:6px 0 0">Each bar is one turn. Height is the context re-sent on that turn.</p>
+        <div class="out" aria-live="polite">
+          <div><b id="o-tok">–</b><span>input tokens in total</span></div>
+          <div><b id="o-usd">–</b><span>for the whole task</span></div>
+          <div class="hl"><b id="o-bdt">–</b><span>in taka</span></div>
+        </div>
+      </div>
+    </div>
+    <figcaption>Assumes 800 output tokens a turn and cached input billed at about 10% of the input price. Real harnesses add their own overhead, and providers price caching differently, so treat the result as a ballpark. Now try two changes: set "Fresh session every" to 10, then tick the cache box.</figcaption>
+  </figure>
+
+  <p>With the defaults, one 40-turn session sends about 2.9 million input tokens. Split the same work into four 10-turn sessions and it drops to about 1.1 million, with no change to the work itself. That's the whole lesson in one number: <strong>long sessions are expensive because of the re-reading, not because of the writing.</strong></p>
+
+  <h3>Five levers, cheapest first</h3>
+  <ol>
+    <li><strong>One task, one session.</strong> When a slice is committed, start fresh. Carry over a two-line summary, not the whole transcript. Most harnesses have a clear or compact command; use it.</li>
+    <li><strong>Feed less.</strong> Point the agent at the three files that matter instead of "look around the repo." Keep generated files, lockfiles and data out of its reach with an ignore file. Keep your instructions file short: it's re-sent on every turn.</li>
+    <li><strong>Fail fast.</strong> Lesson 1's two-strikes rule is also a money rule. Ten "still broken" turns at the end of a long session are the most expensive turns you'll ever buy.</li>
+    <li><strong>Keep the prefix stable.</strong> Providers cache the unchanged start of a request and bill it at a fraction of the price. Don't edit your instructions file mid-session, and put the stable things first.</li>
+    <li><strong>Route by difficulty.</strong> Use a strong model for the few tokens where judgment matters and a cheap one for the many where it doesn't. Below.</li>
+  </ol>
+
+  <figure>
+    <svg viewBox="0 0 640 230" role="img" aria-labelledby="rt-t rt-d">
+      <title id="rt-t">Routing work between models</title>
+      <desc id="rt-d">Plan with a strong model: few tokens, high stakes. Build with a cheap or free model: most tokens, low stakes. Review with you plus a second model: few tokens, high stakes.</desc>
+      <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--bf-faint)"/></marker></defs>
+      <g font-size="12">
+        <rect class="f-ink" x="0" y="10" width="170" height="96" rx="16"/>
+        <text class="t-on t-bold" x="16" y="38" font-size="15">Plan</text>
+        <text class="t-on" x="16" y="60" opacity="0.85">strong model</text>
+        <text class="t-on" x="16" y="78" opacity="0.85">writes the plan and</text>
+        <text class="t-on" x="16" y="94" opacity="0.85">the done-checks</text>
+        <rect class="f-accent" x="235" y="10" width="170" height="96" rx="16"/>
+        <text class="t-on t-bold" x="251" y="38" font-size="15">Build</text>
+        <text class="t-on" x="251" y="60" opacity="0.9">cheap or free model</text>
+        <text class="t-on" x="251" y="78" opacity="0.9">types one slice at a</text>
+        <text class="t-on" x="251" y="94" opacity="0.9">time against the plan</text>
+        <rect class="f-ink" x="470" y="10" width="170" height="96" rx="16"/>
+        <text class="t-on t-bold" x="486" y="38" font-size="15">Review</text>
+        <text class="t-on" x="486" y="60" opacity="0.85">you, plus a second</text>
+        <text class="t-on" x="486" y="78" opacity="0.85">model that didn't</text>
+        <text class="t-on" x="486" y="94" opacity="0.85">write the code</text>
+      </g>
+      <g class="s-muted" stroke-width="2" marker-end="url(#ar2)"><line x1="174" y1="58" x2="230" y2="58"/><line x1="409" y1="58" x2="465" y2="58"/></g>
+      <text class="t-muted" x="0" y="150" font-size="12">Share of the tokens (illustrative)</text>
+      <rect class="f-ink" x="0" y="162" width="70" height="26" rx="6"/>
+      <rect class="f-accent" x="74" y="162" width="486" height="26" rx="6"/>
+      <rect class="f-ink" x="564" y="162" width="76" height="26" rx="6"/>
+      <g font-size="11"><text class="t-muted" x="0" y="210">few tokens, high stakes</text><text class="t-muted" x="317" y="210" text-anchor="middle">most tokens, low stakes</text><text class="t-muted" x="640" y="210" text-anchor="end">few tokens, high stakes</text></g>
+    </svg>
+    <figcaption>Pay for judgment where it matters. The plan from Module 4 is what makes the cheap middle step safe.</figcaption>
+  </figure>
+
+  <h3>The low-cost toolbox</h3>
+  <p>Free tiers move every few months, so this is a map of the kinds of options, not a price list. For example, GitHub paused new sign-ups for its student Copilot plan in April 2026. Before you build a habit on any free route, check its current terms.</p>
+  <div class="grid">
+    <div class="card"><h4>Student and education plans</h4><p>GitHub Education and some model providers give verified students free or discounted access. Apply with your university email; it can take a few days.</p></div>
+    <div class="card"><h4>Open-source harnesses</h4><p>Agents such as Aider, OpenCode and Cline take any model with an API key, so you can swap a frontier model for a budget one without learning a new tool.</p></div>
+    <div class="card"><h4>Free model routes</h4><p>Routers such as OpenRouter list free model variants with tight rate limits (a few dozen requests a minute and a small daily cap). Good for learning, not for long agent sessions.</p></div>
+    <div class="card"><h4>Budget APIs</h4><p>Small and open-weight models from several labs cost a tenth or less of frontier prices. With a good brief they handle most single-file slices well.</p></div>
+    <div class="card"><h4>Local models</h4><p>Ollama or LM Studio run open models on your own machine: no per-token cost, no data leaving the laptop. On 16 GB of RAM, expect help with small edits and autocomplete rather than multi-file agent work.</p></div>
+    <div class="card"><h4>Your own pipeline</h4><p>Not every step needs an agent. My blog pipeline drafts from phone notes with a cheap model inside a GitHub Action, and the careful editing happens in a separate session I watch.</p></div>
+  </div>
+  <div class="callout warn"><p><strong>Free often means your prompts are training data.</strong> Read the data policy. Never paste API keys, client code, your employer's code or anyone's personal data into a free tier. If in doubt, use a local model.</p></div>
+
+  <h3>Why a cheap model makes you better</h3>
+  <p>A frontier model will often rescue a vague brief: it guesses what you meant, reads more files, and papers over a missing plan. A small model won't, so it fails where your thinking was fuzzy. That's annoying, and it's also useful feedback. Engineers who learn on budget models tend to brief better, slice smaller and verify more, and those habits keep paying off when they get a bigger model.</p>
+  <p>I come at this from the bottom up. My undergraduate thesis was a small language model trained from scratch to run offline on a Raspberry Pi, as a tutor for students without internet. Working under hard limits teaches you what matters, and the same goes for coding agents.</p>
+
+  <div class="exercise">
+    <h3>Exercise 2: same task, two models</h3>
+    <ol>
+      <li>Pick one slice from your Exercise 1 project, or a new one of similar size. Write the brief and the done-check once.</li>
+      <li>Run it with a frontier model (a free trial or a friend's account is fine), then with a budget or free model. Same brief, fresh session each time.</li>
+      <li>Then try routing: have the strong model write a three-step plan, and the cheap model build it step by step.</li>
+      <li>Fill in a cost log for all three runs: model, turns, input and output tokens (most harnesses show them), cost, attempts until green, and your rating of the code from 1 to 5.</li>
+    </ol>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Run</th><th>Model</th><th>Turns</th><th>Tokens in / out</th><th>Cost</th><th>Attempts</th><th>Code 1–5</th></tr></thead>
+      <tbody><tr><td>A</td><td>frontier</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>B</td><td>budget or free</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>C</td><td>plan strong, build cheap</td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table></div>
+    <p class="small muted">Hand in: the log and three sentences on what surprised you. Most people are surprised by how close run C gets to run A.</p>
+  </div>
+  <h3>Remember</h3>
+  <ul>
+    <li>The agent re-reads everything every turn. Short sessions are cheap sessions.</li>
+    <li>Feed less, fail fast, keep the prefix stable.</li>
+    <li>Pay for judgment (plan, review) and economise on typing (build).</li>
+  </ul>
+  <p class="muted">Next up, Lesson 3: a setup that costs nothing. Want it when it's out? <a href="#join">Get on the list</a>.</p>
+</section>
+
+<section id="free" aria-labelledby="free-h">
+  <h2 id="free-h">Most of it is <span class="serif">free</span>, here.</h2>
+  <p class="lede">Every lesson, diagram, exercise and template goes up on this page in English and Bangla. The cohort adds what a page can't do: someone reading your code.</p>
+  <div class="split" aria-hidden="true"><div class="free">About 80%: free, on this page</div><div class="paid">Cohort</div></div>
+  <div class="grid">
+    <div class="card"><h3>Free, forever</h3><ul><li>All ten lessons and the capstone brief</li><li>Diagrams, exercises and the cost calculator</li><li>Templates: loop log, cost log, PRD, review checklist, <code>AGENTS.md</code></li><li>The starter repo (with Lesson 3)</li></ul></div>
+    <div class="card inverse"><h3>Cohort</h3><ul><li>Six weeks, one live session a week</li><li>I review your pull requests and logs</li><li>Office hours and a small peer group</li><li>Capstone feedback and a demo day</li></ul><p>Dates and price aren't set yet. Students get a reduced rate.</p></div>
+  </div>
+</section>
+
+<section id="teacher" aria-labelledby="t-h">
+  <h2 id="t-h">Who's <span class="serif">teaching</span>.</h2>
+  <p class="lede"><a href="/abraar/">Abrar Masud Nafiz</a>, product engineer in Dhaka and founder of BlankFrame. I build production software with coding agents every day, and I've taught in a classroom before.</p>
+  <div class="grid">
+    <div class="card"><h3>Shipped with agents</h3><p>At my day job I built a live in-app AI chatbot alone, with Claude Code and Botpress, in two weeks. I built <a href="/throttle-iq/">ThrottleIQ</a>, a ride-tracking app, the same way; it runs 2,100+ automated tests behind one command.</p></div>
+    <div class="card"><h3>Gates on agent code</h3><p>At Samsung R&amp;D Institute Bangladesh I enforced code-quality checks with GitHub Actions and Reviewdog on AI-generated modules. A VS Code extension I built from my own PRD has 251 unit and 18 end-to-end tests.</p></div>
+    <div class="card"><h3>Oversight of agents</h3><p>I built <a href="/tracon/">TRACON</a>, a local radar for Claude Code sessions that shows which agent is waiting on you and when two are editing the same file.</p></div>
+    <div class="card"><h3>Teaching</h3><p>I wrote my own materials for Python and Logic Design workshops at Dhaka University and mentored 50+ students. This course is the online, async version of that.</p></div>
+  </div>
+</section>
+
+<section id="join" aria-labelledby="join-h">
+  <div class="final">
+    <h2 id="join-h">Get the next lesson <span class="serif">first</span>.</h2>
+    <p>Tell me what you're building and which model you can afford. I'll send each lesson as it's published and let you know when the first cohort opens.</p>
+    <div class="row">
+      <a class="btn ink" href="mailto:hello@blankframe.tech?subject=AI%20coding%20course&amp;body=Hi%2C%0A%0AWhat%20I%27m%20building%3A%0AModels%20I%20use%20or%20can%20afford%3A%0AStudent%20or%20working%3A%0A">Email me</a>
+      <a class="btn light" href="https://wa.me/8801327045005?text=Hi%2C%20I%27m%20interested%20in%20the%20AI%20coding%20course.">WhatsApp</a>
+    </div>
+    <p class="small">Teaching a team or running a course platform? Same address: <a href="mailto:hello@blankframe.tech">hello@blankframe.tech</a></p>
+  </div>
+</section>
+
+<footer>
+  <span>© <span id="year"></span> BlankFrame Technologies · Course text free to read and share with a link back.</span>
+  <span><a href="/">BlankFrame</a> · <a href="/teach/ai-coding-bn/" lang="bn">বাংলা</a> · <a href="/privacy/">Privacy</a></span>
+</footer>
+</div>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="/teach/ai-coding/course.js"></script>
+<!-- GoatCounter Analytics (Privacy-friendly, 0 cookies) -->
+<script data-goatcounter="https://blankframe.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
