@@ -21,6 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/brand/tokens.css">
 <link rel="stylesheet" href="/teach/ai-coding/course.css">
+<link rel="stylesheet" href="/brand/motion.css">
 </head>
 <body>
 <div class="wrap">
@@ -30,7 +31,7 @@
 </div>
 
 <header class="hero">
-  <div>
+  <div class="bf-rise">
     <p class="eyebrow"><span class="chip">Free, open course</span><span class="chip">10 modules + capstone</span><span class="chip done">Lessons 1–2 published</span></p>
     <h1>Code with AI. <span class="serif">Stay the engineer.</span></h1>
     <p class="lede">A practical course on building real software with AI coding agents: plan before you prompt, make the agent prove its work, read every line you merge, and do it on free or low-cost models. Written for students and junior engineers who pay for tokens out of their own pocket, and useful to anyone who wants to stay in the loop instead of vibe coding.</p>
@@ -71,7 +72,7 @@
   <a href="#why">Why this course</a><a href="#journey">The journey</a><a href="#lesson-1">Lesson 1: The loop</a><a href="#lesson-2">Lesson 2: Tokens cost money</a><a href="#free">What's free</a><a href="#teacher">Who's teaching</a><a href="#join">Join</a>
 </nav>
 
-<section id="why" aria-labelledby="why-h">
+<section class="bf-reveal" id="why" aria-labelledby="why-h">
   <h2 id="why-h">Most AI coding courses assume a <span class="serif">big budget</span>.</h2>
   <p class="lede">The best ones are taught by engineers with decades of mileage, pushing frontier models to their limits: parallel subagents, custom tool servers, big monthly plans. Learn from them if you can. This course covers the part they skip: the habits that make an agent useful when every token comes out of your own pocket.</p>
   <div class="grid">
@@ -83,24 +84,24 @@
   <div class="callout"><p><strong>What this course is not:</strong> a power-user tour of one tool. Running agents in parallel and wiring custom tool servers come up once, near the end, and only as much as a solo engineer needs.</p></div>
 </section>
 
-<section id="journey" aria-labelledby="journey-h">
+<section class="bf-reveal" id="journey" aria-labelledby="journey-h">
   <h2 id="journey-h">The <span class="serif">journey</span>.</h2>
   <p class="lede">Ten modules in three parts, then a capstone. Each module lists what you'll be able to do and the exercise that proves it. Lessons go up here as they're written; open any stop to see its plan.</p>
   <ol class="journey">
     <li class="part-row"><span class="part">Part A · Foundations</span></li>
-    <li><span class="stop done">01</span><details open><summary><h3>The loop, not the vibe</h3><span class="chip done">Published</span></summary><p><b>You'll be able to</b> run a six-step loop around an agent, spot when you've slipped into vibe mode, and undo a bad step in seconds.</p><p><b>Exercise:</b> ship one small feature in at least three loops and keep a loop log. <a href="#lesson-1">Read it</a></p></details></li>
-    <li><span class="stop done">02</span><details><summary><h3>Tokens cost money</h3><span class="chip done">Published</span></summary><p><b>You'll be able to</b> estimate what a session costs before you start, cut it with five levers, and route work between a strong model and a cheap one.</p><p><b>Exercise:</b> run one task on two models with the same brief and fill in a cost log. <a href="#lesson-2">Read it</a></p></details></li>
-    <li><span class="stop">03</span><details><summary><h3>A setup that costs nothing</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> set up an open-source agent harness with a free or budget model, keep keys and private code out of prompts, and use git as your undo button.</p><p><b>Exercise:</b> fork the course starter repo, get the agent to pass its first failing test, and commit.</p></details></li>
+    <li><span class="stop done">01</span><details class="bf-acc" open><summary><h3>The loop, not the vibe</h3><span class="chip done">Published</span></summary><p><b>You'll be able to</b> run a six-step loop around an agent, spot when you've slipped into vibe mode, and undo a bad step in seconds.</p><p><b>Exercise:</b> ship one small feature in at least three loops and keep a loop log. <a href="#lesson-1">Read it</a></p></details></li>
+    <li><span class="stop done">02</span><details class="bf-acc"><summary><h3>Tokens cost money</h3><span class="chip done">Published</span></summary><p><b>You'll be able to</b> estimate what a session costs before you start, cut it with five levers, and route work between a strong model and a cheap one.</p><p><b>Exercise:</b> run one task on two models with the same brief and fill in a cost log. <a href="#lesson-2">Read it</a></p></details></li>
+    <li><span class="stop">03</span><details class="bf-acc"><summary><h3>A setup that costs nothing</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> set up an open-source agent harness with a free or budget model, keep keys and private code out of prompts, and use git as your undo button.</p><p><b>Exercise:</b> fork the course starter repo, get the agent to pass its first failing test, and commit.</p></details></li>
     <li class="part-row"><span class="part">Part B · The habits</span></li>
-    <li><span class="stop">04</span><details><summary><h3>Plan before you prompt</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> write a one-page PRD and a build plan the agent works from, slice it into verifiable steps, and keep the plan file updated as the work moves.</p><p><b>Exercise:</b> plan a small app before writing any code; a classmate (or a second model) reviews the plan.</p></details></li>
-    <li><span class="stop">05</span><details><summary><h3>Make the agent prove it</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> write the test first and let the agent make it pass, put the whole project behind one check command, and refuse "done" without green output.</p><p><b>Exercise:</b> add a <code>check.sh</code> gate to your project and fix everything it catches.</p></details></li>
-    <li><span class="stop">06</span><details><summary><h3>Read what you didn't write</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> review an agent's diff with a checklist, use a second cheap model as a reviewer, and check output for truth as well as for whether it compiles.</p><p><b>Exercise:</b> review three agent-written pull requests and find what each one got wrong.</p></details></li>
-    <li><span class="stop">07</span><details><summary><h3>Teach the repo to the agent</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> write a short <code>AGENTS.md</code> with your conventions, commands and no-go zones, so a small model makes fewer wrong guesses and spends fewer tokens exploring.</p><p><b>Exercise:</b> measure the same task before and after adding an instructions file.</p></details></li>
+    <li><span class="stop">04</span><details class="bf-acc"><summary><h3>Plan before you prompt</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> write a one-page PRD and a build plan the agent works from, slice it into verifiable steps, and keep the plan file updated as the work moves.</p><p><b>Exercise:</b> plan a small app before writing any code; a classmate (or a second model) reviews the plan.</p></details></li>
+    <li><span class="stop">05</span><details class="bf-acc"><summary><h3>Make the agent prove it</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> write the test first and let the agent make it pass, put the whole project behind one check command, and refuse "done" without green output.</p><p><b>Exercise:</b> add a <code>check.sh</code> gate to your project and fix everything it catches.</p></details></li>
+    <li><span class="stop">06</span><details class="bf-acc"><summary><h3>Read what you didn't write</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> review an agent's diff with a checklist, use a second cheap model as a reviewer, and check output for truth as well as for whether it compiles.</p><p><b>Exercise:</b> review three agent-written pull requests and find what each one got wrong.</p></details></li>
+    <li><span class="stop">07</span><details class="bf-acc"><summary><h3>Teach the repo to the agent</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> write a short <code>AGENTS.md</code> with your conventions, commands and no-go zones, so a small model makes fewer wrong guesses and spends fewer tokens exploring.</p><p><b>Exercise:</b> measure the same task before and after adding an instructions file.</p></details></li>
     <li class="part-row"><span class="part">Part C · Learn and ship</span></li>
-    <li><span class="stop">08</span><details><summary><h3>Build to learn, not only to ship</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> pick the core of a project and write it yourself, hand off the scaffolding, and use the agent as a tutor that asks you questions instead of giving you answers.</p><p><b>Exercise:</b> build one project where you hand-write the core and can explain every line of it.</p></details></li>
-    <li><span class="stop">09</span><details><summary><h3>From prototype to production</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> add CI, manage secrets and environments, deploy, watch errors, roll back, and budget what an AI feature costs once real users hit it.</p><p><b>Exercise:</b> deploy your project with a gate in CI and a rollback you've actually tried once.</p></details></li>
-    <li><span class="stop">10</span><details><summary><h3>When one agent isn't enough</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> run two agents on separate git worktrees, keep track of what each one is waiting on, and decide when a second agent is worth it (usually later than you think).</p><p><b>Exercise:</b> split one feature across two agents without a merge conflict.</p></details></li>
-    <li><span class="stop cap">★</span><details><summary><h3>Capstone: ship a real thing</h3><span class="chip">Outline</span></summary><p>A small project that real people use, with a plan, a test gate, a review log and a cost log. You present what the agent did, what you did, and what it all cost.</p></details></li>
+    <li><span class="stop">08</span><details class="bf-acc"><summary><h3>Build to learn, not only to ship</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> pick the core of a project and write it yourself, hand off the scaffolding, and use the agent as a tutor that asks you questions instead of giving you answers.</p><p><b>Exercise:</b> build one project where you hand-write the core and can explain every line of it.</p></details></li>
+    <li><span class="stop">09</span><details class="bf-acc"><summary><h3>From prototype to production</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> add CI, manage secrets and environments, deploy, watch errors, roll back, and budget what an AI feature costs once real users hit it.</p><p><b>Exercise:</b> deploy your project with a gate in CI and a rollback you've actually tried once.</p></details></li>
+    <li><span class="stop">10</span><details class="bf-acc"><summary><h3>When one agent isn't enough</h3><span class="chip">Outline</span></summary><p><b>You'll be able to</b> run two agents on separate git worktrees, keep track of what each one is waiting on, and decide when a second agent is worth it (usually later than you think).</p><p><b>Exercise:</b> split one feature across two agents without a merge conflict.</p></details></li>
+    <li><span class="stop cap">★</span><details class="bf-acc"><summary><h3>Capstone: ship a real thing</h3><span class="chip">Outline</span></summary><p>A small project that real people use, with a plan, a test gate, a review log and a cost log. You present what the agent did, what you did, and what it all cost.</p></details></li>
   </ol>
   <div class="table-wrap">
     <table>
@@ -119,7 +120,7 @@
 </section>
 
 <!-- ============ LESSON 1 ============ -->
-<section id="lesson-1" class="lesson" aria-labelledby="l1-h">
+<section id="lesson-1" class="bf-reveal lesson" aria-labelledby="l1-h">
   <div class="lesson-head">
     <span class="chip done">Lesson 1 of 10</span>
     <h2 id="l1-h">The loop, <span class="serif">not the vibe</span>.</h2>
@@ -220,7 +221,7 @@ Done when: tests/test_limits.py passes. The 61st call within a minute returns 42
 </section>
 
 <!-- ============ LESSON 2 ============ -->
-<section id="lesson-2" class="lesson" aria-labelledby="l2-h">
+<section id="lesson-2" class="bf-reveal lesson" aria-labelledby="l2-h">
   <div class="lesson-head">
     <span class="chip done">Lesson 2 of 10</span>
     <h2 id="l2-h">Tokens <span class="serif">cost money</span>.</h2>
@@ -356,7 +357,7 @@ Done when: tests/test_limits.py passes. The 61st call within a minute returns 42
   <p class="muted">Next up, Lesson 3: a setup that costs nothing. Want it when it's out? <a href="#join">Get on the list</a>.</p>
 </section>
 
-<section id="free" aria-labelledby="free-h">
+<section class="bf-reveal" id="free" aria-labelledby="free-h">
   <h2 id="free-h">Most of it is <span class="serif">free</span>, here.</h2>
   <p class="lede">Every lesson, diagram, exercise and template goes up on this page in English and Bangla. The cohort adds what a page can't do: someone reading your code.</p>
   <div class="split" aria-hidden="true"><div class="free">About 80%: free, on this page</div><div class="paid">Cohort</div></div>
@@ -366,7 +367,7 @@ Done when: tests/test_limits.py passes. The 61st call within a minute returns 42
   </div>
 </section>
 
-<section id="teacher" aria-labelledby="t-h">
+<section class="bf-reveal" id="teacher" aria-labelledby="t-h">
   <h2 id="t-h">Who's <span class="serif">teaching</span>.</h2>
   <p class="lede"><a href="/abraar/">Abrar Masud Nafiz</a>, product engineer in Dhaka and founder of BlankFrame. I build production software with coding agents every day, and I've taught in a classroom before.</p>
   <div class="grid">
@@ -377,7 +378,7 @@ Done when: tests/test_limits.py passes. The 61st call within a minute returns 42
   </div>
 </section>
 
-<section id="join" aria-labelledby="join-h">
+<section class="bf-reveal" id="join" aria-labelledby="join-h">
   <div class="final">
     <h2 id="join-h">Get the next lesson <span class="serif">first</span>.</h2>
     <p>Tell me what you're building and which model you can afford. I'll send each lesson as it's published and let you know when the first cohort opens.</p>

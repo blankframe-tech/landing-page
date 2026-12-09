@@ -86,6 +86,7 @@
 
   footer{ margin-top: var(--bf-space-16); padding-top: var(--bf-space-6); border-top: 1px solid var(--bf-line); color: var(--bf-muted); font-size: 0.86rem; display: flex; justify-content: space-between; gap: var(--bf-space-3); flex-wrap: wrap; }
 </style>
+<link rel="stylesheet" href="/brand/motion.css">
 </head>
 <body>
 <div class="wrap">
@@ -102,7 +103,7 @@
   </div>
 </div>
 
-<header>
+<header class="bf-rise">
   <h1>FretGPS</h1>
   <p class="lede"><span class="serif">A positioning system for your fretboard.</span> You play, and your phone shows which string and fret every note came from, how far you bent it, and which strings you muted, as a live animated fret map.</p>
   <span class="tag">Idea stage</span><span class="tag">Phase 0 measured</span><span class="tag">Open source</span>
@@ -117,7 +118,7 @@
   </figure>
 </header>
 
-<section id="problem">
+<section class="bf-reveal" id="problem">
   <h2>Audio knows the pitch, <span class="serif">not the place</span></h2>
   <p class="lede">On a guitar the same E4 can be played in five spots: e 0, B 5, G 9, D 14, A 19. Every tuner, tab app and learning app has to guess which one you used.</p>
   <p class="lede">FretGPS measures the place. A removable clip at the bridge holds one sensor per string, so the string is measured instead of guessed. The pitch on that channel gives the fret, and the pitch curve gives the bend.</p>
@@ -132,7 +133,7 @@
   <pre><code>{"t": 12.48, "dur": 0.31, "string": 3, "fret": 5, "note": "C4", "hz": 261.6, "bend_cents": 100}</code></pre>
 </section>
 
-<section id="experiment">
+<section class="bf-reveal" id="experiment">
   <h2>Can a phone <span class="serif">skip the hardware?</span></h2>
   <p class="lede">Phase 0 tested whether a plain recording of the guitar can produce the fret map. The prototype, <code>fretmap.py</code>, was scored against <a href="https://zenodo.org/records/3371780">GuitarSet</a>: 360 real acoustic-guitar recordings with the true string and fret of every note.</p>
   <div class="grid">
@@ -165,7 +166,7 @@
   <p class="note">Full write-up, recording protocol and sources: <a href="https://github.com/the-abraar/FretGPS/blob/main/docs/phone-audio-experiment.md">phone-audio-experiment.md</a>.</p>
 </section>
 
-<section id="hardware">
+<section class="bf-reveal" id="hardware">
   <h2>The String-ID <span class="serif">clip</span></h2>
   <p class="lede">Six piezo sensors, one per string, feed a buffer and band-pass filter, a multichannel audio ADC and an ESP32-S3 that tracks pitch per string and streams note events to the app over BLE.</p>
   <div class="grid">
@@ -180,7 +181,7 @@
   <div class="warn"><strong>What the concept art gets wrong.</strong> Six 20–27 mm discs don't fit in the ~55 mm across the strings at the bridge. A TL072 isn't rated for 3.3 V, and 40–60 dB of gain would likely clip a piezo. An 80 Hz high-pass cuts the low E (82.4 Hz); use ~60 Hz. The ADS1115 is far too slow for audio. The app mock's "196.0 Hz, fret 3" on the G string is the open string. The real build is an MCP6004-class rail-to-rail op-amp, audio ADCs, an ESP32-S3, and a budget of ~$60–100, not "&lt; $50". Details in <a href="https://github.com/the-abraar/FretGPS/blob/main/docs/PLAN.md#6-hardware-v0-the-concept-art-corrected">PLAN.md §6</a>.</div>
 </section>
 
-<section id="roadmap">
+<section class="bf-reveal" id="roadmap">
   <h2>Roadmap</h2>
   <p class="lede">Every phase ends with a measurement, not a demo.</p>
   <div class="table">
@@ -199,7 +200,7 @@
   <p class="note">Parked until Phase 3 passes: the capacitive fretboard overlay, teacher dashboard, AI coach, analytics and cloud. "GPS" is a metaphor; there is no GPS module.</p>
 </section>
 
-<section id="interest">
+<section class="bf-reveal" id="interest">
   <h2>Would you use it? <span class="serif">Three taps.</span></h2>
   <p class="lede">Before we build any hardware, we want to know who wants this. No name and no email. Just three answers.</p>
   <form class="ask" id="interest-form">
@@ -231,7 +232,7 @@
   </form>
 </section>
 
-<section id="try">
+<section class="bf-reveal" id="try">
   <h2>Try the phone-only prototype</h2>
   <p class="lede">Python 3.11 and ffmpeg. Record a riff on your phone and get ASCII tab or JSON note events.</p>
   <pre><code>git clone https://github.com/the-abraar/FretGPS && cd FretGPS/experiments/phone-audio

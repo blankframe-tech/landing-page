@@ -47,8 +47,8 @@ def camel(key):
     return head + "".join(p.title() for p in rest)
 
 
-def ease_css():
-    return "cubic-bezier({}, {}, {}, {})".format(*T["motion"]["ease"])
+def ease_css(key="ease"):
+    return "cubic-bezier({}, {}, {}, {})".format(*T["motion"][key])
 
 
 def build_css():
@@ -60,6 +60,7 @@ def build_css():
               *(f"  --bf-space-{k}: {v}px;" for k, v in T["space"].items()),
               f"  --bf-max-w: {T['layout']['max-w']}px;",
               f"  --bf-ease: {ease_css()};",
+              f"  --bf-ease-out: {ease_css('ease-out')};",
               *(f"  --bf-dur-{k}: {m[k]}ms;" for k in ("fast", "base", "slow")),
               *(f"  --bf-shadow-{k}: {v};" for k, v in T["shadow"].items())]
     return f"""/* {HEAD} */
@@ -89,7 +90,8 @@ def build_tailwind():
              *(f"  --font-bf-{k}: var(--bf-font-{k});" for k in T["font"]),
              *(f"  --radius-bf-{k}: var(--bf-radius-{k});" for k in T["radius"]),
              *(f"  --shadow-bf-{k}: var(--bf-shadow-{k});" for k in T["shadow"]),
-             "  --ease-bf: var(--bf-ease);"]
+             "  --ease-bf: var(--bf-ease);",
+             "  --ease-bf-out: var(--bf-ease-out);"]
     return f"""/* {HEAD}
    Tailwind v4: @import "tokens.css" before this file. Gives bg-bf-bg, text-bf-ink,
    border-bf-line, rounded-bf-md, font-bf-display, shadow-bf-card, ease-bf.
@@ -149,6 +151,7 @@ abstract final class BfSpace {{
 
 abstract final class BfMotion {{
   static const ease = Cubic({", ".join(str(x) for x in m["ease"])});
+  static const easeOut = Cubic({", ".join(str(x) for x in m["ease-out"])});
   static const fast = Duration(milliseconds: {m["fast"]});
   static const base = Duration(milliseconds: {m["base"]});
   static const slow = Duration(milliseconds: {m["slow"]});
@@ -253,6 +256,8 @@ def build_tables():
                 f'<td><span class="bar" style="width:{v}px"></span></td></tr>' for k, v in T["space"].items()),
               f'<tr><td><code>--bf-max-w</code></td><td>{T["layout"]["max-w"]}px</td><td>Page content width</td></tr>',
               f'<tr><td><code>--bf-ease</code></td><td colspan="2"><code>{ease_css()}</code></td></tr>',
+              f'<tr><td><code>--bf-ease-out</code></td><td colspan="2"><code>{ease_css("ease-out")}</code> '
+              f'(opening surfaces, page changes)</td></tr>',
               *(f'<tr><td><code>--bf-dur-{k}</code></td><td>{m[k]}ms</td><td>0ms under reduced motion</td></tr>'
                 for k in ("fast", "base", "slow"))]
     return f"""<!-- tokens:start ({HEAD}) -->

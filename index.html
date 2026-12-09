@@ -41,6 +41,7 @@
     --max-w: 1140px;
     --shadow-card: 0 1px 2px rgba(19,19,19,0.04), 0 10px 30px -12px rgba(19,19,19,0.10);
     --shadow-pill: 0 1px 2px rgba(19,19,19,0.06), 0 12px 32px -14px rgba(19,19,19,0.18);
+    --ease-out: cubic-bezier(.22,1,.36,1); /* --bf-ease-out in brand/tokens.json */
   }
 
   *{ box-sizing: border-box; }
@@ -90,12 +91,14 @@
   }
 
   /* -------- Reveal -------- */
+  /* Texts reveal (transitions.dev): rise out of a soft blur, then rest with no filter */
   .reveal{
     opacity: 0;
-    transform: translateY(26px);
-    transition: opacity 650ms cubic-bezier(.22,.61,.36,1), transform 650ms cubic-bezier(.22,.61,.36,1);
+    transform: translateY(22px);
+    filter: blur(4px);
+    transition: opacity 700ms var(--ease-out), transform 800ms var(--ease-out), filter 700ms var(--ease-out);
   }
-  .reveal.in{ opacity: 1; transform: translateY(0); }
+  .reveal.in{ opacity: 1; transform: translateY(0); filter: none; }
   .reveal.d1{ transition-delay: 80ms; }
   .reveal.d2{ transition-delay: 160ms; }
   .reveal.d3{ transition-delay: 240ms; }
@@ -586,10 +589,28 @@
     text-decoration: none;
     display: flex;
     flex-direction: column;
-    transition: transform 300ms cubic-bezier(.22,.61,.36,1), box-shadow 300ms ease;
+    position: relative;
+    /* Card hover tilt (transitions.dev): JS feeds --rx/--ry/--gx/--gy on mouse hover only */
+    transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    transition: transform 900ms var(--ease-out), translate 300ms var(--ease-out), box-shadow 300ms ease;
   }
+  .prod.tilting{ transition: transform 400ms var(--ease-out), translate 300ms var(--ease-out), box-shadow 300ms ease; }
+  .prod::after{
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(circle 220px at var(--gx, 50%) var(--gy, 50%), rgba(59,130,246,0.10), transparent 70%);
+    transition: opacity 300ms var(--ease-out);
+  }
+  .prod.tilting::after{ opacity: 1; }
+  /* Illustration loops rest while their card is off screen */
+  .prod.off-screen :is(*, *::before, *::after){ animation-play-state: paused; }
+  .marquee:hover .marquee-track{ animation-play-state: paused; }
   .prod:hover{
-    transform: translateY(-5px);
+    translate: 0 -5px;
     box-shadow: 0 2px 4px rgba(19,19,19,0.04), 0 28px 50px -20px rgba(19,19,19,0.22);
   }
   .prod-body{ padding: 18px 10px 0; display: flex; flex-direction: column; gap: 10px; flex: 1; }
@@ -915,6 +936,7 @@
   }
   .prod:focus-visible, .logo-tile:focus-visible{ border-radius: var(--radius-md); }
 </style>
+<link rel="stylesheet" href="/brand/motion.css">
 </head>
 <body>
 
@@ -1401,6 +1423,33 @@
   } else {
     revealEls.forEach(el => el.classList.add('in'));
   }
+
+  // product cards: loops pause off screen; on a mouse, the card tilts toward the pointer
+  const prods = document.querySelectorAll('.prod');
+  if ('IntersectionObserver' in window) {
+    const loopIO = new IntersectionObserver((entries) => {
+      entries.forEach(e => e.target.classList.toggle('off-screen', !e.isIntersecting));
+    });
+    prods.forEach(p => loopIO.observe(p));
+  }
+  const tiltOK = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+  prods.forEach(p => {
+    p.addEventListener('pointermove', (e) => {
+      if (!tiltOK.matches || e.pointerType !== 'mouse') return;
+      const r = p.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      p.classList.add('tilting');
+      p.style.setProperty('--ry', ((x - 0.5) * 7).toFixed(2) + 'deg');
+      p.style.setProperty('--rx', ((0.5 - y) * 7).toFixed(2) + 'deg');
+      p.style.setProperty('--gx', (x * 100).toFixed(1) + '%');
+      p.style.setProperty('--gy', (y * 100).toFixed(1) + '%');
+    });
+    p.addEventListener('pointerleave', () => {
+      p.classList.remove('tilting');
+      p.style.setProperty('--rx', '0deg');
+      p.style.setProperty('--ry', '0deg');
+    });
+  });
 
   // products carousel: arrow buttons page through the track, and grey out at either end
   const track = document.getElementById('prod-track');

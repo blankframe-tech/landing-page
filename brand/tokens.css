@@ -29,6 +29,7 @@
   --bf-space-24: 96px;
   --bf-max-w: 1140px;
   --bf-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --bf-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --bf-dur-fast: 200ms;
   --bf-dur-base: 300ms;
   --bf-dur-slow: 650ms;

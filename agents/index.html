@@ -54,6 +54,7 @@
 
   footer{ margin-top: var(--bf-space-16); padding-top: var(--bf-space-6); border-top: 1px solid var(--bf-line); color: var(--bf-muted); font-size: 0.86rem; display: flex; justify-content: space-between; gap: var(--bf-space-3); flex-wrap: wrap; }
 </style>
+<link rel="stylesheet" href="/brand/motion.css">
 </head>
 <body>
 <div class="wrap">
@@ -71,12 +72,12 @@
 </div>
 
 <main>
-<header>
+<header class="bf-rise">
   <h1>For agents</h1>
   <p class="lede"><span class="serif">One site, two views.</span> If you are an AI agent, an LLM or a script, read the text files below instead of the pages.</p>
 </header>
 
-<section id="views" aria-labelledby="views-h">
+<section class="bf-reveal" id="views" aria-labelledby="views-h">
   <h2 id="views-h">Human view and agent view</h2>
   <div class="views">
     <div class="view">
@@ -90,7 +91,7 @@
   </div>
 </section>
 
-<section id="files" aria-labelledby="files-h">
+<section class="bf-reveal" id="files" aria-labelledby="files-h">
   <h2 id="files-h">The files</h2>
   <ul>
     <li><a href="/llms.txt"><code>/llms.txt</code></a>: a short index in the <a href="https://llmstxt.org/">llms.txt format</a>. What BlankFrame does, then one link and one line for each public page.</li>
@@ -98,7 +99,7 @@
   </ul>
 </section>
 
-<section id="use" aria-labelledby="use-h">
+<section class="bf-reveal" id="use" aria-labelledby="use-h">
   <h2 id="use-h">For developers</h2>
   <p>Both files are UTF-8 Markdown served as plain text. Fetch them like any other file:</p>
 <pre><code>curl https://www.blankframe.tech/llms.txt

@@ -22,6 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/brand/tokens.css">
 <link rel="stylesheet" href="/teach/ai-coding/course.css">
+<link rel="stylesheet" href="/brand/motion.css">
 </head>
 <body>
 <div class="wrap">
@@ -31,7 +32,7 @@
 </div>
 
 <header class="hero">
-  <div>
+  <div class="bf-rise">
     <p class="eyebrow"><span class="chip">ফ্রি, উন্মুক্ত কোর্স</span><span class="chip">১০টি মডিউল + ক্যাপস্টোন</span><span class="chip done">লেসন ১–২ প্রকাশিত</span></p>
     <h1>AI দিয়ে কোড লিখুন। <span class="serif" lang="en">Stay the engineer.</span></h1>
     <p class="lede">AI কোডিং এজেন্ট দিয়ে আসল সফটওয়্যার বানানোর একটি হাতে-কলমে কোর্স: প্রম্পট লেখার আগে প্ল্যান করা, এজেন্টকে দিয়ে তার কাজ প্রমাণ করানো, merge করার আগে প্রতিটি লাইন পড়া, আর এসব ফ্রি বা কম দামের মডেলে করা। যেসব শিক্ষার্থী আর জুনিয়র ইঞ্জিনিয়ার নিজের পকেট থেকে টোকেনের দাম দেন, তাঁদের জন্য লেখা; আর যে কেউ vibe coding না করে কাজের নিয়ন্ত্রণ নিজের হাতে রাখতে চান, তাঁদের জন্যও কাজের।</p>
@@ -72,7 +73,7 @@
   <a href="#why">কেন এই কোর্স</a><a href="#journey">যাত্রাপথ</a><a href="#lesson-1">লেসন ১: লুপ</a><a href="#lesson-2">লেসন ২: টোকেনের দাম</a><a href="#free">কী কী ফ্রি</a><a href="#teacher">কে পড়াচ্ছেন</a><a href="#join">যোগ দিন</a>
 </nav>
 
-<section id="why" aria-labelledby="why-h">
+<section class="bf-reveal" id="why" aria-labelledby="why-h">
   <h2 id="why-h">বেশিরভাগ AI কোডিং কোর্স ধরে নেয় আপনার <span class="serif">বাজেট অনেক</span>।</h2>
   <p class="lede">সেরা কোর্সগুলো পড়ান কয়েক দশকের অভিজ্ঞ ইঞ্জিনিয়াররা, যাঁরা frontier মডেলকে সীমা পর্যন্ত চালান: parallel subagent, নিজস্ব tool server, বড় মাসিক প্ল্যান। সুযোগ থাকলে তাঁদের কাছ থেকে শিখুন। এই কোর্স সেই অংশটা নিয়ে, যা তাঁরা বাদ দেন: প্রতিটি টোকেন যখন নিজের পকেট থেকে যায়, তখন কোন অভ্যাসগুলো এজেন্টকে কাজের করে তোলে।</p>
   <div class="grid">
@@ -84,24 +85,24 @@
   <div class="callout"><p><strong>এই কোর্স যা নয়:</strong> কোনো একটি টুলের power-user ট্যুর। একসাথে একাধিক এজেন্ট চালানো আর নিজস্ব tool server জোড়া একবারই আসবে, শেষের দিকে, আর ততটুকুই, যতটুকু একজন একা কাজ করা ইঞ্জিনিয়ারের দরকার।</p></div>
 </section>
 
-<section id="journey" aria-labelledby="journey-h">
+<section class="bf-reveal" id="journey" aria-labelledby="journey-h">
   <h2 id="journey-h"><span class="serif">যাত্রাপথ</span>।</h2>
   <p class="lede">তিন ভাগে দশটি মডিউল, তারপর একটি ক্যাপস্টোন। প্রতিটি মডিউলে লেখা আছে আপনি কী করতে পারবেন, আর কোন এক্সারসাইজ তা প্রমাণ করবে। লেসন লেখা হলে এখানে আসবে; যেকোনো স্টপ খুলে তার প্ল্যান দেখুন।</p>
   <ol class="journey">
     <li class="part-row"><span class="part">পর্ব ক · ভিত্তি</span></li>
-    <li><span class="stop done">০১</span><details open><summary><h3>লুপ, vibe নয়</h3><span class="chip done">প্রকাশিত</span></summary><p><b>আপনি পারবেন</b> এজেন্টকে ঘিরে ছয় ধাপের লুপ চালাতে, কখন vibe mode-এ ঢুকে পড়েছেন তা ধরতে, আর ভুল ধাপ কয়েক সেকেন্ডে বাতিল করতে।</p><p><b>এক্সারসাইজ:</b> অন্তত তিনটি লুপে একটি ছোট ফিচার শিপ করুন, সাথে একটি loop log রাখুন। <a href="#lesson-1">পড়ুন</a></p></details></li>
-    <li><span class="stop done">০২</span><details><summary><h3>টোকেনের দাম আছে</h3><span class="chip done">প্রকাশিত</span></summary><p><b>আপনি পারবেন</b> শুরুর আগেই একটি সেশনের খরচ আন্দাজ করতে, পাঁচটি লিভার দিয়ে তা কমাতে, আর শক্তিশালী ও সস্তা মডেলের মধ্যে কাজ ভাগ করতে।</p><p><b>এক্সারসাইজ:</b> একই ব্রিফে একটি কাজ দুটি মডেলে চালিয়ে cost log পূরণ করুন। <a href="#lesson-2">পড়ুন</a></p></details></li>
-    <li><span class="stop">০৩</span><details><summary><h3>শূন্য খরচের সেটআপ</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> ফ্রি বা বাজেট মডেল দিয়ে একটি open-source agent harness সেট করতে, key আর প্রাইভেট কোড প্রম্পটের বাইরে রাখতে, আর git-কে undo বাটন হিসেবে ব্যবহার করতে।</p><p><b>এক্সারসাইজ:</b> কোর্সের starter repo fork করুন, এজেন্টকে দিয়ে প্রথম ফেল করা টেস্ট পাস করান, তারপর কমিট করুন।</p></details></li>
+    <li><span class="stop done">০১</span><details class="bf-acc" open><summary><h3>লুপ, vibe নয়</h3><span class="chip done">প্রকাশিত</span></summary><p><b>আপনি পারবেন</b> এজেন্টকে ঘিরে ছয় ধাপের লুপ চালাতে, কখন vibe mode-এ ঢুকে পড়েছেন তা ধরতে, আর ভুল ধাপ কয়েক সেকেন্ডে বাতিল করতে।</p><p><b>এক্সারসাইজ:</b> অন্তত তিনটি লুপে একটি ছোট ফিচার শিপ করুন, সাথে একটি loop log রাখুন। <a href="#lesson-1">পড়ুন</a></p></details></li>
+    <li><span class="stop done">০২</span><details class="bf-acc"><summary><h3>টোকেনের দাম আছে</h3><span class="chip done">প্রকাশিত</span></summary><p><b>আপনি পারবেন</b> শুরুর আগেই একটি সেশনের খরচ আন্দাজ করতে, পাঁচটি লিভার দিয়ে তা কমাতে, আর শক্তিশালী ও সস্তা মডেলের মধ্যে কাজ ভাগ করতে।</p><p><b>এক্সারসাইজ:</b> একই ব্রিফে একটি কাজ দুটি মডেলে চালিয়ে cost log পূরণ করুন। <a href="#lesson-2">পড়ুন</a></p></details></li>
+    <li><span class="stop">০৩</span><details class="bf-acc"><summary><h3>শূন্য খরচের সেটআপ</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> ফ্রি বা বাজেট মডেল দিয়ে একটি open-source agent harness সেট করতে, key আর প্রাইভেট কোড প্রম্পটের বাইরে রাখতে, আর git-কে undo বাটন হিসেবে ব্যবহার করতে।</p><p><b>এক্সারসাইজ:</b> কোর্সের starter repo fork করুন, এজেন্টকে দিয়ে প্রথম ফেল করা টেস্ট পাস করান, তারপর কমিট করুন।</p></details></li>
     <li class="part-row"><span class="part">পর্ব খ · অভ্যাস</span></li>
-    <li><span class="stop">০৪</span><details><summary><h3>প্রম্পটের আগে প্ল্যান</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> এক পাতার PRD আর এমন একটি build plan লিখতে যা ধরে এজেন্ট কাজ করবে, সেটাকে যাচাইযোগ্য ধাপে ভাগ করতে, আর কাজ এগোলে plan ফাইল হালনাগাদ রাখতে।</p><p><b>এক্সারসাইজ:</b> কোনো কোড লেখার আগে একটি ছোট অ্যাপের প্ল্যান করুন; একজন সহপাঠী (বা দ্বিতীয় একটি মডেল) প্ল্যানটি রিভিউ করবে।</p></details></li>
-    <li><span class="stop">০৫</span><details><summary><h3>এজেন্টকে দিয়ে প্রমাণ করান</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> আগে টেস্ট লিখে এজেন্টকে দিয়ে সেটা পাস করাতে, পুরো প্রজেক্টকে একটি check কমান্ডের পেছনে রাখতে, আর সবুজ আউটপুট ছাড়া "done" মেনে না নিতে।</p><p><b>এক্সারসাইজ:</b> আপনার প্রজেক্টে একটি <code>check.sh</code> gate যোগ করুন, আর সেটা যা যা ধরে সব ঠিক করুন।</p></details></li>
-    <li><span class="stop">০৬</span><details><summary><h3>যা নিজে লেখেননি, তা পড়ুন</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> চেকলিস্ট ধরে এজেন্টের diff রিভিউ করতে, দ্বিতীয় একটি সস্তা মডেলকে রিভিউয়ার বানাতে, আর আউটপুট শুধু compile হয় কি না নয়, সত্যি কি না সেটাও যাচাই করতে।</p><p><b>এক্সারসাইজ:</b> এজেন্টের লেখা তিনটি pull request রিভিউ করে প্রতিটির ভুল খুঁজে বের করুন।</p></details></li>
-    <li><span class="stop">০৭</span><details><summary><h3>এজেন্টকে repo চেনান</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> নিজের নিয়ম, কমান্ড আর নিষিদ্ধ জায়গা দিয়ে একটি ছোট <code>AGENTS.md</code> লিখতে, যাতে ছোট মডেল কম ভুল আন্দাজ করে আর খুঁজে বেড়াতে কম টোকেন খরচ করে।</p><p><b>এক্সারসাইজ:</b> instructions ফাইল যোগ করার আগে ও পরে একই কাজ মেপে দেখুন।</p></details></li>
+    <li><span class="stop">০৪</span><details class="bf-acc"><summary><h3>প্রম্পটের আগে প্ল্যান</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> এক পাতার PRD আর এমন একটি build plan লিখতে যা ধরে এজেন্ট কাজ করবে, সেটাকে যাচাইযোগ্য ধাপে ভাগ করতে, আর কাজ এগোলে plan ফাইল হালনাগাদ রাখতে।</p><p><b>এক্সারসাইজ:</b> কোনো কোড লেখার আগে একটি ছোট অ্যাপের প্ল্যান করুন; একজন সহপাঠী (বা দ্বিতীয় একটি মডেল) প্ল্যানটি রিভিউ করবে।</p></details></li>
+    <li><span class="stop">০৫</span><details class="bf-acc"><summary><h3>এজেন্টকে দিয়ে প্রমাণ করান</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> আগে টেস্ট লিখে এজেন্টকে দিয়ে সেটা পাস করাতে, পুরো প্রজেক্টকে একটি check কমান্ডের পেছনে রাখতে, আর সবুজ আউটপুট ছাড়া "done" মেনে না নিতে।</p><p><b>এক্সারসাইজ:</b> আপনার প্রজেক্টে একটি <code>check.sh</code> gate যোগ করুন, আর সেটা যা যা ধরে সব ঠিক করুন।</p></details></li>
+    <li><span class="stop">০৬</span><details class="bf-acc"><summary><h3>যা নিজে লেখেননি, তা পড়ুন</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> চেকলিস্ট ধরে এজেন্টের diff রিভিউ করতে, দ্বিতীয় একটি সস্তা মডেলকে রিভিউয়ার বানাতে, আর আউটপুট শুধু compile হয় কি না নয়, সত্যি কি না সেটাও যাচাই করতে।</p><p><b>এক্সারসাইজ:</b> এজেন্টের লেখা তিনটি pull request রিভিউ করে প্রতিটির ভুল খুঁজে বের করুন।</p></details></li>
+    <li><span class="stop">০৭</span><details class="bf-acc"><summary><h3>এজেন্টকে repo চেনান</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> নিজের নিয়ম, কমান্ড আর নিষিদ্ধ জায়গা দিয়ে একটি ছোট <code>AGENTS.md</code> লিখতে, যাতে ছোট মডেল কম ভুল আন্দাজ করে আর খুঁজে বেড়াতে কম টোকেন খরচ করে।</p><p><b>এক্সারসাইজ:</b> instructions ফাইল যোগ করার আগে ও পরে একই কাজ মেপে দেখুন।</p></details></li>
     <li class="part-row"><span class="part">পর্ব গ · শেখা ও শিপ করা</span></li>
-    <li><span class="stop">০৮</span><details><summary><h3>শুধু শিপ নয়, শেখার জন্য বানান</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> প্রজেক্টের মূল অংশ বেছে নিজে লিখতে, কাঠামোর কাজ এজেন্টকে দিতে, আর এজেন্টকে এমন শিক্ষক হিসেবে ব্যবহার করতে যে উত্তর না দিয়ে আপনাকে প্রশ্ন করে।</p><p><b>এক্সারসাইজ:</b> এমন একটি প্রজেক্ট বানান যার মূল অংশ আপনার হাতে লেখা, আর তার প্রতিটি লাইন আপনি ব্যাখ্যা করতে পারেন।</p></details></li>
-    <li><span class="stop">০৯</span><details><summary><h3>প্রোটোটাইপ থেকে প্রোডাকশন</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> CI যোগ করতে, secret আর environment সামলাতে, deploy করতে, error নজরে রাখতে, rollback করতে, আর আসল ব্যবহারকারী এলে একটি AI ফিচারের খরচ কত হবে তার বাজেট করতে।</p><p><b>এক্সারসাইজ:</b> CI-তে gate আর একবার সত্যিই চালিয়ে দেখা rollback-সহ আপনার প্রজেক্ট deploy করুন।</p></details></li>
-    <li><span class="stop">১০</span><details><summary><h3>যখন একটি এজেন্টে কুলায় না</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> আলাদা git worktree-তে দুটি এজেন্ট চালাতে, কোনটা কীসের জন্য আপনার অপেক্ষায় আছে তার হিসাব রাখতে, আর দ্বিতীয় এজেন্ট কখন লাভজনক তা ঠিক করতে (সাধারণত যতটা ভাবেন তার চেয়ে পরে)।</p><p><b>এক্সারসাইজ:</b> merge conflict ছাড়া একটি ফিচার দুটি এজেন্টের মধ্যে ভাগ করুন।</p></details></li>
-    <li><span class="stop cap">★</span><details><summary><h3>ক্যাপস্টোন: সত্যিকারের কিছু শিপ করুন</h3><span class="chip">আউটলাইন</span></summary><p>আসল মানুষ ব্যবহার করে এমন একটি ছোট প্রজেক্ট, সাথে প্ল্যান, test gate, review log আর cost log। আপনি দেখাবেন এজেন্ট কী করেছে, আপনি কী করেছেন, আর সব মিলিয়ে খরচ কত হয়েছে।</p></details></li>
+    <li><span class="stop">০৮</span><details class="bf-acc"><summary><h3>শুধু শিপ নয়, শেখার জন্য বানান</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> প্রজেক্টের মূল অংশ বেছে নিজে লিখতে, কাঠামোর কাজ এজেন্টকে দিতে, আর এজেন্টকে এমন শিক্ষক হিসেবে ব্যবহার করতে যে উত্তর না দিয়ে আপনাকে প্রশ্ন করে।</p><p><b>এক্সারসাইজ:</b> এমন একটি প্রজেক্ট বানান যার মূল অংশ আপনার হাতে লেখা, আর তার প্রতিটি লাইন আপনি ব্যাখ্যা করতে পারেন।</p></details></li>
+    <li><span class="stop">০৯</span><details class="bf-acc"><summary><h3>প্রোটোটাইপ থেকে প্রোডাকশন</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> CI যোগ করতে, secret আর environment সামলাতে, deploy করতে, error নজরে রাখতে, rollback করতে, আর আসল ব্যবহারকারী এলে একটি AI ফিচারের খরচ কত হবে তার বাজেট করতে।</p><p><b>এক্সারসাইজ:</b> CI-তে gate আর একবার সত্যিই চালিয়ে দেখা rollback-সহ আপনার প্রজেক্ট deploy করুন।</p></details></li>
+    <li><span class="stop">১০</span><details class="bf-acc"><summary><h3>যখন একটি এজেন্টে কুলায় না</h3><span class="chip">আউটলাইন</span></summary><p><b>আপনি পারবেন</b> আলাদা git worktree-তে দুটি এজেন্ট চালাতে, কোনটা কীসের জন্য আপনার অপেক্ষায় আছে তার হিসাব রাখতে, আর দ্বিতীয় এজেন্ট কখন লাভজনক তা ঠিক করতে (সাধারণত যতটা ভাবেন তার চেয়ে পরে)।</p><p><b>এক্সারসাইজ:</b> merge conflict ছাড়া একটি ফিচার দুটি এজেন্টের মধ্যে ভাগ করুন।</p></details></li>
+    <li><span class="stop cap">★</span><details class="bf-acc"><summary><h3>ক্যাপস্টোন: সত্যিকারের কিছু শিপ করুন</h3><span class="chip">আউটলাইন</span></summary><p>আসল মানুষ ব্যবহার করে এমন একটি ছোট প্রজেক্ট, সাথে প্ল্যান, test gate, review log আর cost log। আপনি দেখাবেন এজেন্ট কী করেছে, আপনি কী করেছেন, আর সব মিলিয়ে খরচ কত হয়েছে।</p></details></li>
   </ol>
   <div class="table-wrap">
     <table>
@@ -120,7 +121,7 @@
 </section>
 
 <!-- ============ লেসন ১ ============ -->
-<section id="lesson-1" class="lesson" aria-labelledby="l1-h">
+<section id="lesson-1" class="bf-reveal lesson" aria-labelledby="l1-h">
   <div class="lesson-head">
     <span class="chip done">লেসন ১ / ১০</span>
     <h2 id="l1-h">লুপ, <span class="serif">vibe নয়</span>।</h2>
@@ -221,7 +222,7 @@ Done when: tests/test_limits.py passes. The 61st call within a minute returns 42
 </section>
 
 <!-- ============ লেসন ২ ============ -->
-<section id="lesson-2" class="lesson" aria-labelledby="l2-h">
+<section id="lesson-2" class="bf-reveal lesson" aria-labelledby="l2-h">
   <div class="lesson-head">
     <span class="chip done">লেসন ২ / ১০</span>
     <h2 id="l2-h">টোকেনের <span class="serif">দাম আছে</span>।</h2>
@@ -357,7 +358,7 @@ Done when: tests/test_limits.py passes. The 61st call within a minute returns 42
   <p class="muted">এরপর লেসন ৩: শূন্য খরচের সেটআপ। বের হলেই পেতে চান? <a href="#join">তালিকায় নাম দিন</a>।</p>
 </section>
 
-<section id="free" aria-labelledby="free-h">
+<section class="bf-reveal" id="free" aria-labelledby="free-h">
   <h2 id="free-h">বেশিরভাগটাই <span class="serif">ফ্রি</span>, এখানেই।</h2>
   <p class="lede">প্রতিটি লেসন, ডায়াগ্রাম, এক্সারসাইজ আর টেমপ্লেট এই পেজে বাংলা ও ইংরেজিতে আসবে। পেজ যা পারে না, কোহর্ট সেটা যোগ করে: কেউ একজন আপনার কোড পড়বে।</p>
   <div class="split" aria-hidden="true"><div class="free">প্রায় ৮০%: ফ্রি, এই পেজে</div><div class="paid">কোহর্ট</div></div>
@@ -367,7 +368,7 @@ Done when: tests/test_limits.py passes. The 61st call within a minute returns 42
   </div>
 </section>
 
-<section id="teacher" aria-labelledby="t-h">
+<section class="bf-reveal" id="teacher" aria-labelledby="t-h">
   <h2 id="t-h">কে <span class="serif">পড়াচ্ছেন</span>।</h2>
   <p class="lede"><a href="/abraar/" lang="en">Abrar Masud Nafiz</a>, ঢাকার একজন product engineer, BlankFrame-এর প্রতিষ্ঠাতা। প্রতিদিন কোডিং এজেন্ট দিয়ে প্রোডাকশন সফটওয়্যার বানাই, আর আগে ক্লাসরুমে পড়িয়েছি।</p>
   <div class="grid">
@@ -378,7 +379,7 @@ Done when: tests/test_limits.py passes. The 61st call within a minute returns 42
   </div>
 </section>
 
-<section id="join" aria-labelledby="join-h">
+<section class="bf-reveal" id="join" aria-labelledby="join-h">
   <div class="final">
     <h2 id="join-h">পরের লেসন <span class="serif">সবার আগে</span> পান।</h2>
     <p>কী বানাচ্ছেন আর কোন মডেলের খরচ চালাতে পারেন, জানান। প্রতিটি লেসন প্রকাশ হলেই পাঠাব, আর প্রথম কোহর্ট খুললে জানাব।</p>

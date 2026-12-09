@@ -66,6 +66,7 @@
 
   footer{ margin-top: var(--bf-space-16); padding-top: var(--bf-space-6); border-top: 1px solid var(--bf-line); color: var(--bf-muted); font-size: 0.86rem; display: flex; justify-content: space-between; gap: var(--bf-space-3); flex-wrap: wrap; }
 </style>
+<link rel="stylesheet" href="/brand/motion.css">
 </head>
 <body>
 <div class="wrap">
@@ -82,7 +83,7 @@
   </div>
 </div>
 
-<header>
+<header class="bf-rise">
   <h1>TRACON</h1>
   <p class="lede"><span class="serif">Air traffic control for your AI coding agents.</span> TRACON watches every Claude Code and Antigravity session on your Mac, across all your Claude profiles, and shows each one as a flight on a radar. You see which agent is working, which one is waiting on you, and when two of them are editing the same file.</p>
   <span class="tag">Beta 0.1</span><span class="tag">macOS</span><span class="tag">MIT licensed</span>
@@ -96,12 +97,12 @@
   </figure>
 </header>
 
-<section id="why">
+<section class="bf-reveal" id="why">
   <h2>Why it exists</h2>
   <p class="lede">Running one agent is easy. Running several, across a few accounts and terminal tabs, means an agent can sit for an hour on a <code>[y/n]</code> prompt you never saw, two sessions can quietly write the same file, and tokens burn where you can't see them. TRACON keeps the whole picture so you don't have to.</p>
 </section>
 
-<section id="features">
+<section class="bf-reveal" id="features">
   <h2>What it does today</h2>
   <div class="grid">
     <div class="card"><h3>Live fleet radar</h3><p>One card per active session: callsign, plan, state, the tool running right now, subagents, burn rate and token totals.</p></div>
@@ -117,7 +118,7 @@
   </figure>
 </section>
 
-<section id="partner">
+<section class="bf-reveal" id="partner">
   <h2>Answer from <span class="serif">anywhere</span></h2>
   <p class="lede">Leave long sessions running at home and answer them from your phone or another laptop. The Flight Deck installs as an app on iOS, Android, Windows, Linux and macOS. It lists every question, plan approval and permission prompt your Claude sessions are holding, sends your answer back, and the session carries on.</p>
   <div class="grid">
@@ -128,12 +129,12 @@
   <p class="note">Antigravity sessions show as holding but can only be answered at the Mac.</p>
 </section>
 
-<section id="privacy">
+<section class="bf-reveal" id="privacy">
   <h2>Read-only, local only</h2>
   <p class="lede">TRACON reads session transcripts from your Claude Code and Antigravity folders. It never writes to them and needs no changes to your CLI tools. The engine listens on <code>127.0.0.1</code>, so the data stays on your machine. The one exception is opt-in: <code>tracon hooks install</code> adds two hooks to each profile's settings (with backups), and <code>tracon hooks uninstall</code> removes exactly those two.</p>
 </section>
 
-<section id="install">
+<section class="bf-reveal" id="install">
   <h2>Get the beta</h2>
   <p class="lede">With Homebrew (no Gatekeeper warning, picks the right chip):</p>
   <pre><code>brew install the-abraar/tap/tracon &amp;&amp; tracon</code></pre>

@@ -46,6 +46,7 @@
 
   footer{ margin-top: var(--bf-space-16); padding-top: var(--bf-space-6); border-top: 1px solid var(--bf-line); color: var(--bf-muted); font-size: 0.86rem; display: flex; justify-content: space-between; gap: var(--bf-space-3); flex-wrap: wrap; }
 </style>
+<link rel="stylesheet" href="/brand/motion.css">
 </head>
 <body>
 <div class="wrap">
@@ -63,19 +64,19 @@
 </div>
 
 <main>
-<header>
+<header class="bf-rise">
   <h1>Privacy</h1>
   <p class="lede"><span class="serif">The short version:</span> no cookies, no accounts, no ads. We count page views with GoatCounter, and nothing you put into our tools leaves your browser.</p>
   <p class="note">Covers www.blankframe.tech. Last updated 8 November 2026.</p>
 </header>
 
-<section id="counting">
+<section class="bf-reveal" id="counting">
   <h2>What we count</h2>
   <p>Pages on this site load <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>, an open-source, cookie-free page counter. By default, for each visit it records the page and the site that linked you here, and, as separate totals that can't be joined up, your browser, operating system, language, screen width and country (worked out from your IP address).</p>
   <p>GoatCounter says it never writes your IP address or browser string to disk. It keeps them in memory for up to eight hours only to tell a new visit from a reload. The view count for each page is public on our <a href="/stats/">stats page</a>.</p>
 </section>
 
-<section id="others">
+<section class="bf-reveal" id="others">
   <h2>Who else sees your request</h2>
   <ul>
     <li><strong>Hosting.</strong> GitHub Pages serves the site and may log visitor IP addresses for security. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li>
@@ -85,7 +86,7 @@
   </ul>
 </section>
 
-<section id="browser">
+<section class="bf-reveal" id="browser">
   <h2>What stays in your browser</h2>
   <ul>
     <li>Your theme choice, the Taka Check language, and your MacBook checker progress are saved in your browser's local storage. They are never sent to us. Clearing this site's data removes them.</li>
@@ -94,7 +95,7 @@
   </ul>
 </section>
 
-<section id="contact">
+<section class="bf-reveal" id="contact">
   <h2>Email and questions</h2>
   <p>No form on this site sends anything to us. If you email <a href="mailto:hello@blankframe.tech">hello@blankframe.tech</a>, we see your address and message and use them only to reply. Our apps, such as ThrottleIQ, handle their own data; this page covers the website. Questions, or a request to delete something you sent us, go to the same address.</p>
   <p>The newsletter runs on <a href="https://substack.com/privacy">Substack</a>. The subscribe button only links there, so this site never sees your email address. If you subscribe, Substack holds your address, and we can see it in the subscriber list and use it only to send the newsletter (at most four emails a month). Every email has an unsubscribe link.</p>
