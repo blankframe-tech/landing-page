@@ -6,165 +6,49 @@
   <title>ThrottleIQ Privacy Policy</title>
   <!-- Copy of public/privacy.html in blankframe-tech/ThrottleIQ. Change both together. -->
   <link rel="canonical" href="https://www.blankframe.tech/throttle-iq/privacy/">
+  <meta name="theme-color" content="#0D0D0D">
+  <link rel="icon" href="/throttle-iq/assets/app-icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: flex-start;
-      padding: 20px;
-      color: #2d3748;
-      line-height: 1.65;
-    }
-
-    .container {
-      background: white;
-      border-radius: 16px;
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-      max-width: 820px;
-      width: 100%;
-      overflow: hidden;
-      margin: 20px 0 60px;
-    }
-
-    .header {
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-      color: white;
-      padding: 36px 24px;
-      text-align: center;
-    }
-
-    .header h1 {
-      font-size: 28px;
-      margin-bottom: 8px;
-    }
-
-    .header p {
-      font-size: 14px;
-      opacity: 0.9;
-    }
-
-    .content {
-      padding: 30px 28px 40px;
-    }
-
-    h2 {
-      font-size: 20px;
-      color: #2d3748;
-      margin: 34px 0 12px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid #e2e8f0;
-    }
-
-    h2:first-of-type {
-      margin-top: 8px;
-    }
-
-    h3 {
-      font-size: 16px;
-      color: #4a5568;
-      margin: 20px 0 8px;
-    }
-
-    p, ul, ol {
-      font-size: 15px;
-      color: #4a5568;
-    }
-
-    ul, ol {
-      margin: 10px 0 10px 22px;
-    }
-
-    li {
-      margin-bottom: 7px;
-    }
-
-    strong {
-      color: #2d3748;
-    }
-
-    a {
-      color: #667eea;
-      font-weight: 600;
-    }
-
-    code {
-      background: #f7fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 4px;
-      padding: 1px 5px;
-      font-size: 13px;
-      color: #4a5568;
-    }
-
-    .callout {
-      background: #f7fafc;
-      border-left: 4px solid #667eea;
-      border-radius: 8px;
-      padding: 16px 18px;
-      margin: 18px 0;
-      font-size: 15px;
-    }
-
-    .callout-warn {
-      background: #fff5f5;
-      border-left-color: #e53e3e;
-    }
-
-    .callout h3 {
-      margin-top: 0;
-    }
-
-    .table-wrap {
-      overflow-x: auto;
-      margin: 16px 0;
-    }
-
-    table {
-      border-collapse: collapse;
-      width: 100%;
-      min-width: 520px;
-      font-size: 14px;
-    }
-
-    th, td {
-      border: 1px solid #e2e8f0;
-      padding: 10px 12px;
-      text-align: left;
-      vertical-align: top;
-      color: #4a5568;
-    }
-
-    th {
-      background: #f7fafc;
-      color: #2d3748;
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .meta {
-      text-align: center;
-      color: #718096;
-      font-size: 13px;
-      padding: 18px 24px 0;
-      margin-top: 30px;
-      border-top: 1px solid #e2e8f0;
-    }
+    :root{--paper:#F8F5EF;--surface:#FEFBF8;--line:#E4DCCF;--ink:#2B2823;--mute:#5E574D;--sage:#3D5E45;--dark:#0D0D0D;--lime:#C8FF3D;
+      --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--sans:"IBM Plex Sans","Noto Sans Bengali",system-ui,sans-serif}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{font-family:var(--sans);line-height:1.7;background:var(--paper);color:var(--ink)}
+    a{color:var(--sage);text-underline-offset:3px}
+    .header{background:var(--dark);color:#F4F4F4;border-bottom:3px solid var(--lime);padding:20px 20px 52px}
+    .header>*,.content{max-width:760px;margin-inline:auto}
+    .brand{display:flex;align-items:center;gap:10px;margin-bottom:48px;font:700 17px var(--mono);color:#F4F4F4;text-decoration:none}
+    .brand img{width:32px;height:32px;border-radius:8px}
+    h1{font:700 clamp(2rem,1.4rem + 3vw,3rem)/1.12 var(--mono);letter-spacing:-.03em}
+    .header p{margin-top:14px;font:500 13px var(--mono);color:var(--lime)}
+    .content{padding:36px 20px 64px;overflow-wrap:break-word}
+    h2{font:600 1.3rem/1.3 var(--mono);letter-spacing:-.02em;margin:52px 0 16px;padding-top:24px;border-top:1px solid var(--line);scroll-margin-top:16px}
+    h3{font:600 1.02rem/1.4 var(--mono);margin:28px 0 8px}
+    p{margin:12px 0} ul,ol{margin:12px 0 12px 22px} li{margin-bottom:8px}
+    li::marker{color:var(--sage)}
+    code{font:13px var(--mono);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+    .toc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-top:28px}
+    .toc summary{font:600 14px var(--mono);cursor:pointer}
+    .toc ol{columns:2 260px;column-gap:40px;margin:14px 0 0 20px;font-size:14px}
+    .callout{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--sage);border-radius:14px;padding:18px 22px;margin:22px 0}
+    .callout-warn{border-left-color:#C2571F}
+    .callout h3{margin-top:0}
+    .table-wrap{overflow-x:auto;margin:20px 0;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+    table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px}
+    th,td{border-bottom:1px solid var(--line);padding:13px 16px;text-align:left;vertical-align:top}
+    tr:last-child td{border-bottom:0}
+    th{font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--mute);background:#F0EBE2}
+    .meta{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font:13px var(--mono);color:var(--mute)}
   </style>
 </head>
 <body>
   <div class="container">
     <div class="header">
-      <h1>🏍️ ThrottleIQ Privacy Policy</h1>
+      <div><a class="brand" href="/throttle-iq/"><img src="/throttle-iq/assets/app-icon.png" alt="">ThrottleIQ</a>
+      <h1>Privacy Policy</h1></div>
       <p>Effective date: 8 November 2026</p>
     </div>
 
@@ -179,7 +63,23 @@
       <a href="mailto:hello@blankframe.tech">hello@blankframe.tech</a>. That address reaches
       the developer directly; there is no support desk behind it.</p>
 
-      <h2>1. What the app collects, and why</h2>
+      <details class="toc" open><summary>Contents</summary><ol>
+        <li><a href="#s1">What the app collects, and why</a></li>
+        <li><a href="#s2">What actually leaves your phone</a></li>
+        <li><a href="#s3">Background location — why it is needed</a></li>
+        <li><a href="#s4">Third parties, and exactly what each one receives</a></li>
+        <li><a href="#s5">What other riders can see</a></li>
+        <li><a href="#s6">Live-ride sharing links</a></li>
+        <li><a href="#s7">Crash detection</a></li>
+        <li><a href="#s8">How long data is kept</a></li>
+        <li><a href="#s9">Deleting your account and your data</a></li>
+        <li><a href="#s10">Security, honestly stated</a></li>
+        <li><a href="#s11">Children</a></li>
+        <li><a href="#s12">Changes to this policy</a></li>
+        <li><a href="#s13">Contact</a></li>
+      </ol></details>
+
+      <h2 id="s1">1. What the app collects, and why</h2>
 
       <div class="table-wrap">
         <table>
@@ -269,7 +169,7 @@
         <li><strong>No contact list, no SMS, no camera roll scanning.</strong> Photos are chosen one at a time through your phone's own picker. The microphone is used only for the group-ride voice clips described above, and only while you hold the talk button.</li>
       </ul>
 
-      <h2>2. What actually leaves your phone</h2>
+      <h2 id="s2">2. What actually leaves your phone</h2>
 
       <p>ThrottleIQ records offline first. Rides are written to a database on your own device
       before anything is uploaded, and the app works with no connection at all. When you are back
@@ -326,7 +226,7 @@
       can draw them. That data stays on the device and is not sent anywhere. Bear in mind a widget
       is visible to anyone who can see your home screen.</p>
 
-      <h2>3. Background location — why it is needed</h2>
+      <h2 id="s3">3. Background location — why it is needed</h2>
 
       <p>Recording a ride you start yourself does <strong>not</strong> need background location.
       While and only while that ride is recording, the app runs an Android foreground service
@@ -361,7 +261,7 @@
       that Places uses. Rides you already recorded are kept until you delete them or your
       account.</p>
 
-      <h2>4. Third parties, and exactly what each one receives</h2>
+      <h2 id="s4">4. Third parties, and exactly what each one receives</h2>
 
       <div class="table-wrap">
         <table>
@@ -421,7 +321,7 @@
       <a href="https://cloudinary.com/privacy" rel="noopener">Cloudinary</a>,
       <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" rel="noopener">OpenStreetMap Foundation</a>.</p>
 
-      <h2>5. What other riders can see</h2>
+      <h2 id="s5">5. What other riders can see</h2>
 
       <ul>
         <li><strong>Your profile</strong> — display name, @username, nickname, bio and profile photo —
@@ -457,7 +357,7 @@
       anything you have already shared or posted. To do that, change your profile visibility,
       delete the shared rides or posts, or delete your account (section 9).</p>
 
-      <h2>6. Live-ride sharing links</h2>
+      <h2 id="s6">6. Live-ride sharing links</h2>
 
       <p>If you start live sharing during a ride, the app creates a session identified by a random
       32-character token and gives you a link like
@@ -503,7 +403,7 @@
         the old one off. Deleting your account also deletes it (§9).</li>
       </ul>
 
-      <h2>7. Crash detection</h2>
+      <h2 id="s7">7. Crash detection</h2>
 
       <p>Crash detection is still being tested and <strong>does not alert anyone</strong>: no
       alarm, no countdown, no message to you or your emergency contacts. While a ride records,
@@ -542,7 +442,7 @@
         before or during a ride.</p>
       </div>
 
-      <h2>8. How long data is kept</h2>
+      <h2 id="s8">8. How long data is kept</h2>
 
       <ul>
         <li><strong>On your phone:</strong> rides, GPS trails, bikes and maintenance logs stay
@@ -577,7 +477,7 @@
         <em>(যন্ত্রে অনূদিত, পর্যালোচনা বাকি / machine-translated, pending review)</em></li>
       </ul>
 
-      <h2>9. Deleting your account and your data</h2>
+      <h2 id="s9">9. Deleting your account and your data</h2>
 
       <p><strong>In the app:</strong> Settings → Delete account removes your sign-in credential
       and everything the app stored on your phone straight away. It does <strong>not</strong>
@@ -617,7 +517,7 @@
       <p>Want a copy of your data? Rides can be exported to JSON or GPX from the app. For anything
       else, email the address above and it will be sent to you.</p>
 
-      <h2>10. Security, honestly stated</h2>
+      <h2 id="s10">10. Security, honestly stated</h2>
 
       <p>All traffic to Firebase, Cloudinary, OpenStreetMap, and Overpass goes over HTTPS.
       Access to the database is restricted by server-side security rules, so one rider cannot read
@@ -630,20 +530,20 @@
       is discovered, it will be reported by email to affected riders and noted on this page. Please
       make your own judgement about how much of your riding you want stored in it.</p>
 
-      <h2>11. Children</h2>
+      <h2 id="s11">11. Children</h2>
 
       <p>ThrottleIQ is for licensed motorcycle riders and is not intended for children. Accounts
       are not knowingly created for anyone under 13, or under the minimum age of digital consent
       where you live if that is higher. If you believe a child has created an account, email the
       address below and it will be deleted.</p>
 
-      <h2>12. Changes to this policy</h2>
+      <h2 id="s12">12. Changes to this policy</h2>
 
       <p>If what the app collects changes, this page changes with it and the effective date at the
       top is updated. For a change that materially affects data already collected, notice will be
       given in the app before it takes effect.</p>
 
-      <h2>13. Contact</h2>
+      <h2 id="s13">13. Contact</h2>
 
       <p>ThrottleIQ is an independent, solo-developer project. There is no company, no privacy
       team, and no data protection officer — every request goes to one inbox and is handled by the
