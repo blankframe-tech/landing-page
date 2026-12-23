@@ -1,0 +1,360 @@
+{
+  "id": "bd-soul-bike",
+  "title": "Which Bangladeshi Bike Are You?",
+  "shortTitle": "BD Soul Bike",
+  "subtitle": "Open your mouth, blink, or tap to spin the Dhaka traffic oracle",
+  "brand": "suggest.bike × BlankFrame",
+  "triggers": {
+    "tap": true,
+    "mouthOpen": {
+      "enabled": true,
+      "threshold": 0.42
+    },
+    "blink": {
+      "enabled": true,
+      "threshold": 0.55
+    }
+  },
+  "spin": {
+    "durationMs": 2600,
+    "minSteps": 22,
+    "maxSteps": 30
+  },
+  "headerAsset": "header.png",
+  "items": [
+    {
+      "id": "tvs-apache-rtr-160-4v",
+      "suggestBikeId": "tvs-apache-rtr-160-4v",
+      "name": "An Abused TVS Apache 4V",
+      "badge": "Fallen Legend",
+      "accent": "#EF4444",
+      "metaLabel": "160cc · ৳2.48L",
+      "roast": "You were very powerful in your peak, but the wrong people took advantage of you — and now your reputation is destroyed.",
+      "file": "cards/tvs-apache-rtr-160-4v.png",
+      "imageAttribution": {
+        "src": "/bikes/tvs-apache-rtr-160-4v.webp",
+        "author": "Ganesh Mohan T",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Apache_RTR_160_4V.jpg"
+      }
+    },
+    {
+      "id": "yamaha-rx100",
+      "suggestBikeId": "yamaha-rx100",
+      "name": "Yamaha RX100 / RXS",
+      "badge": "2-Stroke Bullet",
+      "accent": "#F59E0B",
+      "metaLabel": "98cc · ৳45k",
+      "roast": "People underestimate you until you're angry — then you care about nothing else. Just like a bullet, you shoot right through.",
+      "file": "cards/yamaha-rx100.png",
+      "imageAttribution": {
+        "src": "/bikes/yamaha-rx100.webp",
+        "author": "Udaya kumar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RX100_genuine.jpg"
+      }
+    },
+    {
+      "id": "suzuki-v-strom-sx-250",
+      "suggestBikeId": "suzuki-v-strom-sx-250",
+      "name": "Suzuki V-Strom SX 250",
+      "badge": "Gentle Giant",
+      "accent": "#EAB308",
+      "metaLabel": "249cc · ৳4.50L",
+      "roast": "You are the fat guy that everyone loves. Big presence, zero drama, always ready to carry the whole squad to Sajek.",
+      "file": "cards/suzuki-v-strom-sx-250.png",
+      "imageAttribution": {
+        "src": "/bikes/suzuki-v-strom-sx-250.webp",
+        "author": "RuinDig/Yuki Uchida",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2023-RuinDig_507.jpg"
+      }
+    },
+    {
+      "id": "honda-cg125",
+      "suggestBikeId": "honda-cg125",
+      "name": "Honda CG125",
+      "badge": "Unkillable",
+      "accent": "#DC2626",
+      "metaLabel": "124cc · ৳50k",
+      "roast": "Choto-khato, but fiercely powerful and completely unkillable. Still starting on the first kick in 2045.",
+      "file": "cards/honda-cg125.png",
+      "imageAttribution": {
+        "src": "/bikes/honda-cg125.webp",
+        "author": "SEDJRO SETONDJI",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CG125.jpg"
+      }
+    },
+    {
+      "id": "suzuki-gsx-r150",
+      "suggestBikeId": "suzuki-gsx-r150",
+      "name": "Suzuki GSX-R150",
+      "badge": "Pure Weapon",
+      "accent": "#2563EB",
+      "metaLabel": "147cc · ৳5.30L",
+      "roast": "You were designed to do one thing — scream past 11,500 RPM — and be great at it. Comfort was never in the spec sheet.",
+      "file": "cards/suzuki-gsx-r150.png",
+      "imageAttribution": {
+        "src": "/bikes/suzuki-gsx-r150.webp",
+        "author": "Haysnawri10",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:2022_Suzuki_GSX-R150_Mandalika_Limited_Edition.jpg"
+      }
+    },
+    {
+      "id": "yamaha-r15-v4",
+      "suggestBikeId": "yamaha-r15-v4",
+      "name": "Yamaha R15 V4",
+      "badge": "Main Character",
+      "accent": "#3B82F6",
+      "metaLabel": "155cc · ৳6.05L",
+      "roast": "You like attention. You don't just park outside the tong — you angle the front wheel for a photoshoot.",
+      "file": "cards/yamaha-r15-v4.png",
+      "imageAttribution": {
+        "src": "/bikes/yamaha-r15-v4.webp",
+        "author": "Kamalnath P",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_R15_v4_bike.jpg"
+      }
+    },
+    {
+      "id": "yamaha-mt-15-v2",
+      "suggestBikeId": "yamaha-mt-15-v2",
+      "name": "Yamaha MT-15 V2",
+      "badge": "Pisla Ninja",
+      "accent": "#06B6D4",
+      "metaLabel": "155cc · ৳5.35L",
+      "roast": "You're pisla. You slip through every Dhanmondi jam, every impossible gap, and every commitment.",
+      "file": "cards/yamaha-mt-15-v2.png",
+      "imageAttribution": {
+        "src": "/bikes/yamaha-mt-15-v2.webp",
+        "author": "Ganesh Mohan T",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_MT_15_Green_version.jpg"
+      }
+    },
+    {
+      "id": "cfmoto-300nk",
+      "suggestBikeId": null,
+      "name": "CFMoto 300NK / 300SR",
+      "badge": "Hidden Boss",
+      "accent": "#14B8A6",
+      "metaLabel": "292cc · ৳4.29L",
+      "roast": "You are the most powerful one around, yet half the crowd still asks 'eta ki brand?'. Nobody sees your 292cc punch coming.",
+      "file": "cards/cfmoto-300nk.png",
+      "imageAttribution": null
+    },
+    {
+      "id": "bajaj-pulsar-150",
+      "suggestBikeId": "bajaj-pulsar-150",
+      "name": "Bajaj Pulsar 150",
+      "badge": "Moholla Veteran",
+      "accent": "#64748B",
+      "metaLabel": "150cc · ৳2.05L",
+      "roast": "Every roadside ustad from Teknaf to Tetulia knows your heart blindfolded. Loud, stubborn, always down for midnight cha.",
+      "file": "cards/bajaj-pulsar-150.png",
+      "imageAttribution": {
+        "src": "/bikes/bajaj-pulsar-150.webp",
+        "author": "CAPTAIN RAJU",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bajaj_Pulsar_150_motorcycle_with_a_cat_sitting_on_the_seat_in_2025.02.jpg"
+      }
+    },
+    {
+      "id": "hero-xpulse-200-4v",
+      "suggestBikeId": "hero-xpulse-200-4v",
+      "name": "Hero XPulse 200 4V",
+      "badge": "Pothole Eater",
+      "accent": "#22C55E",
+      "metaLabel": "200cc · ৳3.35L",
+      "roast": "Everyone else brakes for Dhaka potholes — you stand up on the pegs and call it an expedition.",
+      "file": "cards/hero-xpulse-200-4v.png",
+      "imageAttribution": {
+        "src": "/bikes/hero-xpulse-200-4v.webp",
+        "author": "MotorideSA",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hero_Xpulse_200_4V_Pro.jpg"
+      }
+    },
+    {
+      "id": "hero-splendor-plus",
+      "suggestBikeId": "hero-splendor-plus",
+      "name": "Hero Splendor+",
+      "badge": "Silent Landlord",
+      "accent": "#84CC16",
+      "metaLabel": "97cc · ৳1.25L",
+      "roast": "Zero ego, infinite mileage. While everyone argues about VVA and top speed, you bought a second plot of land with fuel savings.",
+      "file": "cards/hero-splendor-plus.png",
+      "imageAttribution": {
+        "src": "/bikes/hero-splendor-plus.webp",
+        "author": "Sonachalam 2k Ramalingame",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png"
+      }
+    },
+    {
+      "id": "royal-enfield-classic-350",
+      "suggestBikeId": "royal-enfield-classic-350",
+      "name": "Royal Enfield Classic 350",
+      "badge": "Dug-Dug Royalty",
+      "accent": "#B45309",
+      "metaLabel": "349cc · ৳4.45L",
+      "roast": "You waited years to arrive officially, and now the entire neighborhood hears your entrance at 20 km/h.",
+      "file": "cards/royal-enfield-classic-350.png",
+      "imageAttribution": {
+        "src": "/bikes/royal-enfield-classic-350.webp",
+        "author": "Billyinthedarbies",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:2022Classic350.jpg"
+      }
+    },
+    {
+      "id": "yamaha-fzs-fi-v4",
+      "suggestBikeId": "yamaha-fzs-fi-v4",
+      "name": "Yamaha FZS FI V4",
+      "badge": "Abbu Approved",
+      "accent": "#6366F1",
+      "metaLabel": "149cc · ৳2.94L",
+      "roast": "The golden child of Bangladeshi parents. Safe, soft-seated, and zero reckless decisions since day one.",
+      "file": "cards/yamaha-fzs-fi-v4.png",
+      "imageAttribution": {
+        "src": "/bikes/yamaha-fzs-fi-v4.webp",
+        "author": "Ganesh Mohan T",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_FZS.jpg"
+      }
+    },
+    {
+      "id": "bajaj-ct100",
+      "suggestBikeId": "bajaj-ct100",
+      "name": "Bajaj CT 100",
+      "badge": "Fossil Fuel Wizard",
+      "accent": "#10B981",
+      "metaLabel": "102cc · ৳1.20L",
+      "roast": "Runs on air, vibes, and ৳100 petrol. Carries three friends plus an LPG cylinder without complaining once.",
+      "file": "cards/bajaj-ct100.png",
+      "imageAttribution": {
+        "src": "/bikes/bajaj-ct100.webp",
+        "author": "Cherubino",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bajaj_CT100.JPG"
+      }
+    },
+    {
+      "id": "yamaha-xsr155",
+      "suggestBikeId": "yamaha-xsr155",
+      "name": "Yamaha XSR155",
+      "badge": "Aesthetic Cafe",
+      "accent": "#D97706",
+      "metaLabel": "155cc · ৳5.94L",
+      "roast": "Vintage round headlight, R15 heart underneath. Drinks overpriced iced coffee while pretending not to care about looks.",
+      "file": "cards/yamaha-xsr155.png",
+      "imageAttribution": {
+        "src": "/bikes/yamaha-xsr155.webp",
+        "author": "Bonel14",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_XSR_155.jpg"
+      }
+    },
+    {
+      "id": "ktm-duke-125",
+      "suggestBikeId": "ktm-duke-125",
+      "name": "KTM Duke 125",
+      "badge": "Orange Menace",
+      "accent": "#F97316",
+      "metaLabel": "125cc · ৳3L",
+      "roast": "Maximum attitude per cc. Looks like a 390, corners like a wasp, politely stays inside the BD cc limit.",
+      "file": "cards/ktm-duke-125.png",
+      "imageAttribution": {
+        "src": "/bikes/ktm-duke-125.webp",
+        "author": "Corvettec6r",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:KTM_Duke_125.jpg"
+      }
+    },
+    {
+      "id": "honda-cbr150r",
+      "suggestBikeId": "honda-cbr150r",
+      "name": "Honda CBR150R",
+      "badge": "Anti-Hype Purist",
+      "accent": "#EF4444",
+      "metaLabel": "149cc · ৳6.50L",
+      "roast": "Refused to join the R15 crowd out of principle. Quietly proud, slightly defensive when asked how much it cost.",
+      "file": "cards/honda-cbr150r.png",
+      "imageAttribution": {
+        "src": "/bikes/honda-cbr150r.webp",
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:2021_Honda_CBR150R_ABS.jpg"
+      }
+    },
+    {
+      "id": "tvs-raider-125",
+      "suggestBikeId": "tvs-raider-125",
+      "name": "TVS Raider 125",
+      "badge": "Pocket Rocket",
+      "accent": "#F43F5E",
+      "metaLabel": "125cc · ৳1.70L",
+      "roast": "Looks way faster than a 125 has any right to be. Punching two weight classes above your salary every morning.",
+      "file": "cards/tvs-raider-125.png",
+      "imageAttribution": {
+        "src": "/bikes/tvs-raider-125.webp",
+        "author": "MotorideSA",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:TVS_Raider_125.jpg"
+      }
+    },
+    {
+      "id": "royal-enfield-hunter-350",
+      "suggestBikeId": "royal-enfield-hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "badge": "Street Thump",
+      "accent": "#7C3AED",
+      "metaLabel": "349cc · ৳3.80L",
+      "roast": "Wanted the Royal Enfield thump without feeling like anybody's chacha. City-sized torque in matte swagger.",
+      "file": "cards/royal-enfield-hunter-350.png",
+      "imageAttribution": {
+        "src": "/bikes/royal-enfield-hunter-350.webp",
+        "author": "Pintu dasaundhi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hunter_350_side_view_India_Model.png"
+      }
+    },
+    {
+      "id": "suzuki-gixxer-monotone",
+      "suggestBikeId": "suzuki-gixxer-monotone",
+      "name": "Suzuki Gixxer Monotone",
+      "badge": "Campus Veteran",
+      "accent": "#0EA5E9",
+      "metaLabel": "155cc · ৳2L",
+      "roast": "Slightly rattled visor, loud exhaust, and somehow still spotted at every Hatirjheel and TSC meetup.",
+      "file": "cards/suzuki-gixxer-monotone.png",
+      "imageAttribution": {
+        "src": "/bikes/suzuki-gixxer-monotone.webp",
+        "author": "XalD",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_Gixxer_negra.jpg"
+      }
+    }
+  ]
+}

@@ -737,6 +737,12 @@
 
   /* PoreDekho VTO */
   .d-vto{ background: #FDF2F4; border-color: #FCE7EB; }
+  /* AR Bike Filter */
+  .d-ar{ background: #0B1220; border-color: #0B1220; color: #F8FAFC; }
+  .ar-card{ width: 158px; border-radius: 14px; background: linear-gradient(180deg, #162036, #090D16); border: 1.5px solid #F97316; padding: 10px 12px; text-align: center; box-shadow: 0 10px 24px rgba(0,0,0,.45); }
+  .ar-card span{ display: block; font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #F97316; }
+  .ar-card b{ display: block; font-family: 'Inter Tight', sans-serif; font-size: 14px; line-height: 1.2; margin-top: 3px; }
+  .ar-head{ width: 46px; height: 54px; border-radius: 50% 50% 44% 44%; background: #1E293B; border: 1.5px solid rgba(248,250,252,.22); margin-top: 4px; }
   .face{ width: 84px; height: 106px; border-radius: 50% 50% 46% 46%; background: #F1D3C2; position: relative; margin-bottom: 26px; }
   .ear{ position: absolute; top: 56px; width: 10px; transform-origin: top center; animation: swing 2.2s ease-in-out infinite alternate; }
   .ear.l{ left: -6px; } .ear.r{ right: -6px; animation-delay: -1.1s; }
@@ -1005,7 +1011,7 @@
         <p class="section-sub reveal d2">Products in beta, live tools and lab work. Swipe or scroll sideways to see them all.</p>
       </div>
       <div class="prod-nav reveal d2">
-        <span>11 projects</span>
+        <span>12 projects</span>
         <button type="button" data-dir="-1" aria-label="Previous products" aria-controls="prod-track">&larr;</button>
         <button type="button" data-dir="1" aria-label="Next products" aria-controls="prod-track">&rarr;</button>
       </div>
@@ -1162,6 +1168,20 @@
           <h3>The lab</h3>
           <p class="desc">Early work that hasn&rsquo;t earned a spot up front yet. Everything new starts here and graduates to products once it matures.</p>
           <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Early-stage</span><span class="prod-go">Experiments</span></div>
+        </div>
+      </a>
+
+      <a class="prod" href="/ar/filter/">
+        <div class="demo d-ar" aria-hidden="true">
+          <div class="ar-card"><span>BD Soul Bike</span><b>Yamaha MT-15 V2</b></div>
+          <div class="ar-head"></div>
+          <span class="pill-btn">Open filter</span>
+        </div>
+        <div class="prod-body">
+          <div class="prod-meta"><span class="focus-num">&#9879;</span><span class="focus-tag">WebAR</span></div>
+          <h3>BD Soul Bike AR</h3>
+          <p class="desc">On-device face-tracked AR randomizer powered by suggest.bike: open your mouth, blink, or tap to discover which Bangladeshi bike you are.</p>
+          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Lab demo</span><span class="prod-go">Try the filter</span></div>
         </div>
       </a>
 
