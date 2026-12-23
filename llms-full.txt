@@ -287,10 +287,9 @@ Five tabs: Social, Places, Record, Rides and Garage. Don't want some of it? Sett
 
 1. Year in review (new): total distance, ride time, your busiest month and the change on last year, with your favourite bike. Share it as a 9:16 image.
 2. Replay and import (new): watch a ride play back on the map. Bring old rides in from GPX, and mark a trip as "not a motorcycle ride" to keep your stats clean.
-3. Fuel, garages, parts: a rider-rated directory with tags like octane 95 or puncture repair. Saved places work offline, and nearby places show on the ride map.
-4. Routes: save a ride as a route, browse routes other riders made public, and follow one with simple turn prompts while it records.
-5. Group rides: start a group ride with a 6-letter code. Everyone shows on one live map, and push-to-talk voice notes keep the group in touch.
-6. Social: share rides with photos, ask owners of your bike model in the forums, follow riders by QR code and message them directly. Badges and streaks for the long haul.
+3. Fuel, garages, parts: a directory riders can rate, with tags like octane 95 or puncture repair. Saved places work offline, and nearby places show on the ride map.
+4. Group rides: start a group ride with a 6-letter code. Everyone shows on one live map, and push-to-talk voice notes keep the group in touch.
+5. Social: share rides with photos, ask owners of your bike model in the forums, follow riders by QR code and message them directly. Badges and streaks for the long haul.
 
 ### Track motorcycle upkeep by distance, not memory.
 
