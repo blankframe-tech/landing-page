@@ -3,68 +3,120 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Install ThrottleIQ</title>
-<meta name="description" content="Install ThrottleIQ, the motorcycle ride tracker built for Bangladesh.">
+<title>ThrottleIQ: Bike Service Book & Ride Tracker</title>
+<meta name="description" content="Free Android app for bikers: service reminders, fuel log, offline ride recording and a live link for family. English and বাংলা.">
 <link rel="canonical" href="https://www.blankframe.tech/throttle-iq/install/">
-<link rel="icon" href="/throttle-iq/assets/app-icon.png" type="image/svg+xml">
-<!--
-  Install page. Reached from the posters (/ThrottleIQ/install, routed by /404.html)
-  and from the in-app follow QR fallback. Both platforms are invite-only testing
-  until the store listings are public (Android: Play internal-testing track).
--->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@700&family=IBM+Plex+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/throttle-iq/assets/app-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ThrottleIQ">
+<meta property="og:url" content="https://www.blankframe.tech/throttle-iq/install/">
+<meta property="og:title" content="ThrottleIQ: Bike Service Book & Ride Tracker">
+<meta property="og:description" content="Free Android app for bikers: service reminders, fuel log, offline ride recording and a live link for family. English and বাংলা.">
+<meta property="og:image" content="https://www.blankframe.tech/throttle-iq/assets/feature_graphic.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { --bg:#0D0D0D; --surf:#161616; --line:rgba(244,244,244,.12); --text:#F4F4F4; --text-sec:#A8A8A8; --text-mut:#8D8D8D; --blue:#C8FF3D; --radius:16px; }
+  :root { --bg:#0D0D0D; --surf:#161616; --line:rgba(244,244,244,.12); --text:#F4F4F4; --sec:#B4B4B4; --mut:#8D8D8D; --lime:#C8FF3D; }
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { background:var(--bg); color:var(--text); font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Bengali",Helvetica,Arial,sans-serif; line-height:1.5; min-height:100vh; display:flex; align-items:center; justify-content:center; background-image:radial-gradient(circle at 50% 0%, rgba(200,255,61,0.08), transparent 60%); background-repeat:no-repeat; -webkit-font-smoothing:antialiased; }
-  .card { width:100%; max-width:460px; margin:24px 20px; padding:32px 24px; background:var(--surf); border:1px solid var(--line); border-radius:var(--radius); }
-  .head { text-align:center; }
-  img.logo { width:56px; height:56px; margin-bottom:16px; }
-  h1 { font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace; font-size:24px; font-weight:800; letter-spacing:-0.3px; margin-bottom:8px; }
-  h2 { font-size:15px; font-weight:700; margin:24px 0 8px; }
-  p, li { color:var(--text-sec); font-size:14px; }
-  p { margin-bottom:16px; }
-  ol { padding-left:20px; margin-bottom:8px; }
-  li { margin-bottom:4px; }
-  .btn { display:block; width:100%; padding:14px 16px; border-radius:12px; font-size:15px; font-weight:700; text-decoration:none; text-align:center; margin-bottom:12px; }
-  .btn-primary { background:var(--blue); color:#0D0D0D; }
-  .btn-secondary { border:1px solid var(--line); color:var(--text); }
-  .small { font-size:12px; color:var(--text-mut); }
-  .hl { outline:2px solid var(--blue); outline-offset:6px; border-radius:12px; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Bengali",Helvetica,Arial,sans-serif; line-height:1.55; -webkit-font-smoothing:antialiased; }
+  main { max-width:480px; margin:0 auto; padding:24px 20px 40px; }
+  html[data-lang="en"] [lang="bn"], html[data-lang="bn"] [lang="en"] { display:none; }
+  html:not([data-lang]) [lang="en"] + [lang="bn"] { display:block; }
+  .top { display:flex; justify-content:flex-end; min-height:36px; }
+  #lang { background:none; border:1px solid var(--line); color:var(--text); border-radius:999px; padding:6px 16px; font:inherit; font-size:13px; cursor:pointer; }
+  header { text-align:center; }
+  header img { width:72px; height:72px; border-radius:18px; margin:8px 0 12px; }
+  h1 { font-size:28px; letter-spacing:-.5px; }
+  h2 { font-size:17px; margin:32px 0 8px; }
+  p { color:var(--sec); font-size:15px; }
+  .btn { display:block; padding:16px; border-radius:14px; font-size:17px; font-weight:700; text-align:center; text-decoration:none; }
+  .btn-primary { background:var(--lime); color:#0D0D0D; margin-top:20px; }
+  .btn-secondary { border:1px solid var(--line); color:var(--text); font-size:15px; margin-top:12px; }
+  .meta { text-align:center; font-size:13px; color:var(--mut); margin-top:10px; }
+  .shots { display:flex; gap:10px; margin-top:28px; }
+  .shots img { width:calc((100% - 20px)/3); height:auto; border-radius:14px; border:1px solid var(--line); }
+  ul { list-style:none; margin-top:28px; }
+  li { background:var(--surf); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin-bottom:10px; color:var(--sec); font-size:14px; }
+  li strong { display:block; color:var(--text); font-size:15px; }
+  footer { margin-top:32px; text-align:center; font-size:13px; color:var(--mut); }
+  footer a { color:var(--sec); }
 </style>
 <link rel="stylesheet" href="/brand/motion.css">
 </head>
 <body>
-<main class="card">
-  <div class="head">
-    <img class="logo" src="/throttle-iq/assets/app-icon.png" alt="ThrottleIQ">
-    <h1>Get ThrottleIQ</h1>
-    <p>Ride tracking, maintenance and riding buddies, built for Bangladesh.</p>
-  </div>
+<main>
+  <div class="top"><button type="button" id="lang" hidden>বাংলা</button></div>
+  <header>
+    <img src="https://www.blankframe.tech/throttle-iq/assets/app-icon.png" alt="" width="72" height="72">
+    <h1>ThrottleIQ</h1>
+    <p><span lang="en">Your bike's service book and ride recorder. Made in Bangladesh.</span><span lang="bn">আপনার বাইকের সার্ভিস বই আর রাইড রেকর্ডার। বাংলাদেশে তৈরি।</span></p>
+  </header>
 
   <section id="android">
-    <h2>Android</h2>
-    <p>ThrottleIQ isn't public on Google Play yet. The Android version is in private testing.</p>
-    <a class="btn btn-primary" href="https://github.com/blankframe-tech/ThrottleIQ/issues">Ask to join Android testing</a>
+    <a class="btn btn-primary play" href="https://play.google.com/store/apps/details?id=com.bft.throttleiq"><span lang="en">Get it on Google Play</span><span lang="bn">Google Play থেকে ইনস্টল করুন</span></a>
+    <p class="meta"><span lang="en">Android · Free · No ads · English and Bangla</span><span lang="bn">অ্যান্ড্রয়েড · ফ্রি · বিজ্ঞাপন নেই · বাংলা ও ইংরেজি</span></p>
   </section>
+
+  <div class="shots">
+    <img src="https://www.blankframe.tech/throttle-iq/assets/screenshots/maintenance.jpg" alt="Maintenance screen showing the next service due" width="506" height="1100" loading="lazy">
+    <img src="https://www.blankframe.tech/throttle-iq/assets/screenshots/ride-summary.jpg" alt="Ride summary with distance, duration and riding score" width="506" height="1100" loading="lazy">
+    <img src="https://www.blankframe.tech/throttle-iq/assets/screenshots/record.jpg" alt="Record screen with the hold-to-start button" width="506" height="1100" loading="lazy">
+  </div>
+
+  <ul>
+    <li><strong><span lang="en">A service book for your bike</span><span lang="bn">আপনার বাইকের সার্ভিস বই</span></strong><span lang="en">See what is due next, by kilometres or by date. Log services at any garage, with the bill. Get reminded before your tax token or insurance runs out.</span><span lang="bn">সামনে কোন কাজ কবে করতে হবে, কিলোমিটার বা তারিখ অনুযায়ী দেখুন। যেকোনো গ্যারেজের সার্ভিস বিলসহ লিখে রাখুন। ট্যাক্স টোকেন বা ইন্স্যুরেন্সের মেয়াদ শেষ হওয়ার আগেই রিমাইন্ডার পান।</span></li>
+    <li><strong><span lang="en">Rides record with no signal</span><span lang="bn">সিগন্যাল ছাড়াও রাইড রেকর্ড</span></strong><span lang="en">Every ride is saved on your phone first: route, distance, speed, and time moving or stopped.</span><span lang="bn">প্রতিটা রাইড আগে আপনার ফোনেই সেভ হয়: রুট, দূরত্ব, গতি, চলা আর থামার সময়।</span></li>
+    <li><strong><span lang="en">Fuel and running costs</span><span lang="bn">ফুয়েল আর চালানোর খরচ</span></strong><span lang="en">Log fill-ups to see km per litre and what each kilometre costs you.</span><span lang="bn">তেল ভরার হিসাব রাখলে কিমি/লিটার আর প্রতি কিমি খরচ দেখতে পাবেন।</span></li>
+    <li><strong><span lang="en">Live link for family</span><span lang="bn">পরিবারের জন্য লাইভ লিংক</span></strong><span lang="en">Share a link and they see where you are in any browser, no app needed. You start it and you can stop it.</span><span lang="bn">একটা লিংক পাঠান, তাঁরা যেকোনো ব্রাউজারে আপনার অবস্থান দেখতে পাবেন, অ্যাপ লাগবে না। চালু করেন আপনি, বন্ধও করতে পারেন।</span></li>
+    <li><strong><span lang="en">Riders, places and forums</span><span lang="bn">রাইডার, জায়গা আর ফোরাম</span></strong><span lang="en">Find fuel stops, garages and parts shops added by riders, and ask owners of your bike model.</span><span lang="bn">রাইডারদের যোগ করা ফুয়েল পাম্প, গ্যারেজ আর পার্টসের দোকান খুঁজুন, আর একই মডেলের মালিকদের জিজ্ঞেস করুন।</span></li>
+  </ul>
+
+  <a class="btn btn-primary play" href="https://play.google.com/store/apps/details?id=com.bft.throttleiq"><span lang="en">Get it on Google Play</span><span lang="bn">Google Play থেকে ইনস্টল করুন</span></a>
 
   <section id="iphone">
     <h2>iPhone</h2>
-    <p>ThrottleIQ isn't on the App Store yet. The iPhone version is in private testing.</p>
-    <a class="btn btn-secondary" href="https://github.com/blankframe-tech/ThrottleIQ/issues">Ask to join iPhone testing</a>
+    <p><span lang="en">ThrottleIQ is not on the App Store yet. Email us and we will tell you when it is.</span><span lang="bn">ThrottleIQ এখনো App Store-এ নেই। ইমেইল করুন, এলে আপনাকে জানাব।</span></p>
+    <a class="btn btn-secondary" href="mailto:hello@blankframe.tech?subject=ThrottleIQ%20for%20iPhone"><span lang="en">Email hello@blankframe.tech</span><span lang="bn">hello@blankframe.tech-এ ইমেইল করুন</span></a>
   </section>
 
-  <p class="small" style="text-align:center;margin-top:16px;"><a href="/throttle-iq/" style="color:var(--text-sec);">About ThrottleIQ</a></p>
+  <footer>
+    <a href="https://www.blankframe.tech/throttle-iq/"><span lang="en">About ThrottleIQ</span><span lang="bn">ThrottleIQ সম্পর্কে</span></a> ·
+    <a href="/throttle-iq/privacy/"><span lang="en">Privacy policy</span><span lang="bn">প্রাইভেসি পলিসি</span></a>
+    <p class="meta">BlankFrame Technologies · Dhaka</p>
+  </footer>
 </main>
 <script>
-  // Put the visitor's platform first.
   (function () {
-    var ua = navigator.userAgent || '';
-    var iOS = /iPhone|iPad|iPod/i.test(ua);
-    var target = document.getElementById(iOS ? 'iphone' : 'android');
-    if (iOS) { target.parentNode.insertBefore(target, document.getElementById('android')); }
+    var c = (new URLSearchParams(window.location.search).get('c') || '')
+      .toLowerCase().replace(/[^a-z0-9_]/g, '').slice(0, 40);
+    // GoatCounter would otherwise count the canonical path and drop ?c=.
+    window.goatcounter = { path: location.pathname + (c ? '?c=' + c : '') };
+    var links = document.querySelectorAll('a.play');
+    for (var i = 0; i < links.length; i++) {
+      if (c) links[i].href = 'https://play.google.com/store/apps/details?id=com.bft.throttleiq&referrer=utm_source%3D' + c;
+      links[i].setAttribute('data-goatcounter-click', 'play-' + (c || 'direct'));
+    }
+    var root = document.documentElement;
+    var toggle = document.getElementById('lang');
+    function setLang(l) {
+      root.setAttribute('data-lang', l);
+      root.lang = l;
+      toggle.textContent = l === 'bn' ? 'English' : 'বাংলা';
+    }
+    setLang(/^bn/i.test(navigator.language || '') ? 'bn' : 'en');
+    toggle.hidden = false;
+    toggle.onclick = function () {
+      setLang(root.getAttribute('data-lang') === 'bn' ? 'en' : 'bn');
+    };
+    // iPhone visitors see the iPhone note first.
+    if (/iPhone|iPad|iPod/i.test(navigator.userAgent || '')) {
+      var ios = document.getElementById('iphone');
+      var top = document.getElementById('android');
+      top.parentNode.insertBefore(ios, top);
+    }
   })();
 </script>
 <!-- GoatCounter Analytics (Privacy-friendly, 0 cookies) -->

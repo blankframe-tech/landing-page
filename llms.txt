@@ -15,7 +15,7 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 
 ## Products and tools
 
-- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Android beta.
+- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Free on Google Play (Android).
 - [Install ThrottleIQ](https://www.blankframe.tech/throttle-iq/install/): How to ask to join ThrottleIQ's private Android and iPhone testing.
 - [MacBook Pre-Purchase Checker](https://www.blankframe.tech/mac-check/): Field inspection guide, hardware testers, model benchmarks and a cash negotiation calculator for buying used MacBooks in Bangladesh. Live tool.
 - [Bijoy to Unicode](https://www.blankframe.tech/tools/bijoy-to-unicode/): Converts Bijoy (SutonnyMJ) Word files to Unicode Bangla in the browser; files are never uploaded. Live tool.

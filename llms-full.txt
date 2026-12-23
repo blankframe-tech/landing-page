@@ -15,7 +15,7 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 
 ## Products and tools
 
-- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Android beta.
+- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Free on Google Play (Android).
 - [Install ThrottleIQ](https://www.blankframe.tech/throttle-iq/install/): How to ask to join ThrottleIQ's private Android and iPhone testing.
 - [MacBook Pre-Purchase Checker](https://www.blankframe.tech/mac-check/): Field inspection guide, hardware testers, model benchmarks and a cash negotiation calculator for buying used MacBooks in Bangladesh. Live tool.
 - [Bijoy to Unicode](https://www.blankframe.tech/tools/bijoy-to-unicode/): Converts Bijoy (SutonnyMJ) Word files to Unicode Bangla in the browser; files are never uploaded. Live tool.
@@ -83,7 +83,7 @@ Topics: Agentic workflows · Embedded systems · On-device LLMs · Ambient intel
 
 Products in beta, live tools and lab work. 11 projects.
 
-- **01 · Mobility · [ThrottleIQ](/throttle-iq/)**: Ride recording with a riding score, maintenance by the kilometre, rider places and group rides. Offline-first, in English and বাংলা. Status: Android beta.
+- **01 · Mobility · [ThrottleIQ](/throttle-iq/)**: Ride recording with a riding score, maintenance by the kilometre, rider places and group rides. Offline-first, in English and বাংলা. Status: on Google Play (Android).
 - **02 · Diagnostic · [MacBook Pre-Purchase Checker](/mac-check/)**: Field inspection guide, hardware stress testers, model benchmarks and a cash negotiation calculator for the BD market. Status: Live tool.
 - **03 · Open research · [r1_Fuel](/research/r1_Fuel/)**: Open research on the 21 September 2026 Tk 20/litre fuel hike: a sourced impact analysis, five costed study designs and a 3,883-article discourse corpus. Status: Seeking collaborators.
 - **04 · Utility · [Bijoy to Unicode](/tools/bijoy-to-unicode/)**: Turns Bijoy-encoded Word files into Unicode Bangla in your browser. Files are never uploaded. Status: Live tool.
@@ -253,9 +253,9 @@ Machine memory for motorcycles · Offline-first
 
 # Every car has a black box. Now your motorcycle does too.
 
-Cars get trip computers and service reminders. Riders get guesswork. ThrottleIQ turns your phone into your motorcycle's memory: background GPS plus motion sensors read 20 times a second, a riding score for every ride, maintenance tracked by the kilometre, and 1,200+ fuel stations, garages and parts shops around Dhaka. It works offline, in English and বাংলা.
+Cars get trip computers and service reminders. Riders get guesswork. ThrottleIQ turns your phone into your motorcycle's memory: background GPS plus motion sensors read 20 times a second, a riding score for every ride, maintenance tracked by the kilometre, and a directory of fuel stations, garages and parts shops. It works offline, in English and বাংলা.
 
-[Join the Android beta](/throttle-iq/install/)
+[Get it on Google Play](/throttle-iq/install/)
 
 2,500+ tests passing · 20 Hz motion sensors · Zero ad SDKs. 2,500+ tests run before every push. Accelerometer and gyroscope read 20 times a second. 100% offline: local SQLite is the source of truth. 2 languages: English and বাংলা, offline.
 
@@ -279,7 +279,7 @@ If a rider goes down on an empty road, the first question is where they are and 
 
 - Live location link: share it from the ride screen. Family see your position in any browser, no app or account needed, and you can stop sharing at any time.
 - SafeQR: a QR with your blood group, allergies, conditions, medications and first emergency contact. Any phone camera reads it.
-- Crash detection, in testing: the detector runs in shadow mode on beta phones to collect calibration data. Alerts come after it is proven on real rides.
+- Crash detection, in testing: calibration data is collected only if a rider turns that on in Settings. Alerts come after it is proven on real rides.
 
 ### More than a ride log.
 
@@ -287,7 +287,7 @@ Five tabs: Social, Places, Record, Rides and Garage. Don't want some of it? Sett
 
 1. Year in review (new): total distance, ride time, your busiest month and the change on last year, with your favourite bike. Share it as a 9:16 image.
 2. Replay and import (new): watch a ride play back on the map. Bring old rides in from GPX, and mark a trip as "not a motorcycle ride" to keep your stats clean.
-3. Fuel, garages, parts (1,200+ places): a rider-rated directory around Dhaka with tags like octane 95 or puncture repair. Saved places work offline, and nearby places show on the ride map.
+3. Fuel, garages, parts: a rider-rated directory with tags like octane 95 or puncture repair. Saved places work offline, and nearby places show on the ride map.
 4. Routes: save a ride as a route, browse routes other riders made public, and follow one with simple turn prompts while it records.
 5. Group rides: start a group ride with a 6-letter code. Everyone shows on one live map, and push-to-talk voice notes keep the group in touch.
 6. Social: share rides with photos, ask owners of your bike model in the forums, follow riders by QR code and message them directly. Badges and streaks for the long haul.
@@ -298,7 +298,7 @@ Pick your bike (Pulsar, Hornet, FZ, R15/MT-15, Gixxer, Apache, or a schedule by 
 
 Example intervals (the app uses your bike's own schedule): chain lubrication every 500 km; engine oil and filter every 3,000 km; brake fluid and pads every 5,000 km; spark plugs and valve every 8,000 km.
 
-### Screens from the current beta.
+### Screens from the app.
 
 Two themes, Calming light and Carbon Mono dark, following your phone or set by hand. Every screen in English and বাংলা.
 
@@ -329,17 +329,17 @@ In the cloud (Firebase and Cloudinary):
 
 ### Built by a rider, for riders.
 
-ThrottleIQ is in a real-road beta on Android through Google Play testing. There is no public store listing yet. We're looking for riders in Bangladesh to test it, and contributors for code and Bangla review.
+ThrottleIQ is free on Google Play for Android. We're looking for feedback from riders in Bangladesh, and contributors for code and Bangla review.
 
 TSAL v1.1 source-available · 2,500+ automated tests · English + বাংলা
 
-[Join the beta](/throttle-iq/install/) · [Source on GitHub](https://github.com/blankframe-tech/ThrottleIQ) · [Report an issue or request a feature](https://github.com/blankframe-tech/ThrottleIQ/issues)
+[Get the app](/throttle-iq/install/) · [Source on GitHub](https://github.com/blankframe-tech/ThrottleIQ) · [Report an issue or request a feature](https://github.com/blankframe-tech/ThrottleIQ/issues)
 
 ### Common questions
 
 **Does ThrottleIQ need cellular service while riding?** No. ThrottleIQ was architected offline-first from day one. All GPS coordinates, accelerometer spikes, distance stats, and service logs are committed immediately to your phone's local SQLite database. When you return to cellular or Wi-Fi range, the app automatically uploads pending records to the cloud.
 
-**Does ThrottleIQ detect crashes?** Not yet. The detector is built and runs in shadow mode on beta phones so we can calibrate it on real rides, but it does not alert anyone. Don't rely on ThrottleIQ to call for help. What works today: the live location link, saved emergency contacts and the SafeQR medical card.
+**Does ThrottleIQ detect crashes?** Not yet. The detector is built but switched off while it is calibrated on real rides; it does not alert anyone. Don't rely on ThrottleIQ to call for help. What works today: the live location link, saved emergency contacts and the SafeQR medical card.
 
 **Can my family see where I am during a ride?** Yes. Tap Share live location on the ride screen to get a link that shows your position in any browser, with no app or account. You can stop sharing at any time.
 
@@ -347,7 +347,7 @@ TSAL v1.1 source-available · 2,500+ automated tests · English + বাংল�
 
 **How do I delete my data?** In the app: Settings → Delete account. Your sign-in and the data on your phone go at once, and we remove your cloud data by hand within 30 days. You can also [send a deletion request](/throttle-iq/accdel.html). No ride data is sold to insurers or advertisers.
 
-**Is there an iPhone version?** Not in the App Store yet. Android testers get ThrottleIQ through Google Play testing; the iPhone version is in private testing. [Ask to join](/throttle-iq/install/).
+**Is there an iPhone version?** Not in the App Store yet. Android riders get ThrottleIQ on Google Play; the iPhone version is in private testing. [Install](/throttle-iq/install/).
 
 **Can I use it only for maintenance?** Yes. Settings → Advanced → Your ThrottleIQ can turn off the community (or keep forums only), Places, or ride tracking. With tracking off, ThrottleIQ is a maintenance-only app that never uses your location.
 
