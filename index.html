@@ -792,7 +792,7 @@
   @keyframes fret{ 0%, 100%{ opacity: 0; } 8%, 40%{ opacity: 1; } 55%{ opacity: 0; } }
   .fret-cap{ position: absolute; bottom: 14px; color: #E7DCCB; }
 
-  /* ReserveMyTokens */
+  /* ReserveMyTokens, Suggest.Bike */
   .d-rmt{ flex-direction: row; gap: 22px; }
   .pool{ width: 112px; height: 112px; border-radius: 50%; position: relative; display: grid; place-content: center; text-align: center; background: #fff; }
   .pool::before{ content: ''; position: absolute; inset: 0; border-radius: 50%; border: 8px solid #DBEAFE; border-top-color: var(--accent); border-right-color: var(--accent); animation: spin 5s linear infinite; }
@@ -1036,10 +1036,10 @@
       <div>
         <span class="label-chip reveal">Portfolio</span>
         <h2 class="section-h reveal d1">What we're <span class="dim">building.</span></h2>
-        <p class="section-sub reveal d2">Products in beta, live tools and lab work. Swipe or scroll sideways to see them all.</p>
+        <p class="section-sub reveal d2">Live products, betas and lab work. Swipe or scroll sideways to see them all.</p>
       </div>
       <div class="prod-nav reveal d2">
-        <span>12 projects</span>
+        <span>14 projects</span>
         <button type="button" data-dir="-1" aria-label="Previous products" aria-controls="prod-track">&larr;</button>
         <button type="button" data-dir="1" aria-label="Next products" aria-controls="prod-track">&rarr;</button>
       </div>
@@ -1056,8 +1056,21 @@
         <div class="prod-body">
           <div class="prod-meta"><span class="focus-num">01</span><span class="focus-tag">Mobility</span></div>
           <h3>ThrottleIQ</h3>
-          <p class="desc">Ride recording with a riding score, maintenance by the kilometre, a places directory and group rides. Offline-first, in English and বাংলা.</p>
-          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> On Google Play</span><span class="prod-go">See ThrottleIQ</span></div>
+          <p class="desc">Ride recording with a riding score, maintenance by the kilometre, a places directory and group rides. Offline-first, in English and বাংলা. Free on Google Play for Android.</p>
+          <div class="prod-foot"><span class="status-chip" data-product="throttle-iq"><span class="dot" aria-hidden="true"></span> Live</span><span class="prod-go">See ThrottleIQ</span></div>
+        </div>
+      </a>
+
+      <a class="prod" href="https://suggest.bike/">
+        <div class="demo d-rmt" aria-hidden="true">
+          <div class="pool"><span>my budget</span><b>&#2547;2.5</b><span>lakh</span></div>
+          <div class="flows"><span>Real mileage</span><span>Parts prices</span><span>Monthly cost</span></div>
+        </div>
+        <div class="prod-body">
+          <div class="prod-meta"><span class="focus-num">02</span><span class="focus-tag">Mobility</span></div>
+          <h3>Suggest.Bike</h3>
+          <p class="desc">Bangladesh&rsquo;s motorcycle decision engine: on-road prices, real-world mileage, parts and service costs, and a matchmaker across more than 100 bikes. In English and বাংলা, with no paid placements.</p>
+          <div class="prod-foot"><span class="status-chip" data-product="suggest-bike"><span class="dot" aria-hidden="true"></span> Live</span><span class="prod-go">Visit Suggest.Bike</span></div>
         </div>
       </a>
 
@@ -1070,10 +1083,10 @@
           </div>
         </div>
         <div class="prod-body">
-          <div class="prod-meta"><span class="focus-num">02</span><span class="focus-tag">Diagnostic</span></div>
+          <div class="prod-meta"><span class="focus-num">03</span><span class="focus-tag">Diagnostic</span></div>
           <h3>MacBook Pre-Purchase Checker</h3>
           <p class="desc">Field inspection guide, hardware stress testers, model benchmarks and a cash negotiation calculator for the BD market.</p>
-          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Live tool</span><span class="prod-go">Launch checker</span></div>
+          <div class="prod-foot"><span class="status-chip" data-product="mac-check"><span class="dot" aria-hidden="true"></span> Live</span><span class="prod-go">Launch checker</span></div>
         </div>
       </a>
 
@@ -1087,7 +1100,7 @@
           <span class="fuel-cap">Fuel coverage, articles per week</span>
         </div>
         <div class="prod-body">
-          <div class="prod-meta"><span class="focus-num">03</span><span class="focus-tag">Open research</span></div>
+          <div class="prod-meta"><span class="focus-num">04</span><span class="focus-tag">Open research</span></div>
           <h3>r1_Fuel</h3>
           <p class="desc">Open research on the 21 September 2026 Tk 20/litre fuel hike: a sourced impact analysis, five costed study designs and a 3,883-article discourse corpus.</p>
           <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Seeking collaborators</span><span class="prod-go">Read it</span></div>
@@ -1102,10 +1115,10 @@
           <span class="demo-note">Runs in your browser. Nothing is uploaded.</span>
         </div>
         <div class="prod-body">
-          <div class="prod-meta"><span class="focus-num">04</span><span class="focus-tag">Utility</span></div>
+          <div class="prod-meta"><span class="focus-num">05</span><span class="focus-tag">Utility</span></div>
           <h3>Bijoy to Unicode</h3>
           <p class="desc">Turns Bijoy-encoded Word files into Unicode Bangla in your browser. Files are never uploaded.</p>
-          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Live tool</span><span class="prod-go">Open converter</span></div>
+          <div class="prod-foot"><span class="status-chip" data-product="bijoy-to-unicode"><span class="dot" aria-hidden="true"></span> Live</span><span class="prod-go">Open converter</span></div>
         </div>
       </a>
 
@@ -1115,10 +1128,10 @@
           <div class="chips"><span>Feel</span><span>Tilt</span><span>Hold to light</span></div>
         </div>
         <div class="prod-body">
-          <div class="prod-meta"><span class="focus-num">05</span><span class="focus-tag">Utility</span></div>
+          <div class="prod-meta"><span class="focus-num">06</span><span class="focus-tag">Utility</span></div>
           <h3>Taka Note Check</h3>
           <p class="desc">Is this note real? A feel-tilt-hold checklist for the new &#2547;1000, &#2547;100, &#2547;50 and &#2547;20 notes, from Bangladesh Bank&rsquo;s own guide.</p>
-          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Live tool</span><span class="prod-go">Check a note</span></div>
+          <div class="prod-foot"><span class="status-chip" data-product="taka-check"><span class="dot" aria-hidden="true"></span> Live</span><span class="prod-go">Check a note</span></div>
         </div>
       </a>
 
@@ -1128,10 +1141,23 @@
           <div class="tracon-log mono"><span>3 sessions</span><span>0 file clashes</span><span class="w">1 waiting on you</span></div>
         </div>
         <div class="prod-body">
-          <div class="prod-meta"><span class="focus-num">06</span><span class="focus-tag">Developer tool</span></div>
+          <div class="prod-meta"><span class="focus-num">07</span><span class="focus-tag">Developer tool</span></div>
           <h3>TRACON</h3>
           <p class="desc">Air traffic control for your AI coding agents: a local, read-only radar for Claude Code and Antigravity sessions that flags who&rsquo;s waiting on you.</p>
-          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Beta</span><span class="prod-go">Meet TRACON</span></div>
+          <div class="prod-foot"><span class="status-chip" data-product="tracon"><span class="dot" aria-hidden="true"></span> Beta</span><span class="prod-go">Meet TRACON</span></div>
+        </div>
+      </a>
+
+      <a class="prod" href="https://blankframe.space/">
+        <div class="demo d-vto" aria-hidden="true">
+          <div class="bij-out" lang="bn">বিয়ের দাওয়াত</div>
+          <div class="chips"><span>Map</span><span>Countdown</span><span>RSVP</span></div>
+        </div>
+        <div class="prod-body">
+          <div class="prod-meta"><span class="focus-num">08</span><span class="focus-tag">Events</span></div>
+          <h3>With Love</h3>
+          <p class="desc">Animated wedding, birthday and aqiqah invitations on one link, in বাংলা and English. A demo preview: it isn&rsquo;t taking real orders yet.</p>
+          <div class="prod-foot"><span class="status-chip" data-product="with-love"><span class="dot" aria-hidden="true"></span> Beta</span><span class="prod-go">See the demo</span></div>
         </div>
       </a>
 
@@ -1142,10 +1168,10 @@
           <span class="pill-btn">Try on</span>
         </div>
         <div class="prod-body">
-          <div class="prod-meta"><span class="focus-num">07</span><span class="focus-tag">Retail</span></div>
+          <div class="prod-meta"><span class="focus-num">09</span><span class="focus-tag">Retail</span></div>
           <h3>PoreDekho VTO</h3>
           <p class="desc">Phone-camera try-on for earrings and necklaces, in the browser. Testing with Bangladeshi online jewellery sellers.</p>
-          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Free pilot</span><span class="prod-go">See the pilot</span></div>
+          <div class="prod-foot"><span class="status-chip" data-product="poredekho-vto"><span class="dot" aria-hidden="true"></span> Lab</span><span class="prod-go">See the pilot</span></div>
         </div>
       </a>
 
@@ -1155,10 +1181,10 @@
           <span class="fret-cap mono">G string · fret 7 · bend ½</span>
         </div>
         <div class="prod-body">
-          <div class="prod-meta"><span class="focus-num">08</span><span class="focus-tag">Music R&amp;D</span></div>
+          <div class="prod-meta"><span class="focus-num">10</span><span class="focus-tag">Music R&amp;D</span></div>
           <h3>FretGPS</h3>
           <p class="desc">A positioning system for your fretboard: which string and fret every note came from, bends and mutes, as a live fret map.</p>
-          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Idea stage</span><span class="prod-go">View project</span></div>
+          <div class="prod-foot"><span class="status-chip" data-product="fret-gps"><span class="dot" aria-hidden="true"></span> Lab</span><span class="prod-go">View project</span></div>
         </div>
       </a>
 
@@ -1168,7 +1194,7 @@
           <div class="flows"><span class="in">ledger balanced</span><span class="give">receipt signed</span><span class="out">claim false</span></div>
         </div>
         <div class="prod-body">
-          <div class="prod-meta"><span class="focus-num">09</span><span class="focus-tag">AI infra</span></div>
+          <div class="prod-meta"><span class="focus-num">11</span><span class="focus-tag">AI infra</span></div>
           <h3>ReserveMyTokens</h3>
           <p class="desc">A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves.</p>
           <div class="prod-foot"><span class="status-chip" data-product="reserve-my-tokens"><span class="dot" aria-hidden="true"></span> Archived</span><span class="prod-go">Read the post-mortem</span></div>
@@ -1180,7 +1206,7 @@
           <span>define done</span><span>slice</span><span>brief</span><span class="ag">agent writes</span><span>verify</span><span>review</span>
         </div>
         <div class="prod-body">
-          <div class="prod-meta"><span class="focus-num">10</span><span class="focus-tag">Teaching</span></div>
+          <div class="prod-meta"><span class="focus-num">12</span><span class="focus-tag">Teaching</span></div>
           <h3>AI Coding for Software Engineers</h3>
           <p class="desc">A free, open course in English and Bangla: plan, test and review what a coding agent writes, and get real work out of free and low-cost models.</p>
           <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Lessons 1&ndash;2 out</span><span class="prod-go">Start lesson 1</span></div>
@@ -1224,7 +1250,7 @@
           <div class="prod-meta"><span class="focus-num">&#9879;</span><span class="focus-tag">WebAR</span></div>
           <h3>BD Soul Bike AR</h3>
           <p class="desc">On-device face-tracked AR randomizer powered by suggest.bike: open your mouth, blink, or tap to discover which Bangladeshi bike you are.</p>
-          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Lab demo</span><span class="prod-go">Try the filter</span></div>
+          <div class="prod-foot"><span class="status-chip" data-product="ar-filter"><span class="dot" aria-hidden="true"></span> Lab</span><span class="prod-go">Try the filter</span></div>
         </div>
       </a>
 
@@ -1238,7 +1264,7 @@
           <div class="prod-meta"><span class="focus-num">&#9879;</span><span class="focus-tag">Lab (archived)</span></div>
           <h3>Indriyo (ইন্দ্রিয়)</h3>
           <p class="desc">Rear blind-spot and closing-vehicle warnings for motorcyclists, from a tail camera. A lab benchmark on recorded dashcam clips.</p>
-          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Not shipped</span><span class="prod-go">Lab notes</span></div>
+          <div class="prod-foot"><span class="status-chip" data-product="indriyo"><span class="dot" aria-hidden="true"></span> Archived</span><span class="prod-go">Lab notes</span></div>
         </div>
       </a>
     </div>

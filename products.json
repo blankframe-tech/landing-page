@@ -1,0 +1,30 @@
+{
+  "_readme": "Status chips on index.html come from here. Statuses: Live (public and usable for its real job), Beta (public but marked beta, demo or pre-release), Lab (experiment, not shipped), Archived (stopped). Change a status only with the evidence line updated, then run python3 tools/build_products.py.",
+  "statuses": ["Live", "Beta", "Lab", "Archived"],
+  "products": [
+    {"id": "throttle-iq", "name": "ThrottleIQ", "status": "Live",
+     "evidence": "2026-12-24: the Google Play listing com.bft.throttleiq is public; latest release v1.0.0-build50 (2026-12-23)"},
+    {"id": "suggest-bike", "name": "Suggest.Bike", "status": "Live",
+     "evidence": "2026-12-24: https://suggest.bike/ returns 200 and lists 104 bikes (85 sold new, 19 used-only), no beta label"},
+    {"id": "mac-check", "name": "MacBook Pre-Purchase Checker", "status": "Live",
+     "evidence": "2026-12-24: https://www.blankframe.tech/mac-check/ returns 200"},
+    {"id": "bijoy-to-unicode", "name": "Bijoy to Unicode", "status": "Live",
+     "evidence": "2026-12-24: https://www.blankframe.tech/tools/bijoy-to-unicode/ returns 200"},
+    {"id": "taka-check", "name": "Taka Note Check", "status": "Live",
+     "evidence": "2026-12-24: https://www.blankframe.tech/tools/taka-check/ returns 200"},
+    {"id": "tracon", "name": "TRACON", "status": "Beta",
+     "evidence": "2026-12-24: the-abraar/TRACON pre-release beta_0.3 (2026-12-09), macOS only"},
+    {"id": "with-love", "name": "With Love", "status": "Beta",
+     "evidence": "2026-12-24: https://blankframe.space/ says 'Demo preview, not taking real orders yet'"},
+    {"id": "poredekho-vto", "name": "PoreDekho VTO", "status": "Lab",
+     "evidence": "2026-12-24: its page calls it an early lab project offering a free pilot; nothing shipped"},
+    {"id": "fret-gps", "name": "FretGPS", "status": "Lab",
+     "evidence": "2026-12-24: its page says idea stage; only the phone experiment is built"},
+    {"id": "reserve-my-tokens", "name": "ReserveMyTokens", "status": "Archived",
+     "evidence": "2026-12-24: the-abraar/ReserveMyTokens README says stopped before launch (November 2026)"},
+    {"id": "ar-filter", "name": "BD Soul Bike AR", "status": "Lab",
+     "evidence": "2026-12-24: https://www.blankframe.tech/ar/filter/ returns 200, labelled a lab demo"},
+    {"id": "indriyo", "name": "Indriyo", "status": "Archived",
+     "evidence": "2026-12-24: its page says archived lab project, not shipped"}
+  ]
+}

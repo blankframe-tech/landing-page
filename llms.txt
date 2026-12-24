@@ -2,7 +2,7 @@
 
 > AI software and edge hardware, built and tested in Bangladesh.
 
-BlankFrame Technologies builds infrastructure that reduces human cognitive load: AI-assisted software, embedded hardware, and ambient intelligence that disappears into everyday life. The work sits in three layers: intelligent software (agentic workflows and AI-assisted tools), embedded systems (sensors, controllers and edge devices), and ambient intelligence (devices and services that coordinate in the background). The site lists products in beta, live tools and lab work; each entry below gives the status the site states for it. The full text of the home page and every project page is in https://www.blankframe.tech/llms-full.txt.
+BlankFrame Technologies builds infrastructure that reduces human cognitive load: AI-assisted software, embedded hardware, and ambient intelligence that disappears into everyday life. The work sits in three layers: intelligent software (agentic workflows and AI-assisted tools), embedded systems (sensors, controllers and edge devices), and ambient intelligence (devices and services that coordinate in the background). The site lists live products, betas and lab work; each entry below gives the status the site states for it. The full text of the home page and every project page is in https://www.blankframe.tech/llms-full.txt.
 
 ## Services
 
@@ -19,13 +19,15 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 
 ## Products and tools
 
-- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, a places directory and group rides, in English and Bangla. Free on Google Play (Android).
+- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, a places directory and group rides, in English and Bangla. Free on Google Play (Android). Live.
 - [Install ThrottleIQ](https://www.blankframe.tech/throttle-iq/install/): Install page for riders, in English and Bangla: free on Google Play for Android, no ads; not on the App Store yet.
-- [MacBook Pre-Purchase Checker](https://www.blankframe.tech/mac-check/): Field inspection guide, hardware testers, model benchmarks and a cash negotiation calculator for buying used MacBooks in Bangladesh. Live tool.
-- [Bijoy to Unicode](https://www.blankframe.tech/tools/bijoy-to-unicode/): Converts Bijoy (SutonnyMJ) Word files to Unicode Bangla in the browser; files are never uploaded. Live tool.
-- [Taka Note Check](https://www.blankframe.tech/tools/taka-check/): Feel-tilt-hold checklist for spotting fake new-series ৳1000, ৳100, ৳50 and ৳20 notes, from Bangladesh Bank's guide. English and Bangla. Live tool.
+- [Suggest.Bike](https://suggest.bike/): Bangladesh's motorcycle decision engine: on-road prices, real-world mileage, parts and service costs, and a matchmaker across more than 100 bikes. In English and বাংলা, with no paid placements. Live.
+- [MacBook Pre-Purchase Checker](https://www.blankframe.tech/mac-check/): Field inspection guide, hardware testers, model benchmarks and a cash negotiation calculator for buying used MacBooks in Bangladesh. Live.
+- [Bijoy to Unicode](https://www.blankframe.tech/tools/bijoy-to-unicode/): Converts Bijoy (SutonnyMJ) Word files to Unicode Bangla in the browser; files are never uploaded. Live.
+- [Taka Note Check](https://www.blankframe.tech/tools/taka-check/): Feel-tilt-hold checklist for spotting fake new-series ৳1000, ৳100, ৳50 and ৳20 notes, from Bangladesh Bank's guide. English and Bangla. Live.
 - [TRACON](https://www.blankframe.tech/tracon/): Local, read-only radar for Claude Code and Antigravity sessions on a Mac; flags sessions waiting on you and two sessions editing the same file. Beta, macOS.
-- [PoreDekho VTO](https://www.blankframe.tech/poredekho-vto/): Phone-camera try-on for earrings and necklaces in the browser, for Bangladeshi online jewellery sellers. Free pilot.
+- [With Love](https://blankframe.space/): Animated wedding, birthday and aqiqah invitations on one link, in বাংলা and English. A demo preview: it isn't taking real orders yet. Beta.
+- [PoreDekho VTO](https://www.blankframe.tech/poredekho-vto/): Phone-camera try-on for earrings and necklaces in the browser, for Bangladeshi online jewellery sellers. Free pilot. Lab.
 - [ReserveMyTokens](https://www.blankframe.tech/reserve-my-tokens/): A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves. Archived; the page is the post-mortem.
 
 ## Research
