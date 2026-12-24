@@ -379,6 +379,7 @@
     gap: 32px;
     align-items: stretch;
   }
+  .split-solo{ grid-template-columns: minmax(0, 1fr); }
   .split .section-h{ font-size: clamp(1.8rem, 3.2vw, 2.5rem); }
   @media (max-width: 900px){
     .split{ grid-template-columns: minmax(0, 1fr); gap: 24px; }
@@ -986,7 +987,7 @@
       <a href="#clients">Clients</a>
       <a href="/web/">Web &amp; brand</a>
       <a href="/teach/ai-coding/">Teach</a>
-      <a href="#newsletter">Newsletter</a>
+      <!-- <a href="#newsletter">Newsletter</a> -->
     </div>
     <a class="btn" href="mailto:hello@blankframe.tech">Get in touch</a>
   </nav>
@@ -1367,9 +1368,9 @@
     </div>
   </section>
 
-  <!-- CLIENTS | NEWSLETTER -->
+  <!-- CLIENTS -->
   <section class="tight">
-    <div class="wrap split stretch">
+    <div class="wrap split stretch split-solo">
       <div id="clients">
         <span class="label-chip reveal">Clients</span>
         <h2 class="section-h reveal d1">People we've <span class="dim">worked with.</span></h2>
@@ -1411,6 +1412,7 @@
         </div>
       </div>
 
+      <!-- NEWSLETTER: hidden until the Substack exists. To bring it back, uncomment this, the nav link and the paragraph in /privacy/, drop split-solo above, and re-add it to llms.txt and llms-full.txt (git log).
       <div id="newsletter" class="news-card">
         <span class="label-chip">Newsletter</span>
         <h2 class="section-h">Build notes, <span class="dim">straight from the</span> <span class="serif-accent">workbench.</span></h2>
@@ -1424,6 +1426,7 @@
           <a class="btn" href="https://blankframe.substack.com/subscribe" rel="noopener">Subscribe on Substack</a>
         </div>
       </div>
+      -->
     </div>
   </section>
 
