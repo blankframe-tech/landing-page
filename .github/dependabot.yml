@@ -1,4 +1,4 @@
-# Monthly grouped update PRs. Security updates (repo setting) open separately as soon as an advisory lands.
+# Monthly grouped update PRs. Security updates do not open: Dependabot alerts are off for this repo.
 version: 2
 updates:
   - package-ecosystem: npm
