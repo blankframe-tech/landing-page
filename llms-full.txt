@@ -13,6 +13,10 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 - [AI Coding for Software Engineers](https://www.blankframe.tech/teach/ai-coding/): Free, open course by Abrar Masud Nafiz on coding with AI agents without vibe coding: plan, test and review what the agent writes, get real work out of free and low-cost models, and take it to production. Ten modules and a capstone; lessons 1 (the six-step loop) and 2 (token costs, with a calculator) published, the rest outlined. A paid six-week cohort adds code review; dates and price not set.
 - [AI Coding for Software Engineers, in Bangla](https://www.blankframe.tech/teach/ai-coding-bn/): The same course and lessons in Bangla.
 
+## Case studies
+
+- [Kestra](https://www.blankframe.tech/cases/kestra/): Three merged open-source changes to the Kestra orchestrator (October 2026): a blueprint that snapshots Firestore collections to Git, a blueprint where an AI agent reviews each change and alerts owners in Slack, and a plugin-gcp fix that adds the document ID to Firestore Query rows. A fourth change, masking secret-looking values, was not merged.
+
 ## Products and tools
 
 - [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Free on Google Play (Android).
@@ -91,6 +95,7 @@ Products in beta, live tools and lab work. 11 projects.
 - **07 · Retail · [PoreDekho VTO](/poredekho-vto/)**: Phone-camera try-on for earrings and necklaces, in the browser. Testing with Bangladeshi online jewellery sellers. Status: Free pilot.
 - **08 · Music R&D · [FretGPS](/fret-gps/)**: A positioning system for your fretboard: which string and fret every note came from, bends and mutes, as a live fret map. Status: Idea stage.
 - **09 · AI infra · [ReserveMyTokens](/reserve-my-tokens/)**: A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves. Status: Archived.
+- **Case study · [Kestra, open source](/cases/kestra/)**: Two blueprints and a plugin fix, merged into the Kestra project: Firestore settings get a Git history, and an AI agent reviews each change. Status: Merged upstream.
 - **Experiments · [The lab](/experiments/)**: Early work that hasn't earned a spot up front yet. Everything new starts here and graduates to products once it matures. Status: Early-stage.
 - **Lab (archived) · [Indriyo (ইন্দ্রিয়)](/indriyo/)**: Rear blind-spot and closing-vehicle warnings for motorcyclists, from a tail camera. A lab benchmark on recorded dashcam clips. Status: Not shipped.
 
@@ -139,6 +144,59 @@ A future where intelligent systems quietly coordinate in the background — so p
 If quiet, dependable systems are your kind of thing, tell us what you want built. [hello@blankframe.tech](mailto:hello@blankframe.tech)
 
 Footer: © BlankFrame Technologies · [GitHub](https://github.com/blankframe-tech) · [LinkedIn](https://www.linkedin.com/in/abraar3/) · [Privacy](/privacy/) · [Brand](/brand/)
+
+---
+
+## Kestra case study (/cases/kestra/)
+
+URL: https://www.blankframe.tech/cases/kestra/
+
+# Kestra
+
+Three merged changes to an open-source orchestrator. Settings kept in Firestore have no history: change a value in the console and the old one is gone. These changes to [Kestra](https://github.com/kestra-io/kestra) keep that history in Git and have an AI agent read it.
+
+[AI review blueprint](https://kestra.io/blueprints/firestore-snapshot-ai-change-review) · [Snapshot blueprint](https://kestra.io/blueprints/firestore-collection-git-snapshot) · [plugin-gcp v2.16.3](https://github.com/kestra-io/plugin-gcp/releases/tag/v2.16.3)
+
+Contributed by [Abrar Masud Nafiz](/abraar/), founder of BlankFrame. This page is ours; Kestra didn't write or endorse it.
+
+### What was built
+
+- **1 · Nightly snapshots**: A flow that reads small Firestore collections every night and commits them to Git, one JSON line per document. Edit one field in the console and the next commit is a one-line diff. No change, no commit. If a run fails, it posts to Slack.
+- **2 · AI change review**: When a snapshot lands, a Gemini agent explains each changed document and rates it HIGH, MEDIUM or LOW. The review goes to Slack and mentions the collection's owner next to each HIGH change.
+- **3 · The missing ID**: Kestra's Firestore `Query` task returned documents without their IDs, so you couldn't tell which document a row came from. Now every row carries the ID.
+
+### From workaround to fix
+
+The first blueprint had to read Firestore with a short Python script, because the built-in task left out the document ID. We [reported the gap](https://github.com/kestra-io/plugin-gcp/issues/750), then fixed it in the plugin. The same row, before and after:
+
+```
+before  {"enabled": true, "rollout_percent": 100}
+after   {"_id": "dark_mode", "enabled": true, "rollout_percent": 100}
+```
+
+A document that already has its own `_id` field keeps that value. A Kestra maintainer added the final tweaks before merging, and the fix shipped the same day in plugin-gcp v2.16.3.
+
+### How it was tested
+
+Both flows ran on Kestra 2.0.7 against a real Firebase project; the review also ran against a real Slack workspace.
+
+- Changed one field: A one-line diff in the next commit
+- Ran the snapshot with no changes: No commit
+- Raised a rollout from 50 to 100%: Rated HIGH, owner mentioned in Slack
+- Cut a monthly price from 499 to 49: Rated HIGH, owner mentioned in Slack
+- Raised a rollout from 0 to 5%: Rated MEDIUM, nobody mentioned
+- Used a wrong project ID or repository URL: The run failed and the alert fired
+
+### The record
+
+Every pull request is public, including the one that didn't make it.
+
+- [blueprints #4825](https://github.com/kestra-io/blueprints/pull/4825): Firestore snapshots to Git. Merged 29 October 2026
+- [plugin-gcp #760](https://github.com/kestra-io/plugin-gcp/pull/760): Document ID in Firestore `Query` rows. Merged 30 October 2026
+- [blueprints #4940](https://github.com/kestra-io/blueprints/pull/4940): AI review of each change, with Slack alerts. Merged 30 October 2026
+- [blueprints #4991](https://github.com/kestra-io/blueprints/pull/4991): Mask secret-looking values before the review. Not merged, closed 14 December 2026
+
+If you use the review flow: it sends the changed values to Gemini and can repeat them in Slack. The masking change was closed before we finished the end-to-end run the maintainers asked for, so keep passwords and API keys out of the collections you snapshot.
 
 ---
 

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kestra: three merged changes to an open-source orchestrator · BlankFrame</title>
+<meta name="description" content="Case study: two Kestra blueprints that keep a Git history of Firestore settings and review each change with an AI agent, and a fix to the Google Cloud plugin. All three merged in October 2026.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://www.blankframe.tech/cases/kestra/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Kestra: three merged changes to an open-source orchestrator">
+<meta property="og:description" content="Case study: two Kestra blueprints that keep a Git history of Firestore settings and review each change with an AI agent, and a fix to the Google Cloud plugin. All three merged in October 2026.">
+<meta property="og:url" content="https://www.blankframe.tech/cases/kestra/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlankFrame">
+<meta property="og:image" content="https://www.blankframe.tech/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/brand/tokens.css">
+
+<style>
+  *{ box-sizing: border-box; }
+  body{ margin: 0; background: var(--bf-bg); color: var(--bf-ink); font: 16px/1.6 var(--bf-font-body); -webkit-font-smoothing: antialiased; }
+  .wrap{ max-width: 960px; margin: 0 auto; padding: var(--bf-space-8) var(--bf-space-6) var(--bf-space-16); }
+  @media (max-width: 640px){ .wrap{ padding: var(--bf-space-6) var(--bf-space-4) var(--bf-space-12); } }
+  a{ color: var(--bf-accent-text); }
+  h1, h2, h3{ font-family: var(--bf-font-display); letter-spacing: -0.03em; line-height: 1.15; margin: 0; }
+  h1{ font-size: clamp(2.4rem, 8vw, 4rem); margin: var(--bf-space-8) 0 var(--bf-space-3); }
+  h2{ font-size: 1.6rem; margin-bottom: var(--bf-space-3); }
+  h3{ font-size: 1.05rem; letter-spacing: -0.01em; }
+  .serif{ font-family: var(--bf-font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+  .lede{ color: var(--bf-muted); font-size: 1.08rem; max-width: 660px; margin: 0; }
+  .lede + .lede{ margin-top: var(--bf-space-3); }
+  .note{ color: var(--bf-muted); font-size: 0.9rem; margin: var(--bf-space-3) 0 0; }
+  section{ margin-top: var(--bf-space-16); }
+  code, pre{ font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; }
+  pre{ background: var(--bf-card); border: 1px solid var(--bf-line); border-radius: var(--bf-radius-sm); padding: var(--bf-space-4); overflow-x: auto; margin: var(--bf-space-3) 0 0; line-height: 1.5; }
+
+  .top{ display: flex; justify-content: space-between; align-items: center; gap: var(--bf-space-3); flex-wrap: wrap; }
+  .home{ display: inline-flex; align-items: center; gap: 10px; color: var(--bf-ink); text-decoration: none; font: 600 15px var(--bf-font-display); }
+  .seg{ display: inline-flex; border: 1px solid var(--bf-line); border-radius: var(--bf-radius-pill); padding: 3px; background: var(--bf-card); }
+  .seg button{ font: 500 13px var(--bf-font-body); color: var(--bf-muted); background: none; border: 0; border-radius: var(--bf-radius-pill); padding: 6px 14px; cursor: pointer; }
+  .seg button[aria-pressed="true"]{ background: var(--bf-ink); color: var(--bf-bg); }
+  .seg button:focus-visible, .btn:focus-visible{ outline: 2px solid var(--bf-accent-text); outline-offset: 2px; }
+
+  .tag{ display: inline-block; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--bf-muted); border: 1px solid var(--bf-line); border-radius: var(--bf-radius-pill); padding: 3px 10px; margin: var(--bf-space-6) 6px 0 0; }
+  .row{ display: flex; flex-wrap: wrap; gap: var(--bf-space-3); align-items: center; margin-top: var(--bf-space-6); }
+  .btn{ display: inline-flex; align-items: center; gap: 10px; border-radius: var(--bf-radius-pill); padding: 11px 20px; font: 600 14px var(--bf-font-body); letter-spacing: -0.01em; text-decoration: none; border: 1px solid transparent; transition: transform var(--bf-dur-fast) var(--bf-ease), box-shadow var(--bf-dur-fast) var(--bf-ease); }
+  .btn:hover{ transform: translateY(-1px); box-shadow: var(--bf-shadow-pill); }
+  .btn.ink{ background: var(--bf-ink); color: var(--bf-bg); }
+  .btn.light{ background: var(--bf-card); color: var(--bf-ink); border-color: var(--bf-line); }
+
+  .grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--bf-space-4); margin-top: var(--bf-space-6); }
+  .card{ background: var(--bf-card); border: 1px solid var(--bf-line); border-radius: var(--bf-radius-md); padding: var(--bf-space-6); box-shadow: var(--bf-shadow-card); min-width: 0; }
+  .card p{ margin: var(--bf-space-2) 0 0; color: var(--bf-muted); font-size: 0.94rem; }
+  .warn{ border-left: 3px solid var(--bf-accent-text); padding: var(--bf-space-2) var(--bf-space-4); background: var(--bf-card); border-radius: 0 var(--bf-radius-sm) var(--bf-radius-sm) 0; margin-top: var(--bf-space-6); font-size: 0.92rem; color: var(--bf-ink-soft); }
+
+  .table{ overflow-x: auto; margin-top: var(--bf-space-6); border: 1px solid var(--bf-line); border-radius: var(--bf-radius-sm); background: var(--bf-card); }
+  table{ width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  th, td{ text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--bf-line); }
+  tr:last-child td{ border-bottom: 0; }
+  th{ font-weight: 600; color: var(--bf-muted); font-size: 0.8rem; letter-spacing: 0.03em; text-transform: uppercase; }
+  td strong{ color: var(--bf-ink); }
+
+  footer{ margin-top: var(--bf-space-16); padding-top: var(--bf-space-6); border-top: 1px solid var(--bf-line); color: var(--bf-muted); font-size: 0.86rem; display: flex; justify-content: space-between; gap: var(--bf-space-3); flex-wrap: wrap; }
+</style>
+<link rel="stylesheet" href="/brand/motion.css">
+</head>
+<body>
+<div class="wrap">
+
+<div class="top">
+  <a class="home" href="/">
+    <img src="/favicon.svg" width="26" height="26" alt="">
+    <span>BlankFrame</span>
+  </a>
+  <div class="seg" role="group" aria-label="Theme">
+    <button type="button" data-set-theme="" aria-pressed="true">Auto</button>
+    <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+    <button type="button" data-set-theme="dark" aria-pressed="false">Dark</button>
+  </div>
+</div>
+
+<main>
+<header class="bf-rise">
+  <h1>Kestra</h1>
+  <p class="lede"><span class="serif">Three merged changes to an open-source orchestrator.</span> Settings kept in Firestore have no history: change a value in the console and the old one is gone. These changes to <a href="https://github.com/kestra-io/kestra">Kestra</a> keep that history in Git and have an AI agent read it.</p>
+  <span class="tag">Case study</span><span class="tag">Open source</span><span class="tag">October 2026</span>
+  <div class="row">
+    <a class="btn ink" href="https://kestra.io/blueprints/firestore-snapshot-ai-change-review">AI review blueprint</a>
+    <a class="btn light" href="https://kestra.io/blueprints/firestore-collection-git-snapshot">Snapshot blueprint</a>
+    <a class="btn light" href="https://github.com/kestra-io/plugin-gcp/releases/tag/v2.16.3">plugin-gcp v2.16.3</a>
+  </div>
+  <p class="note">Contributed by <a href="/abraar/">Abrar Masud Nafiz</a>, founder of BlankFrame. This page is ours; Kestra didn't write or endorse it.</p>
+</header>
+
+<section class="bf-reveal" id="work">
+  <h2>What was <span class="serif">built</span></h2>
+  <div class="grid">
+    <div class="card"><h3>1 · Nightly snapshots</h3><p>A flow that reads small Firestore collections every night and commits them to Git, one JSON line per document. Edit one field in the console and the next commit is a one-line diff. No change, no commit. If a run fails, it posts to Slack.</p></div>
+    <div class="card"><h3>2 · AI change review</h3><p>When a snapshot lands, a Gemini agent explains each changed document and rates it HIGH, MEDIUM or LOW. The review goes to Slack and mentions the collection's owner next to each HIGH change.</p></div>
+    <div class="card"><h3>3 · The missing ID</h3><p>Kestra's Firestore <code>Query</code> task returned documents without their IDs, so you couldn't tell which document a row came from. Now every row carries the ID.</p></div>
+  </div>
+</section>
+
+<section class="bf-reveal" id="fix">
+  <h2>From workaround <span class="serif">to fix</span></h2>
+  <p class="lede">The first blueprint had to read Firestore with a short Python script, because the built-in task left out the document ID. We <a href="https://github.com/kestra-io/plugin-gcp/issues/750">reported the gap</a>, then fixed it in the plugin. The same row, before and after:</p>
+  <pre><code>before  {"enabled": true, "rollout_percent": 100}
+after   {"_id": "dark_mode", "enabled": true, "rollout_percent": 100}</code></pre>
+  <p class="note">A document that already has its own <code>_id</code> field keeps that value. A Kestra maintainer added the final tweaks before merging, and the fix shipped the same day in plugin-gcp v2.16.3.</p>
+</section>
+
+<section class="bf-reveal" id="tested">
+  <h2>How it was tested</h2>
+  <p class="lede">Both flows ran on Kestra 2.0.7 against a real Firebase project; the review also ran against a real Slack workspace.</p>
+  <div class="table">
+    <table>
+      <thead><tr><th>What we did</th><th>What happened</th></tr></thead>
+      <tbody>
+        <tr><td>Changed one field</td><td>A one-line diff in the next commit</td></tr>
+        <tr><td>Ran the snapshot with no changes</td><td>No commit</td></tr>
+        <tr><td>Raised a rollout from 50 to 100%</td><td>Rated <strong>HIGH</strong>, owner mentioned in Slack</td></tr>
+        <tr><td>Cut a monthly price from 499 to 49</td><td>Rated <strong>HIGH</strong>, owner mentioned in Slack</td></tr>
+        <tr><td>Raised a rollout from 0 to 5%</td><td>Rated <strong>MEDIUM</strong>, nobody mentioned</td></tr>
+        <tr><td>Used a wrong project ID or repository URL</td><td>The run failed and the alert fired</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="bf-reveal" id="record">
+  <h2>The record</h2>
+  <p class="lede">Every pull request is public, including the one that didn't make it.</p>
+  <div class="table">
+    <table>
+      <thead><tr><th>Pull request</th><th>Change</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://github.com/kestra-io/blueprints/pull/4825">blueprints #4825</a></td><td>Firestore snapshots to Git</td><td>Merged 29 October 2026</td></tr>
+        <tr><td><a href="https://github.com/kestra-io/plugin-gcp/pull/760">plugin-gcp #760</a></td><td>Document ID in Firestore <code>Query</code> rows</td><td>Merged 30 October 2026</td></tr>
+        <tr><td><a href="https://github.com/kestra-io/blueprints/pull/4940">blueprints #4940</a></td><td>AI review of each change, with Slack alerts</td><td>Merged 30 October 2026</td></tr>
+        <tr><td><a href="https://github.com/kestra-io/blueprints/pull/4991">blueprints #4991</a></td><td>Mask secret-looking values before the review</td><td>Not merged, closed 14 December 2026</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn"><strong>If you use the review flow:</strong> it sends the changed values to Gemini and can repeat them in Slack. The masking change was closed before we finished the end-to-end run the maintainers asked for, so keep passwords and API keys out of the collections you snapshot.</div>
+</section>
+</main>
+
+<footer>
+  <span>© <span id="year"></span> BlankFrame Technologies</span>
+  <span><a href="/">blankframe.tech</a> · <a href="https://github.com/blankframe-tech">GitHub</a> · <a href="https://www.linkedin.com/in/abraar3/">LinkedIn</a> · <a href="/privacy/">Privacy</a></span>
+</footer>
+
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const root = document.documentElement;
+  const buttons = document.querySelectorAll('[data-set-theme]');
+  function setTheme(t){
+    t ? root.setAttribute('data-theme', t) : root.removeAttribute('data-theme');
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setTheme === t)));
+    try { t ? localStorage.setItem('bf-theme', t) : localStorage.removeItem('bf-theme'); } catch (e) {}
+  }
+  let saved = '';
+  try { saved = localStorage.getItem('bf-theme') || ''; } catch (e) {}
+  setTheme(saved);
+  buttons.forEach(b => b.addEventListener('click', () => setTheme(b.dataset.setTheme)));
+</script>
+
+<!-- GoatCounter Analytics (Privacy-friendly, 0 cookies) -->
+<script data-goatcounter="https://blankframe.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
