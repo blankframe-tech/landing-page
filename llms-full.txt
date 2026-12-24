@@ -22,7 +22,7 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 - [Taka Note Check](https://www.blankframe.tech/tools/taka-check/): Feel-tilt-hold checklist for spotting fake new-series ৳1000, ৳100, ৳50 and ৳20 notes, from Bangladesh Bank's guide. English and Bangla. Live tool.
 - [TRACON](https://www.blankframe.tech/tracon/): Local, read-only radar for Claude Code and Antigravity sessions on a Mac; flags sessions waiting on you and two sessions editing the same file. Beta, macOS.
 - [PoreDekho VTO](https://www.blankframe.tech/poredekho-vto/): Phone-camera try-on for earrings and necklaces in the browser, for Bangladeshi online jewellery sellers. Free pilot.
-- [ReserveMyTokens](https://www.blankframe.tech/reserve-my-tokens/): A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. Concept.
+- [ReserveMyTokens](https://www.blankframe.tech/reserve-my-tokens/): A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves. Archived; the page is the post-mortem.
 
 ## Research
 
@@ -91,7 +91,7 @@ Products in beta, live tools and lab work. 11 projects.
 - **06 · Developer tool · [TRACON](/tracon/)**: Air traffic control for your AI coding agents: a local, read-only radar for Claude Code and Antigravity sessions that flags who's waiting on you. Status: Beta.
 - **07 · Retail · [PoreDekho VTO](/poredekho-vto/)**: Phone-camera try-on for earrings and necklaces, in the browser. Testing with Bangladeshi online jewellery sellers. Status: Free pilot.
 - **08 · Music R&D · [FretGPS](/fret-gps/)**: A positioning system for your fretboard: which string and fret every note came from, bends and mutes, as a live fret map. Status: Idea stage.
-- **09 · AI infra · [ReserveMyTokens](/reserve-my-tokens/)**: A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. Status: Concept.
+- **09 · AI infra · [ReserveMyTokens](/reserve-my-tokens/)**: A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves. Status: Archived.
 - **Experiments · [The lab](/experiments/)**: Early work that hasn't earned a spot up front yet. Everything new starts here and graduates to products once it matures. Status: Early-stage.
 - **Lab (archived) · [Indriyo (ইন্দ্রিয়)](/indriyo/)**: Rear blind-spot and closing-vehicle warnings for motorcyclists, from a tail camera. A lab benchmark on recorded dashcam clips. Status: Not shipped.
 
@@ -645,13 +645,32 @@ Your shoppers open a link, point their phone's front camera at themselves, and s
 
 URL: https://www.blankframe.tech/reserve-my-tokens/
 
-Status on the home page: Concept. The page is a concept preview.
+# ReserveMyTokens: the ledger worked, the workers could lie
 
-# An AI Capacity Cooperative.
+Post-mortem, not a product. ReserveMyTokens was stopped before launch: there is no network, no workers and no users, and credits never had cash value. The ledger rows and receipts on the page were exported by running the real coordinator code on a throwaway database with a scripted worker that replays one real Ollama job.
 
-Give when idle. Use when needed. Donate what matters. Turn your unused AI subscription and local compute into a shared public good.
+A lab project from October 2026: volunteers run a local open-weight model, a coordinator sends them prompts, and they earn test credits per completion token. The accounting held up under every race we threw at it. The project still had to stop, because a worker is paid on a number it reports itself, and nobody had asked for the capacity in the first place.
 
-The rest of the page is a "Live Network Status" dashboard that, as the page says, simulates a high-scale network. Its numbers (users, tokens, compute, settlements, open-source project routing) are simulated, not real usage, and are left out here.
+The page steps through one job as double-entry postings and lets the browser check the worker's signed receipt (Ed25519). The catch: the lying worker's receipt is valid too. A signature proves which worker made a claim, not that the claim is true. The lying worker returned an empty answer, signed a claim of 64 tokens, and the coordinator paid it 64, because the charge is min(reported tokens, max_tokens).
+
+### What the tests proved
+
+- Every ledger transaction sums to zero in integer units, and each write has a fixed idempotency key, so a retry is a no-op.
+- Two workers racing for one job: exactly one gets it. Six identical results fired at once: one settles, five are no-ops. A late result racing the lease timeout either settles or refunds, never both.
+- The whole backend suite passed on Postgres 15 (38 tests) and on SQLite (36, plus 2 Postgres-only skips), in normal and reversed file order. Removing the compare-and-set on results makes the race test fail.
+
+### Someone already runs this: AI Horde
+
+[AI Horde](https://github.com/Haidra-Org/AI-Horde) is a running, free, community-run service where volunteers' own GPUs earn kudos that "cannot be bought or sold" (accessed 2026-11-10). ReserveMyTokens was never deployed.
+
+### Why it stopped
+
+1. Terms came after the pitch. The first page offered to pool people's AI subscriptions. The provider terms, read three days later, bar sharing an account or handing over API keys. The only clean supply left was local open-weight models, which are cheap to get elsewhere.
+2. No one was asked. No consumer or donor interview happened before or during the build.
+3. Payouts rest on what the worker says.
+4. Prior art found late.
+
+The full write-up, with sources for every number: [LEARNINGS.md](https://github.com/the-abraar/ReserveMyTokens/blob/main/LEARNINGS.md).
 
 ---
 
@@ -666,7 +685,7 @@ One layer beneath the website.
 New ideas land here first. Once they mature, they move up to [Products](/#products).
 
 - **PoreDekho VTO** (Computer Vision, free pilot): Phone-camera try-on for earrings and necklaces, in the browser. Testing with Bangladeshi online jewellery sellers: free pilot. [See the pilot](/poredekho-vto/)
-- **ReserveMyTokens** (AI Infrastructure, concept): A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. [View preview](/reserve-my-tokens/)
+- **ReserveMyTokens** (Lab, stopped, never launched): A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves. [Read the post-mortem](/reserve-my-tokens/)
 - **FlowTrace** (Edge Analytics, experiment): Invisible local positioning and agentic analytics for physical venues, powered by passive BLE tracking. [View on GitHub](https://github.com/the-abraar/FlowTrace)
 - **Protiti** (Civic Tech, experiment): Protiti (প্রতীতি) — project for the DKC Fellowship 2026. [View project](/brand/protiti/)
 - **FretGPS** (Hardware, R&D): A positioning system for your fretboard: which string and fret every note came from, bends and mutes, as a live fret map. [View project](/fret-gps/)
