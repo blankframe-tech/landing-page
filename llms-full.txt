@@ -50,7 +50,6 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 ## Contact
 
 - [Email](mailto:hello@blankframe.tech): hello@blankframe.tech, for work enquiries and corrections.
-- [Newsletter](https://blankframe.substack.com/subscribe): Build notes on Substack: new products and how they're built. Four emails a month at most.
 - [GitHub](https://github.com/blankframe-tech): The blankframe-tech organisation.
 - [LinkedIn](https://www.linkedin.com/in/abraar3/): Linked from the site footer.
 
@@ -134,16 +133,6 @@ A future where intelligent systems quietly coordinate in the background — so p
 - [Helix Biology](https://helixbiology.sch.ac/)
 - [NJN Perio and Implant Center](https://njndental.com/)
 - [Farzana Reza Shifa](https://farzana.sch.ac/)
-
-### Newsletter: Build notes, straight from the workbench.
-
-Cool updates only: new products as they ship, and how they're built. Architecture, trade-offs and the parts that broke. Written for developers.
-
-- 4 emails a month, max
-- New products + their architecture
-- No spam, unsubscribe anytime
-
-[Subscribe on Substack](https://blankframe.substack.com/subscribe)
 
 ### Let's build the invisible.
 
