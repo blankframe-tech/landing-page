@@ -19,8 +19,8 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 
 ## Products and tools
 
-- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Free on Google Play (Android).
-- [Install ThrottleIQ](https://www.blankframe.tech/throttle-iq/install/): How to ask to join ThrottleIQ's private Android and iPhone testing.
+- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, a places directory and group rides, in English and Bangla. Free on Google Play (Android).
+- [Install ThrottleIQ](https://www.blankframe.tech/throttle-iq/install/): Install page for riders, in English and Bangla: free on Google Play for Android, no ads; not on the App Store yet.
 - [MacBook Pre-Purchase Checker](https://www.blankframe.tech/mac-check/): Field inspection guide, hardware testers, model benchmarks and a cash negotiation calculator for buying used MacBooks in Bangladesh. Live tool.
 - [Bijoy to Unicode](https://www.blankframe.tech/tools/bijoy-to-unicode/): Converts Bijoy (SutonnyMJ) Word files to Unicode Bangla in the browser; files are never uploaded. Live tool.
 - [Taka Note Check](https://www.blankframe.tech/tools/taka-check/): Feel-tilt-hold checklist for spotting fake new-series ৳1000, ৳100, ৳50 and ৳20 notes, from Bangladesh Bank's guide. English and Bangla. Live tool.
@@ -41,6 +41,7 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 
 - [The lab](https://www.blankframe.tech/experiments/): Early work that hasn't earned a spot with the products yet; new ideas start here.
 - [FretGPS](https://www.blankframe.tech/fret-gps/): A positioning system for the guitar fretboard: which string and fret every note came from, bends and mutes, as a live fret map. Idea stage; the phone-only experiment is built and measured.
+- [BD Soul Bike AR](https://www.blankframe.tech/ar/filter/): On-device face-tracked AR randomizer powered by suggest.bike: open your mouth, blink, or tap to discover which Bangladeshi bike you are. Camera video is processed in the browser and never uploaded. Lab demo.
 - [Indriyo](https://www.blankframe.tech/indriyo/): Rear blind-spot and closing-vehicle warnings for motorcyclists from a tail camera. Archived lab project: a lab benchmark, not shipped.
 - [ITL_Reserver](https://www.blankframe.tech/itl-reserver/): Agentic coordination for the Intelligent Labs network. Concept, coming soon.
 - [Protiti](https://www.blankframe.tech/brand/protiti/): Research prototype evidence vault for women facing online harassment in Bangladesh (DKC Fellowship 2026). Not for real use; this page describes its design.
