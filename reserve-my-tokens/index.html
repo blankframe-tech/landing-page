@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ReserveMyTokens Post-mortem</title>
 <meta name="description" content="ReserveMyTokens was a lab idea for a volunteer GPU token ledger. It was stopped before launch. This page shows the ledger that worked and the flaw that killed it.">
+<link rel="canonical" href="https://www.blankframe.tech/reserve-my-tokens/">
+<meta property="og:title" content="ReserveMyTokens Post-mortem">
+<meta property="og:description" content="ReserveMyTokens was a lab idea for a volunteer GPU token ledger. It was stopped before launch. This page shows the ledger that worked and the flaw that killed it.">
+<meta property="og:url" content="https://www.blankframe.tech/reserve-my-tokens/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.blankframe.tech/og-image.png">
 <style>
 :root{--bg:#F8FAFC;--card:#FFFFFF;--ink:#18181B;--muted:#52525B;--line:#E4E4E7;--accent:#2563EB;--ok:#15803D;--bad:#B91C1C;--warn-bg:#FEF3C7;--warn-ink:#78350F;--hi:#DBEAFE}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1115;--card:#181B21;--ink:#F4F4F5;--muted:#A1A1AA;--line:#2E323A;--accent:#60A5FA;--ok:#4ADE80;--bad:#F87171;--warn-bg:#3A2E10;--warn-ink:#FDE68A;--hi:#1E3A5F}}
@@ -23,7 +29,7 @@ code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 button{font:inherit;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 button[aria-pressed="true"]{outline:2px solid var(--accent)}
 button:disabled{opacity:.5;cursor:default}
 .taccts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}

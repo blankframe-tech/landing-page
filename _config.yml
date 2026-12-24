@@ -10,6 +10,7 @@ exclude:
   - brand/build_tokens.py
   - tools/build_products.py
   - products.json
+  - build_sitemap.py
   - "throttle-iq/new designs to be implemented later"
   - tools/nepal-viz
   - intro/*.mov
