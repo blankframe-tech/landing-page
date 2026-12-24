@@ -86,9 +86,9 @@
 <header class="bf-rise">
   <h1>TRACON</h1>
   <p class="lede"><span class="serif">Air traffic control for your AI coding agents.</span> TRACON watches every Claude Code and Antigravity session on your Mac, across all your Claude profiles, and shows each one as a flight on a radar. You see which agent is working, which one is waiting on you, and when two of them are editing the same file.</p>
-  <span class="tag">Beta 0.1</span><span class="tag">macOS</span><span class="tag">MIT licensed</span>
+  <span class="tag">Beta 0.3</span><span class="tag">macOS</span><span class="tag">Apache 2.0 licensed</span>
   <div class="row">
-    <a class="btn ink" href="https://github.com/the-abraar/TRACON/releases/tag/beta_0.1">Download beta for macOS</a>
+    <a class="btn ink" href="https://github.com/the-abraar/TRACON/releases/tag/beta_0.3">Download beta for macOS</a>
     <a class="btn light" href="https://github.com/the-abraar/TRACON">Source on GitHub</a>
   </div>
   <figure>
@@ -106,12 +106,13 @@
   <h2>What it does today</h2>
   <div class="grid">
     <div class="card"><h3>Live fleet radar</h3><p>One card per active session: callsign, plan, state, the tool running right now, subagents, burn rate and token totals.</p></div>
-    <div class="card"><h3>Holding alerts</h3><p>When a session stops to wait for you, its card pulses amber, a chime plays and your Mac shows a notification.</p></div>
+    <div class="card"><h3>Holding alerts</h3><p>When a session stops to wait for you, its card pulses amber. Switch alerts on once and a chime plays and your Mac shows a notification.</p></div>
     <div class="card"><h3>Collision warnings</h3><p>Two sessions writing the same file within five minutes get a red card, before it turns into a merge conflict.</p></div>
     <div class="card"><h3>Execution graph</h3><p>Open any session to see its turns, tool calls and subagents as a graph, with latency and token badges on each step.</p></div>
     <div class="card"><h3>Terminal too</h3><p>Run <code>tracon</code> for a live radar right in your terminal, or <code>tracon status</code> for a one-shot snapshot.</p></div>
     <div class="card"><h3>Many profiles, two runtimes</h3><p>Reads every Claude Code config folder on the machine plus Antigravity transcripts, side by side.</p></div>
   </div>
+  <p class="note">Also in the beta: TRACON Hub, a plain-markdown list of owner and agent work shared across your repos, with a HUB tab in the Flight Deck. Set it up with <code>tracon setup</code>, then <code>/tracon:setup</code> in Claude Code.</p>
   <figure>
     <img src="status.jpg" width="1868" height="946" alt="Terminal output of tracon status listing sessions with squawk, callsign, runtime, state and token columns." loading="lazy">
     <figcaption><code>tracon status</code>: every flight in one table.</figcaption>
@@ -131,14 +132,14 @@
 
 <section class="bf-reveal" id="privacy">
   <h2>Read-only, local only</h2>
-  <p class="lede">TRACON reads session transcripts from your Claude Code and Antigravity folders. It never writes to them and needs no changes to your CLI tools. The engine listens on <code>127.0.0.1</code>, so the data stays on your machine. The one exception is opt-in: <code>tracon hooks install</code> adds two hooks to each profile's settings (with backups), and <code>tracon hooks uninstall</code> removes exactly those two.</p>
+  <p class="lede">TRACON reads session transcripts from your Claude Code and Antigravity folders. It never writes to them and needs no changes to your CLI tools. The engine listens on <code>127.0.0.1</code>, so the data stays on your machine. Changing a profile is opt-in: <code>tracon hooks install</code> adds two hooks to each profile's settings (with backups), and <code>tracon hooks uninstall</code> removes exactly those two. <code>tracon setup</code> adds the same hooks plus the TRACON plugin, starts TRACON at login, and installs a second login job that checks for due hub syncs (manual by default; an automatic schedule runs Claude Code and uses your tokens).</p>
 </section>
 
 <section class="bf-reveal" id="install">
   <h2>Get the beta</h2>
   <p class="lede">With Homebrew (no Gatekeeper warning, picks the right chip):</p>
   <pre><code>brew install the-abraar/tap/tracon &amp;&amp; tracon</code></pre>
-  <p class="lede" style="margin-top:var(--bf-space-6)">Or download a zip from the <a href="https://github.com/the-abraar/TRACON/releases/tag/beta_0.1">beta release</a>: <code>arm64</code> for Apple Silicon, <code>x64</code> for Intel. It is one self-contained file, no Node or git needed.</p>
+  <p class="lede" style="margin-top:var(--bf-space-6)">Or download a zip from the <a href="https://github.com/the-abraar/TRACON/releases/tag/beta_0.3">beta release</a>: <code>arm64</code> for Apple Silicon, <code>x64</code> for Intel. It is one self-contained file, no Node or git needed.</p>
   <ol class="steps" style="margin-top:var(--bf-space-4)">
     <li>Unzip it. The build isn't notarized yet, so run <code>xattr -d com.apple.quarantine tracon</code> once in that folder.</li>
     <li><code>./tracon</code> opens the radar in your terminal. Press <code>w</code> for the browser Flight Deck, <code>q</code> to quit.</li>
