@@ -655,7 +655,7 @@ Antigravity sessions show as holding but can only be answered at the Mac.
 
 ### Read-only, local only
 
-TRACON reads session transcripts from your Claude Code and Antigravity folders. It never writes to them and needs no changes to your CLI tools. The engine listens on 127.0.0.1, so the data stays on your machine. Changing a profile is opt-in: `tracon hooks install` adds two hooks to each profile's settings (with backups), and `tracon hooks uninstall` removes exactly those two. `tracon setup` adds the same hooks plus the TRACON plugin, and starts TRACON at login.
+TRACON reads session transcripts from your Claude Code and Antigravity folders. It never writes to them and needs no changes to your CLI tools. The engine listens on 127.0.0.1, so the data stays on your machine. Changing a profile is opt-in: `tracon hooks install` adds two hooks to each profile's settings (with backups), and `tracon hooks uninstall` removes exactly those two. `tracon setup` adds the same hooks plus the TRACON plugin, starts TRACON at login, and installs a second login job that checks for due hub syncs (manual by default; an automatic schedule runs Claude Code and uses your tokens).
 
 ### Get the beta
 

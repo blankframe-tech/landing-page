@@ -132,7 +132,7 @@
 
 <section class="bf-reveal" id="privacy">
   <h2>Read-only, local only</h2>
-  <p class="lede">TRACON reads session transcripts from your Claude Code and Antigravity folders. It never writes to them and needs no changes to your CLI tools. The engine listens on <code>127.0.0.1</code>, so the data stays on your machine. Changing a profile is opt-in: <code>tracon hooks install</code> adds two hooks to each profile's settings (with backups), and <code>tracon hooks uninstall</code> removes exactly those two. <code>tracon setup</code> adds the same hooks plus the TRACON plugin, and starts TRACON at login.</p>
+  <p class="lede">TRACON reads session transcripts from your Claude Code and Antigravity folders. It never writes to them and needs no changes to your CLI tools. The engine listens on <code>127.0.0.1</code>, so the data stays on your machine. Changing a profile is opt-in: <code>tracon hooks install</code> adds two hooks to each profile's settings (with backups), and <code>tracon hooks uninstall</code> removes exactly those two. <code>tracon setup</code> adds the same hooks plus the TRACON plugin, starts TRACON at login, and installs a second login job that checks for due hub syncs (manual by default; an automatic schedule runs Claude Code and uses your tokens).</p>
 </section>
 
 <section class="bf-reveal" id="install">
