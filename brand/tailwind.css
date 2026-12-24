@@ -23,4 +23,5 @@
   --shadow-bf-card: var(--bf-shadow-card);
   --shadow-bf-pill: var(--bf-shadow-pill);
   --ease-bf: var(--bf-ease);
+  --ease-bf-out: var(--bf-ease-out);
 }

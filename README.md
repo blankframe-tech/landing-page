@@ -15,6 +15,7 @@ keeps internal files out: `TODO.md`, `DOCS/`, `AGENTS.md`, `GEMINI.md`,
 | `throttle-iq/` | ThrottleIQ: product page, install page, data-deletion page, QR routing, crash reports. The canonical path; `throttle-iq/v2/` (the old showcase URL), `throttleIQ/`, `throttle-iq-2/`, `throttleiq2/` and `thtorrleiq2/` only redirect here |
 | `poredekho-vto/`, `reserve-my-tokens/`, `mac-check/`, `fret-gps/`, `itl-reserver/` | Product and project pages |
 | `indriyo/` | Indriyo, an archived lab project (lab benchmark, not shipped); listed as "Lab (archived)" on the home page and in the lab |
+| `teach/ai-coding/`, `teach/ai-coding-bn/` | AI Coding for Software Engineers, a free course in English and Bangla (syllabus, lessons 1–2, token-cost calculator). Both pages share `teach/ai-coding/course.css` and `course.js`; `teach/` redirects to the English page |
 | `tools/taka-check/` | Checklist for spotting fake new-series taka notes (৳1000, ৳100, ৳50, ৳20), from Bangladesh Bank's poster |
 | `brand/` | The brand page and the family design tokens: `tokens.json` (source), `build_tokens.py` (generator and `--check`), and the generated `tokens.css`, `tailwind.css` and `blankframe_tokens.dart` |
 | `experiments/`, `research/` | The experiments lab section and the research pages (including the Fuel Shock proposal pages generated from the FuelPriceHikeImpactResearch repo) |

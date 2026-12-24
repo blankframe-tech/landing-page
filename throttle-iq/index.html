@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ThrottleIQ — Machine Memory for Motorcycles</title>
-  <meta name="description" content="ThrottleIQ is an offline-first motorcycle app built in Bangladesh: ride recording with a riding score, maintenance by the kilometre, 1,200+ rider places, group rides and forums. English and বাংলা. Android beta.">
+  <meta name="description" content="ThrottleIQ is an offline-first motorcycle app built in Bangladesh: ride recording with a riding score, maintenance by the kilometre, a directory of fuel stations, garages and parts shops, group rides and forums. English and বাংলা. Free on Google Play (Android).">
   <link rel="canonical" href="https://www.blankframe.tech/throttle-iq/">
   
   <meta name="theme-color" content="#0D0D0D">
@@ -19,11 +19,11 @@
   <meta property="og:site_name" content="ThrottleIQ">
   <meta property="og:url" content="https://www.blankframe.tech/throttle-iq/">
   <meta property="og:title" content="ThrottleIQ — Machine Memory for Motorcycles">
-  <meta property="og:description" content="Every ride recorded, every service remembered, every rider connected. Offline-first, in English and বাংলা. Android beta.">
+  <meta property="og:description" content="Every ride recorded, every service remembered, every rider connected. Offline-first, in English and বাংলা. Free on Google Play.">
   <meta property="og:image" content="https://www.blankframe.tech/throttle-iq/assets/feature_graphic.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ThrottleIQ — Machine Memory for Motorcycles">
-  <meta name="twitter:description" content="Every ride recorded, every service remembered, every rider connected. Offline-first motorcycle app, Android beta.">
+  <meta name="twitter:description" content="Every ride recorded, every service remembered, every rider connected. Offline-first motorcycle app, free on Google Play.">
   <meta name="twitter:image" content="https://www.blankframe.tech/throttle-iq/assets/feature_graphic.png">
 
   <!-- Fonts: IBM Plex Mono (display, numbers) + IBM Plex Sans (body), per /brand/throttle-iq/ -->
@@ -548,6 +548,7 @@
       * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
     }
   </style>
+<link rel="stylesheet" href="/brand/motion.css">
 </head>
 <body>
 
@@ -556,11 +557,11 @@
     <div class="container top-bar-inner">
       <div class="top-pill">
         <span class="pulse-dot" aria-hidden="true"></span>
-        <span>ANDROID BETA · BUILD 1.0.0-beta.4.12 · GOOGLE PLAY TESTING</span>
+        <span>FREE ON GOOGLE PLAY · ANDROID</span>
       </div>
       <div class="top-links">
         <a href="https://github.com/blankframe-tech/ThrottleIQ" target="_blank" rel="noopener">GitHub Repo</a>
-        <a href="/throttle-iq/install/">Get the app</a>
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.bft.throttleiq">Get it on Google Play</a>
       </div>
     </div>
   </div>
@@ -584,8 +585,8 @@
 
       <div class="nav-actions">
         <a class="btn btn-ghost btn-sm" href="https://github.com/blankframe-tech/ThrottleIQ" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn-primary btn-sm" href="/throttle-iq/install/">
-          Join the beta <span class="arw" aria-hidden="true">→</span>
+        <a class="btn btn-primary btn-sm play" href="https://play.google.com/store/apps/details?id=com.bft.throttleiq">
+          Get the app <span class="arw" aria-hidden="true">→</span>
         </a>
       </div>
     </div>
@@ -622,12 +623,12 @@
             Now your <span class="accent">motorcycle</span> does too.
           </h1>
           <p class="hero-lead">
-            Cars get trip computers and service reminders. Riders get guesswork. ThrottleIQ turns your phone into your motorcycle's memory: background GPS plus motion sensors read 20 times a second, a riding score for every ride, maintenance tracked by the kilometre, and 1,200+ fuel stations, garages and parts shops around Dhaka. It works offline, in English and বাংলা.
+            Cars get trip computers and service reminders. Riders get guesswork. ThrottleIQ turns your phone into your motorcycle's memory: background GPS plus motion sensors read 20 times a second, a riding score for every ride, maintenance tracked by the kilometre, and fuel stations, garages and parts shops around Dhaka. It works offline, in English and বাংলা.
           </p>
 
           <div class="hero-cta">
-            <a class="btn btn-primary btn-lg" href="/throttle-iq/install/">
-              Join the Android beta <span class="arw" aria-hidden="true">→</span>
+            <a class="btn btn-primary btn-lg play" href="https://play.google.com/store/apps/details?id=com.bft.throttleiq">
+              Get it on Google Play <span class="arw" aria-hidden="true">→</span>
             </a>
             <a class="btn btn-ghost btn-lg" href="#features">
               See How It Works ↓
@@ -900,7 +901,7 @@
               <ul class="f-bullets">
                 <li><strong>Live location link:</strong> share it from the ride screen. Family see your position in any browser, no app or account needed, and you can stop sharing at any time.</li>
                 <li><strong>SafeQR:</strong> a QR with your blood group, allergies, conditions, medications and first emergency contact. Any phone camera reads it.</li>
-                <li><strong>Crash detection, in testing:</strong> the detector runs in shadow mode on beta phones to collect calibration data. Alerts come after it is proven on real rides.</li>
+                <li><strong>Crash detection, in testing:</strong> the detector runs in shadow mode to collect calibration data. Alerts come after it is proven on real rides.</li>
               </ul>
             </div>
           </article>
@@ -914,7 +915,7 @@
     <section class="s-paper-2 pad" id="more" aria-labelledby="more-title">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">PLACES, ROUTES &amp; COMMUNITY</span>
+          <span class="eyebrow">PLACES &amp; COMMUNITY</span>
           <h2 id="more-title">More than a ride log.</h2>
           <p class="lead">
             Five tabs: Social, Places, Record, Rides and Garage. Don't want some of it? Settings → Advanced → Your ThrottleIQ turns off the community, Places, or ride tracking itself, down to a maintenance-only app that never uses your location.
@@ -933,22 +934,17 @@
             <p>Watch a ride play back on the map. Bring old rides in from GPX, and mark a trip as "not a motorcycle ride" to keep your stats clean.</p>
           </div>
           <div class="step-card reveal d2">
-            <div class="step-num"><span>3</span> 1,200+ PLACES</div>
+            <div class="step-num"><span>3</span> PLACES</div>
             <h3>Fuel, garages, parts</h3>
-            <p>A rider-rated directory around Dhaka with tags like octane 95 or puncture repair. Saved places work offline, and nearby places show on the ride map.</p>
-          </div>
-          <div class="step-card reveal">
-            <div class="step-num"><span>4</span> ROUTES</div>
-            <h3>Save, discover, follow</h3>
-            <p>Save a ride as a route, browse routes other riders made public, and follow one with simple turn prompts while it records.</p>
+            <p>A directory around Dhaka with tags like octane 95 or puncture repair. Saved places work offline, and nearby places show on the ride map.</p>
           </div>
           <div class="step-card reveal d1">
-            <div class="step-num"><span>5</span> GROUP RIDES</div>
+            <div class="step-num"><span>4</span> GROUP RIDES</div>
             <h3>Ride together</h3>
             <p>Start a group ride with a 6-letter code. Everyone shows on one live map, and push-to-talk voice notes keep the group in touch.</p>
           </div>
           <div class="step-card reveal d2">
-            <div class="step-num"><span>6</span> SOCIAL</div>
+            <div class="step-num"><span>5</span> SOCIAL</div>
             <h3>Feed, forums, chat</h3>
             <p>Share rides with photos, ask owners of your bike model in the forums, follow riders by QR code and message them directly. Badges and streaks for the long haul.</p>
           </div>
@@ -1031,7 +1027,7 @@
       <div class="container">
         <div class="section-head center reveal">
           <span class="eyebrow">THE REAL APP</span>
-          <h2 id="ui-title">Screens from the current beta.</h2>
+          <h2 id="ui-title">Screens from the app.</h2>
           <p class="lead">
             Two themes, Calming light and Carbon Mono dark, following your phone or set by hand. Every screen in English and বাংলা.
           </p>
@@ -1193,10 +1189,10 @@
        ============================================================ -->
     <section class="feedback-band pad" aria-labelledby="fb-title">
       <div class="container fb-inner reveal">
-        <span class="eyebrow">JOIN THE PILOT FLEET</span>
+        <span class="eyebrow">GET THE APP</span>
         <h2 id="fb-title">Built by a rider, for riders.</h2>
         <p class="lead">
-          ThrottleIQ is in a real-road beta on Android through Google Play testing. There is no public store listing yet. We're looking for riders in Bangladesh to test it, and contributors for code and Bangla review.
+          ThrottleIQ is free on Google Play for Android. Tell us what's missing, and help with code or Bangla review.
         </p>
         <div class="fb-pill-row">
           <span class="fb-pill">TSAL v1.1 SOURCE-AVAILABLE</span>
@@ -1204,8 +1200,8 @@
           <span class="fb-pill">ENGLISH + বাংলা</span>
         </div>
         <div class="fb-actions">
-          <a class="btn btn-primary btn-lg" href="/throttle-iq/install/">
-            Join the beta <span class="arw" aria-hidden="true">→</span>
+          <a class="btn btn-primary btn-lg play" href="https://play.google.com/store/apps/details?id=com.bft.throttleiq">
+            Get it on Google Play <span class="arw" aria-hidden="true">→</span>
           </a>
           <a class="btn btn-ghost btn-lg" href="https://github.com/blankframe-tech/ThrottleIQ" target="_blank" rel="noopener">
             View source on GitHub
@@ -1246,7 +1242,7 @@
               <span class="icon">+</span>
             </button>
             <div class="faq-ans">
-              Not yet. The detector is built and runs in shadow mode on beta phones so we can calibrate it on real rides, but it does not alert anyone. Don't rely on ThrottleIQ to call for help. What works today: the live location link, saved emergency contacts and the SafeQR medical card.
+              Not yet. The detector is built and runs in shadow mode so we can calibrate it on real rides, but it does not alert anyone. Don't rely on ThrottleIQ to call for help. What works today: the live location link, saved emergency contacts and the SafeQR medical card.
             </div>
           </div>
 
@@ -1290,7 +1286,7 @@
               <span class="icon">+</span>
             </button>
             <div class="faq-ans">
-              Not in the App Store yet. Android testers get ThrottleIQ through Google Play testing; the iPhone version is in private testing. <a href="/throttle-iq/install/">Ask to join</a>.
+              Not in the App Store yet. The Android app is free on <a class="play" href="https://play.google.com/store/apps/details?id=com.bft.throttleiq">Google Play</a>. For iPhone news, email <a href="mailto:hello@blankframe.tech?subject=ThrottleIQ%20for%20iPhone">hello@blankframe.tech</a>.
             </div>
           </div>
 
@@ -1323,7 +1319,7 @@
           </p>
           <div class="top-pill" style="font-size: .75rem;">
             <span class="pulse-dot"></span>
-            <span>ANDROID BETA</span>
+            <span>ON GOOGLE PLAY</span>
           </div>
         </div>
 
@@ -1351,7 +1347,7 @@
         <div class="footer-col">
           <h5>Navigation</h5>
           <ul class="footer-links">
-            <li><a href="/throttle-iq/install/">Get the app</a></li>
+            <li><a class="play" href="https://play.google.com/store/apps/details?id=com.bft.throttleiq">Get it on Google Play</a></li>
             <li><a href="/throttle-iq/crash/1/">Crash Report 001</a></li>
             <li><a href="/brand/throttle-iq/">Brand</a></li>
             <li><a href="https://www.blankframe.tech">Blankframe Tech Home</a></li>
@@ -1362,7 +1358,7 @@
       <div class="footer-bottom">
         <div>&copy; 2026 Blankframe Tech &middot; ThrottleIQ. Source-available under TSAL v1.1.</div>
         <div>
-          <a href="https://throttleiqfb.web.app/privacy.html" style="color: var(--on-dark-mute); margin-right: 1.2rem;">Privacy policy</a>
+          <a href="/throttle-iq/privacy/" style="color: var(--on-dark-mute); margin-right: 1.2rem;">Privacy policy</a>
           <a href="/throttle-iq/accdel.html" style="color: var(--on-dark-mute); margin-right: 1.2rem;">Data deletion</a>
           <a href="https://github.com/blankframe-tech/ThrottleIQ" target="_blank" rel="noopener" style="color: var(--on-dark-mute);">Source Code</a>
         </div>
@@ -1644,6 +1640,16 @@
     })();
   </script>
 
+  <script>
+    // ?c=<campaign> becomes the Play install referrer. Only [a-z0-9_] survives.
+    (function () {
+      var c = (new URLSearchParams(location.search).get('c') || '')
+        .toLowerCase().replace(/[^a-z0-9_]/g, '').slice(0, 40);
+      if (!c) return;
+      var links = document.querySelectorAll('a.play');
+      for (var i = 0; i < links.length; i++) links[i].href += '&referrer=utm_source%3D' + c;
+    })();
+  </script>
   <!-- GoatCounter Analytics (Privacy-friendly, 0 cookies) -->
   <script data-goatcounter="https://blankframe.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

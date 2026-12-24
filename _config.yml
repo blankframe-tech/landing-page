@@ -12,3 +12,5 @@ exclude:
   - products.json
   - "throttle-iq/new designs to be implemented later"
   - tools/nepal-viz
+  - intro/*.mov
+  - intro/*.md

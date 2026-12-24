@@ -3,3 +3,7 @@
 *.MOV
 *.HEIC
 shifa/research/panchgar/
+
+# private reference recording, never ship
+intro/*.mov
+intro/reference-*
