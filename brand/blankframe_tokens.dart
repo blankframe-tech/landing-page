@@ -74,6 +74,7 @@ abstract final class BfSpace {
 
 abstract final class BfMotion {
   static const ease = Cubic(0.22, 0.61, 0.36, 1);
+  static const easeOut = Cubic(0.22, 1, 0.36, 1);
   static const fast = Duration(milliseconds: 200);
   static const base = Duration(milliseconds: 300);
   static const slow = Duration(milliseconds: 650);

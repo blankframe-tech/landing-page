@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Which Bangladeshi Bike Are You? · BlankFrame AR</title>
+<meta name="description" content="On-device AR randomizer filter powered by suggest.bike data: open your mouth, blink, or tap to discover your Bangladeshi soul bike.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://www.blankframe.tech/ar/filter/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Which Bangladeshi Bike Are You? · BlankFrame AR">
+<meta property="og:description" content="Browser AR filter using on-device face tracking. Open your mouth, blink, or tap to spin.">
+<meta property="og:url" content="https://www.blankframe.tech/ar/filter/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlankFrame">
+<meta property="og:image" content="https://www.blankframe.tech/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/brand/tokens.css">
+
+<style>
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+
+  body {
+    margin: 0;
+    background: var(--bf-bg);
+    color: var(--bf-ink);
+    font: 15.5px/1.55 var(--bf-font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: var(--bf-space-6) var(--bf-space-4) var(--bf-space-12);
+  }
+
+  a { color: var(--bf-accent-text); }
+
+  button, .btn {
+    font: 600 14px var(--bf-font-display);
+    border-radius: var(--bf-radius-pill);
+    padding: 10px 16px;
+    min-height: 44px;
+    border: 1px solid var(--bf-line);
+    background: var(--bf-card);
+    color: var(--bf-ink);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: transform var(--bf-dur-fast) var(--bf-ease), background var(--bf-dur-fast) var(--bf-ease), border-color var(--bf-dur-fast) var(--bf-ease);
+  }
+  button:hover, .btn:hover { transform: translateY(-1px); }
+  button:disabled { opacity: 0.48; cursor: not-allowed; transform: none; }
+  button.primary, .btn.primary {
+    background: var(--bf-ink);
+    color: var(--bf-bg);
+    border-color: transparent;
+  }
+  button.recording {
+    background: #DC2626;
+    color: #FFFFFF;
+    border-color: transparent;
+  }
+  :focus-visible {
+    outline: 2px solid var(--bf-accent-text);
+    outline-offset: 2px;
+  }
+
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--bf-space-3);
+    flex-wrap: wrap;
+  }
+  .home {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--bf-ink);
+    text-decoration: none;
+    font: 700 15px var(--bf-font-display);
+  }
+  .top-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--bf-space-2);
+    flex-wrap: wrap;
+  }
+  .seg {
+    display: inline-flex;
+    border: 1px solid var(--bf-line);
+    border-radius: var(--bf-radius-pill);
+    padding: 3px;
+    background: var(--bf-card);
+  }
+  .seg button {
+    min-height: 32px;
+    padding: 4px 12px;
+    font: 500 12.5px var(--bf-font-body);
+    color: var(--bf-muted);
+    background: transparent;
+    border: 0;
+  }
+  .seg button[aria-pressed="true"] {
+    background: var(--bf-ink);
+    color: var(--bf-bg);
+  }
+
+  .hero {
+    margin: var(--bf-space-6) 0 var(--bf-space-4);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: var(--bf-space-4);
+    flex-wrap: wrap;
+  }
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--bf-accent-text);
+    margin: 0 0 6px;
+  }
+  h1 {
+    font-family: var(--bf-font-display);
+    font-size: clamp(1.75rem, 1.1rem + 2.8vw, 2.75rem);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    margin: 0;
+  }
+  .serif {
+    font-family: var(--bf-font-serif);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  .sub {
+    margin: 8px 0 0;
+    color: var(--bf-muted);
+    max-width: 58ch;
+  }
+
+  .notice {
+    background: var(--bf-card);
+    border: 1px solid var(--bf-line);
+    border-radius: var(--bf-radius-md);
+    padding: var(--bf-space-4);
+    margin-bottom: var(--bf-space-4);
+    box-shadow: var(--bf-shadow-card);
+  }
+  .notice p { margin: 0 0 var(--bf-space-3); }
+  .notice-actions { display: flex; gap: var(--bf-space-2); flex-wrap: wrap; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
+    gap: var(--bf-space-6);
+    align-items: start;
+  }
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; }
+  }
+
+  .stage-card {
+    background: var(--bf-card);
+    border: 1px solid var(--bf-line);
+    border-radius: var(--bf-radius-lg);
+    padding: var(--bf-space-3);
+    box-shadow: var(--bf-shadow-card);
+  }
+  .viewport {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    max-height: min(60dvh, 580px);
+    margin: 0 auto;
+    border-radius: var(--bf-radius-md);
+    overflow: hidden;
+    background: #090D16;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  .gate {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(9,13,22,0.78) 0%, rgba(9,13,22,0.94) 100%);
+    color: #F8FAFC;
+    padding: var(--bf-space-6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: var(--bf-space-3);
+  }
+  .gate h2 {
+    font-family: var(--bf-font-display);
+    font-size: 1.35rem;
+    margin: 0;
+  }
+  .gate p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #CBD5E1;
+    max-width: 38ch;
+  }
+  .gate-actions {
+    display: flex;
+    gap: var(--bf-space-2);
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 6px;
+  }
+  .gate .btn-dark {
+    background: rgba(255,255,255,0.1);
+    color: #F8FAFC;
+    border-color: rgba(255,255,255,0.22);
+  }
+  .gate .btn-accent {
+    background: #F97316;
+    color: #090D16;
+    border-color: transparent;
+  }
+
+  .hud-status {
+    margin: var(--bf-space-3) 0 0;
+    min-height: 1.5em;
+    font-size: 0.9rem;
+    color: var(--bf-muted);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .hud-status strong { color: var(--bf-ink); }
+
+  .controls {
+    display: flex;
+    gap: var(--bf-space-2);
+    flex-wrap: wrap;
+    margin-top: var(--bf-space-3);
+  }
+  .controls button { flex: 1 1 120px; }
+
+  .panel {
+    display: grid;
+    gap: var(--bf-space-4);
+  }
+  .box {
+    background: var(--bf-card);
+    border: 1px solid var(--bf-line);
+    border-radius: var(--bf-radius-md);
+    padding: var(--bf-space-4);
+    box-shadow: var(--bf-shadow-card);
+  }
+  .box h2 {
+    font-family: var(--bf-font-display);
+    font-size: 1.05rem;
+    margin: 0 0 var(--bf-space-3);
+  }
+
+  .triggers {
+    display: flex;
+    gap: var(--bf-space-2);
+    flex-wrap: wrap;
+  }
+  .chip-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 13px;
+    border-radius: var(--bf-radius-pill);
+    border: 1px solid var(--bf-line);
+    background: var(--bf-bg);
+    font-size: 13.5px;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+  }
+  .chip-toggle input { accent-color: var(--bf-accent-text); width: 16px; height: 16px; margin: 0; }
+
+  .meter-row {
+    margin-top: var(--bf-space-3);
+    display: grid;
+    gap: 8px;
+    font-size: 12.5px;
+    color: var(--bf-muted);
+  }
+  .meter {
+    display: grid;
+    grid-template-columns: 86px 1fr 38px;
+    align-items: center;
+    gap: 8px;
+  }
+  .meter-bar {
+    height: 7px;
+    border-radius: 999px;
+    background: var(--bf-line);
+    overflow: hidden;
+  }
+  .meter-bar > span {
+    display: block;
+    height: 100%;
+    width: var(--val, 0%);
+    background: var(--bf-accent);
+    transition: width 70ms linear;
+  }
+
+  .result-card {
+    display: grid;
+    gap: var(--bf-space-3);
+  }
+  .result-top {
+    display: flex;
+    gap: var(--bf-space-3);
+    align-items: center;
+  }
+  .result-thumb {
+    width: 84px;
+    height: 84px;
+    border-radius: 14px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 1px solid var(--bf-line);
+    background: #090D16;
+  }
+  .badge-pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 3px 10px;
+    border-radius: var(--bf-radius-pill);
+    background: var(--bf-bg);
+    border: 1px solid var(--bf-line);
+    color: var(--bf-accent-text);
+  }
+  .result-name {
+    font-family: var(--bf-font-display);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 4px 0 2px;
+  }
+  .result-specs {
+    font-size: 13px;
+    color: var(--bf-muted);
+  }
+  .result-roast {
+    margin: 0;
+    color: var(--bf-ink-soft);
+  }
+  .result-links {
+    display: flex;
+    gap: var(--bf-space-2);
+    flex-wrap: wrap;
+  }
+
+  details summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-family: var(--bf-font-display);
+  }
+  .tune-grid {
+    margin-top: var(--bf-space-3);
+    display: grid;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--bf-muted);
+  }
+  .tune-grid label { display: grid; gap: 4px; }
+  .tune-grid input[type="range"] { width: 100%; accent-color: var(--bf-accent-text); }
+
+  dialog {
+    border: 1px solid var(--bf-line);
+    border-radius: var(--bf-radius-lg);
+    background: var(--bf-card);
+    color: var(--bf-ink);
+    padding: 0;
+    max-width: min(760px, 94dvw);
+    max-height: 86dvh;
+    box-shadow: var(--bf-shadow-pill);
+  }
+  dialog::backdrop {
+    background: rgba(9, 13, 22, 0.62);
+    backdrop-filter: blur(4px);
+  }
+  .dlg-head {
+    position: sticky;
+    top: 0;
+    background: var(--bf-card);
+    border-bottom: 1px solid var(--bf-line);
+    padding: var(--bf-space-4) var(--bf-space-6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--bf-space-3);
+    z-index: 2;
+  }
+  .dlg-head h2 { margin: 0; font-family: var(--bf-font-display); font-size: 1.2rem; }
+  .dlg-body {
+    padding: var(--bf-space-4) var(--bf-space-6) var(--bf-space-6);
+    overflow: auto;
+    max-height: calc(86dvh - 72px);
+  }
+  .garage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+    gap: var(--bf-space-3);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .garage-item {
+    border: 1px solid var(--bf-line);
+    border-radius: var(--bf-radius-md);
+    padding: 10px;
+    background: var(--bf-bg);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .garage-item img {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 12px;
+    object-fit: cover;
+    background: #090D16;
+  }
+  .garage-item h3 {
+    margin: 0;
+    font-family: var(--bf-font-display);
+    font-size: 0.96rem;
+  }
+  .garage-item p {
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--bf-muted);
+    flex: 1;
+  }
+
+  footer {
+    margin-top: var(--bf-space-12);
+    padding-top: var(--bf-space-6);
+    border-top: 1px solid var(--bf-line);
+    color: var(--bf-muted);
+    font-size: 0.86rem;
+    display: flex;
+    justify-content: space-between;
+    gap: var(--bf-space-3);
+    flex-wrap: wrap;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="home" href="/">
+      <img src="/favicon.svg" width="26" height="26" alt="">
+      <span>BlankFrame · AR Lab</span>
+    </a>
+    <div class="top-actions">
+      <select id="pack-select" aria-label="Select filter pack" hidden></select>
+      <button type="button" id="open-garage"><span>All Bikes (<span id="bike-count">20</span>)</span></button>
+      <div class="seg" role="group" aria-label="Theme">
+        <button type="button" data-set-theme="" aria-pressed="true">Auto</button>
+        <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+        <button type="button" data-set-theme="dark" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <p class="eyebrow" id="pack-brand">suggest.bike × BlankFrame WebAR</p>
+        <h1 id="pack-title">Which Bangladeshi <span class="serif">bike</span> are you?</h1>
+        <p class="sub" id="pack-sub">Head-tracked AR randomizer running locally in your browser. Open your mouth, blink, or tap to roll your motorcycle destiny.</p>
+      </div>
+    </div>
+
+    <section id="inapp" class="notice" aria-label="External browser prompt" hidden>
+      <p><strong>Opened inside Facebook, Instagram, or Messenger?</strong> In-app browsers often block the camera. Open this page in Chrome or Safari to spin with your camera.<br>
+      <span lang="bn">ইন-অ্যাপ ব্রাউজারে ক্যামেরা না চললে Chrome বা Safari-তে খুলুন।</span></p>
+      <div class="notice-actions">
+        <a id="open-chrome" class="btn primary" hidden>Open in Chrome</a>
+        <button type="button" id="copy-link">Copy link</button>
+        <span id="ios-hint" hidden>On iPhone: tap &bull;&bull;&bull; then Open in Browser.</span>
+      </div>
+    </section>
+
+    <div class="layout">
+      <section class="stage-card" aria-label="Camera filter preview">
+        <div class="viewport">
+          <canvas id="stage" width="720" height="960" aria-label="Live AR bike randomizer preview"></canvas>
+
+          <div id="gate" class="gate">
+            <h2>On-device face tracking</h2>
+            <p>Your video stays strictly on your phone — nothing is uploaded. Self-hosted MediaPipe Face Landmarker runs locally in the browser.</p>
+            <p lang="bn">ভিডিও শুধু আপনার ফোনেই প্রসেস হয়; কোথাও পাঠানো হয় না।</p>
+            <div class="gate-actions">
+              <button type="button" id="btn-start-cam" class="btn-accent">Start Camera</button>
+              <button type="button" id="btn-demo-mode" class="btn-dark">Try Without Camera</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-status" role="status" aria-live="polite">
+          <span id="status-text">Choose Camera or Demo Mode to begin.</span>
+          <strong id="perf-text"></strong>
+        </div>
+
+        <div class="controls">
+          <button type="button" id="btn-spin" class="primary" disabled>Spin Oracle</button>
+          <button type="button" id="btn-snap" disabled>Save Photo</button>
+          <button type="button" id="btn-record" disabled>Record 5s Clip</button>
+        </div>
+      </section>
+
+      <aside class="panel" aria-label="Controls and result">
+        <section class="box" aria-labelledby="triggers-h">
+          <h2 id="triggers-h">Spin Triggers</h2>
+          <div class="triggers">
+            <label class="chip-toggle"><input type="checkbox" id="trig-mouth" checked> Open mouth</label>
+            <label class="chip-toggle"><input type="checkbox" id="trig-blink"> Blink / wink</label>
+            <label class="chip-toggle"><input type="checkbox" id="trig-sound" checked> Sound SFX</label>
+          </div>
+          <div class="meter-row" aria-label="Live expression meters">
+            <div class="meter">
+              <span>Mouth open</span>
+              <div class="meter-bar"><span id="meter-mouth" style="--val: 0%;"></span></div>
+              <span id="val-mouth">0%</span>
+            </div>
+            <div class="meter">
+              <span>Eye blink</span>
+              <div class="meter-bar"><span id="meter-blink" style="--val: 0%;"></span></div>
+              <span id="val-blink">0%</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="box result-card" aria-labelledby="result-h">
+          <h2 id="result-h">Your Rolled Bike</h2>
+          <div id="result-empty">
+            <p class="result-roast">Spin the oracle to match your aura to one of Bangladesh&rsquo;s most iconic motorcycles.</p>
+          </div>
+          <div id="result-body" hidden>
+            <div class="result-top">
+              <img id="res-img" class="result-thumb" src="" alt="" width="84" height="84">
+              <div>
+                <span id="res-badge" class="badge-pill"></span>
+                <div id="res-name" class="result-name"></div>
+                <div id="res-specs" class="result-specs"></div>
+              </div>
+            </div>
+            <p id="res-roast" class="result-roast"></p>
+            <div class="result-links">
+              <a id="res-suggest" class="btn primary" href="https://suggest.bike" target="_blank" rel="noopener" hidden>Real specs on suggest.bike &rarr;</a>
+              <button type="button" id="btn-respin">Spin Again</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="box">
+          <details id="tune-panel">
+            <summary>Tuning &amp; Pipeline</summary>
+            <div class="tune-grid">
+              <label>Card height above head
+                <input type="range" id="tune-offset" min="0.55" max="1.20" step="0.02" value="0.84">
+              </label>
+              <label>Card size
+                <input type="range" id="tune-scale" min="1.05" max="1.95" step="0.02" value="1.52">
+              </label>
+              <div>
+                <button type="button" id="tune-reset">Reset placement</button>
+              </div>
+              <p style="margin:0;">Built from one shared pack pipeline exporting to <strong>WebAR</strong>, <strong>Snapchat EasyLens CLI</strong>, and <strong>TikTok EffectHouse AI</strong>. <button type="button" id="open-privacy" style="min-height:auto;padding:2px 8px;font-size:12px;">Attributions &amp; Privacy</button></p>
+            </div>
+          </details>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <span>&copy; <span id="year"></span> BlankFrame Technologies · Data &amp; bike photos from <a href="https://suggest.bike" target="_blank" rel="noopener">suggest.bike</a></span>
+    <span><a href="/">Home</a> &middot; <a href="/experiments/">Lab</a> &middot; <a href="/privacy/">Privacy</a></span>
+  </footer>
+</div>
+
+<video id="cam" playsinline muted hidden></video>
+
+<dialog id="garage-dialog" closedby="any" aria-labelledby="garage-title">
+  <div class="dlg-head">
+    <h2 id="garage-title">Bangladeshi Bikes in This Filter</h2>
+    <form method="dialog"><button type="submit">Close</button></form>
+  </div>
+  <div class="dlg-body">
+    <ul id="garage-grid" class="garage-grid"></ul>
+  </div>
+</dialog>
+
+<dialog id="privacy-dialog" closedby="any" aria-labelledby="privacy-title">
+  <div class="dlg-head">
+    <h2 id="privacy-title">On-Device Privacy &amp; Photo Attributions</h2>
+    <form method="dialog"><button type="submit">Close</button></form>
+  </div>
+  <div class="dlg-body">
+    <p>Face tracking uses MediaPipe Face Landmarker hosted directly on <code>blankframe.tech</code>. Camera video is processed in-browser and never sent to any server.</p>
+    <h3>Motorcycle Photo Credits (Wikimedia Commons via suggest.bike)</h3>
+    <ul id="attr-list"></ul>
+  </div>
+</dialog>
+
+<script type="module" src="./filter.js"></script>
+
+<!-- GoatCounter Analytics (Privacy-friendly, 0 cookies) -->
+<script data-goatcounter="https://blankframe.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

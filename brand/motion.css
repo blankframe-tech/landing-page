@@ -1,0 +1,63 @@
+/* BlankFrame motion layer, linked by every page on the site.
+   Recipes adapted from transitions.dev (page side-by-side, texts reveal, accordion).
+   Reads the --bf-* motion tokens from /brand/tokens.css; the fallbacks carry the same values
+   for pages that don't link it. Movement only runs with prefers-reduced-motion: no-preference. */
+
+/* Page to page: same-origin navigations fade the old page and settle the new one in.
+   Both pages must link this file. Unsupported browsers navigate instantly as before. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+
+  ::view-transition-old(root) {
+    animation: bf-page-out var(--bf-dur-fast, 200ms) var(--bf-ease, cubic-bezier(0.22, 0.61, 0.36, 1)) both;
+  }
+  ::view-transition-new(root) {
+    animation: bf-page-in var(--bf-dur-base, 300ms) var(--bf-ease-out, cubic-bezier(0.22, 1, 0.36, 1)) both;
+  }
+
+  /* The floating nav pill holds still while the page changes under it */
+  .nav-shell { view-transition-name: bf-nav; }
+}
+
+@keyframes bf-page-out { to { opacity: 0; } }
+@keyframes bf-page-in { from { opacity: 0; translate: 0 8px; filter: blur(3px); } }
+
+/* .bf-rise: the children of a hero land one after another on load (texts reveal).
+   Up to six children are staggered 60ms apart. */
+@media (prefers-reduced-motion: no-preference) {
+  .bf-rise > * { animation: bf-rise 650ms var(--bf-ease-out, cubic-bezier(0.22, 1, 0.36, 1)) backwards; }
+  .bf-rise > :nth-child(2) { animation-delay: 60ms; }
+  .bf-rise > :nth-child(3) { animation-delay: 120ms; }
+  .bf-rise > :nth-child(4) { animation-delay: 180ms; }
+  .bf-rise > :nth-child(5) { animation-delay: 240ms; }
+  .bf-rise > :nth-child(n + 6) { animation-delay: 300ms; }
+}
+
+@keyframes bf-rise { from { opacity: 0; translate: 0 14px; filter: blur(4px); } }
+
+/* .bf-reveal: a block fades and rises as it scrolls into view (scroll-driven, no JS).
+   Where scroll-driven animations are unsupported the block is simply shown. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .bf-reveal {
+      animation: bf-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+
+/* details.bf-acc: accordion items slide open and shut instead of snapping */
+details.bf-acc::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+details.bf-acc:not([open])::details-content { block-size: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  details.bf-acc::details-content {
+    transition: block-size 350ms var(--bf-ease-out, cubic-bezier(0.22, 1, 0.36, 1)), content-visibility 350ms;
+    transition-behavior: allow-discrete;
+  }
+}
