@@ -13,3 +13,4 @@ exclude:
   - tools/nepal-viz
   - intro/*.mov
   - intro/*.md
+  - shifa/data/Shifa_cv_BRAC_EDU.pdf
