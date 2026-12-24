@@ -73,5 +73,5 @@ The home page's copy, colors and layout all live in `index.html`. The key spots:
 - No JS framework or build tool, so GitHub Pages needs no configuration.
 - Respects `prefers-reduced-motion` (disables the cursor-parallax frame and
   scroll fade-ups) and keeps visible focus outlines for keyboard navigation.
-- Fonts (Space Grotesk + Inter) load from Google Fonts via CDN; everything
+- Fonts (Inter Tight, Inter and Instrument Serif) load from Google Fonts via CDN; everything
   else is self-contained.
