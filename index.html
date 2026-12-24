@@ -379,6 +379,7 @@
     gap: 32px;
     align-items: stretch;
   }
+  .split-solo{ grid-template-columns: minmax(0, 1fr); }
   .split .section-h{ font-size: clamp(1.8rem, 3.2vw, 2.5rem); }
   @media (max-width: 900px){
     .split{ grid-template-columns: minmax(0, 1fr); gap: 24px; }
@@ -986,7 +987,7 @@
       <a href="#clients">Clients</a>
       <a href="/web/">Web &amp; brand</a>
       <a href="/teach/ai-coding/">Teach</a>
-      <a href="#newsletter">Newsletter</a>
+      <!-- <a href="#newsletter">Newsletter</a> -->
     </div>
     <a class="btn" href="mailto:hello@blankframe.tech">Get in touch</a>
   </nav>
@@ -1055,7 +1056,7 @@
         <div class="prod-body">
           <div class="prod-meta"><span class="focus-num">01</span><span class="focus-tag">Mobility</span></div>
           <h3>ThrottleIQ</h3>
-          <p class="desc">Ride recording with a riding score, maintenance by the kilometre, rider places and group rides. Offline-first, in English and বাংলা.</p>
+          <p class="desc">Ride recording with a riding score, maintenance by the kilometre, a places directory and group rides. Offline-first, in English and বাংলা.</p>
           <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> On Google Play</span><span class="prod-go">See ThrottleIQ</span></div>
         </div>
       </a>
@@ -1163,14 +1164,14 @@
 
       <a class="prod" href="/reserve-my-tokens/">
         <div class="demo d-rmt" aria-hidden="true">
-          <div class="pool"><span>shared pool</span><b>1.2M</b><span>tokens</span></div>
-          <div class="flows"><span class="in">+ contribute</span><span class="out">&minus; borrow</span><span class="give">&hearts; donate</span></div>
+          <div class="pool"><span>empty answer</span><b>64</b><span>tokens paid</span></div>
+          <div class="flows"><span class="in">ledger balanced</span><span class="give">receipt signed</span><span class="out">claim false</span></div>
         </div>
         <div class="prod-body">
           <div class="prod-meta"><span class="focus-num">09</span><span class="focus-tag">AI infra</span></div>
           <h3>ReserveMyTokens</h3>
-          <p class="desc">A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source.</p>
-          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Concept</span><span class="prod-go">View preview</span></div>
+          <p class="desc">A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves.</p>
+          <div class="prod-foot"><span class="status-chip" data-product="reserve-my-tokens"><span class="dot" aria-hidden="true"></span> Archived</span><span class="prod-go">Read the post-mortem</span></div>
         </div>
       </a>
 
@@ -1183,6 +1184,21 @@
           <h3>AI Coding for Software Engineers</h3>
           <p class="desc">A free, open course in English and Bangla: plan, test and review what a coding agent writes, and get real work out of free and low-cost models.</p>
           <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Lessons 1&ndash;2 out</span><span class="prod-go">Start lesson 1</span></div>
+        </div>
+      </a>
+
+      <a class="prod" href="/cases/kestra/">
+        <div class="demo d-bij" aria-hidden="true">
+          <div class="bij-in mono">rollout 50 &rarr; 100%</div>
+          <div class="bij-arrow">&darr;</div>
+          <div class="bij-out">HIGH risk</div>
+          <span class="demo-note">The owner gets a Slack mention.</span>
+        </div>
+        <div class="prod-body">
+          <div class="prod-meta"><span class="focus-tag">Case study</span></div>
+          <h3>Kestra, open source</h3>
+          <p class="desc">Two blueprints and a plugin fix, merged into the Kestra project: Firestore settings get a Git history, and an AI agent reviews each change.</p>
+          <div class="prod-foot"><span class="status-chip"><span class="dot" aria-hidden="true"></span> Merged upstream</span><span class="prod-go">Read the case</span></div>
         </div>
       </a>
 
@@ -1367,9 +1383,9 @@
     </div>
   </section>
 
-  <!-- CLIENTS | NEWSLETTER -->
+  <!-- CLIENTS -->
   <section class="tight">
-    <div class="wrap split stretch">
+    <div class="wrap split stretch split-solo">
       <div id="clients">
         <span class="label-chip reveal">Clients</span>
         <h2 class="section-h reveal d1">People we've <span class="dim">worked with.</span></h2>
@@ -1411,6 +1427,7 @@
         </div>
       </div>
 
+      <!-- NEWSLETTER: hidden until the Substack exists. To bring it back, uncomment this, the nav link and the paragraph in /privacy/, drop split-solo above, and re-add it to llms.txt and llms-full.txt (git log).
       <div id="newsletter" class="news-card">
         <span class="label-chip">Newsletter</span>
         <h2 class="section-h">Build notes, <span class="dim">straight from the</span> <span class="serif-accent">workbench.</span></h2>
@@ -1424,6 +1441,7 @@
           <a class="btn" href="https://blankframe.substack.com/subscribe" rel="noopener">Subscribe on Substack</a>
         </div>
       </div>
+      -->
     </div>
   </section>
 

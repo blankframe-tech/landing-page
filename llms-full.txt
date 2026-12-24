@@ -13,16 +13,20 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 - [AI Coding for Software Engineers](https://www.blankframe.tech/teach/ai-coding/): Free, open course by Abrar Masud Nafiz on coding with AI agents without vibe coding: plan, test and review what the agent writes, get real work out of free and low-cost models, and take it to production. Ten modules and a capstone; lessons 1 (the six-step loop) and 2 (token costs, with a calculator) published, the rest outlined. A paid six-week cohort adds code review; dates and price not set.
 - [AI Coding for Software Engineers, in Bangla](https://www.blankframe.tech/teach/ai-coding-bn/): The same course and lessons in Bangla.
 
+## Case studies
+
+- [Kestra](https://www.blankframe.tech/cases/kestra/): Three merged open-source changes to the Kestra orchestrator (October 2026): a blueprint that snapshots Firestore collections to Git, a blueprint where an AI agent reviews each change and alerts owners in Slack, and a plugin-gcp fix that adds the document ID to Firestore Query rows. A fourth change, masking secret-looking values, was not merged.
+
 ## Products and tools
 
-- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, rider places and group rides, in English and Bangla. Free on Google Play (Android).
-- [Install ThrottleIQ](https://www.blankframe.tech/throttle-iq/install/): How to ask to join ThrottleIQ's private Android and iPhone testing.
+- [ThrottleIQ](https://www.blankframe.tech/throttle-iq/): Offline-first motorcycle app: ride recording with a riding score, maintenance by the kilometre, a places directory and group rides, in English and Bangla. Free on Google Play (Android).
+- [Install ThrottleIQ](https://www.blankframe.tech/throttle-iq/install/): Install page for riders, in English and Bangla: free on Google Play for Android, no ads; not on the App Store yet.
 - [MacBook Pre-Purchase Checker](https://www.blankframe.tech/mac-check/): Field inspection guide, hardware testers, model benchmarks and a cash negotiation calculator for buying used MacBooks in Bangladesh. Live tool.
 - [Bijoy to Unicode](https://www.blankframe.tech/tools/bijoy-to-unicode/): Converts Bijoy (SutonnyMJ) Word files to Unicode Bangla in the browser; files are never uploaded. Live tool.
 - [Taka Note Check](https://www.blankframe.tech/tools/taka-check/): Feel-tilt-hold checklist for spotting fake new-series ৳1000, ৳100, ৳50 and ৳20 notes, from Bangladesh Bank's guide. English and Bangla. Live tool.
 - [TRACON](https://www.blankframe.tech/tracon/): Local, read-only radar for Claude Code and Antigravity sessions on a Mac; flags sessions waiting on you and two sessions editing the same file. Beta, macOS.
 - [PoreDekho VTO](https://www.blankframe.tech/poredekho-vto/): Phone-camera try-on for earrings and necklaces in the browser, for Bangladeshi online jewellery sellers. Free pilot.
-- [ReserveMyTokens](https://www.blankframe.tech/reserve-my-tokens/): A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. Concept.
+- [ReserveMyTokens](https://www.blankframe.tech/reserve-my-tokens/): A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves. Archived; the page is the post-mortem.
 
 ## Research
 
@@ -37,6 +41,7 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 
 - [The lab](https://www.blankframe.tech/experiments/): Early work that hasn't earned a spot with the products yet; new ideas start here.
 - [FretGPS](https://www.blankframe.tech/fret-gps/): A positioning system for the guitar fretboard: which string and fret every note came from, bends and mutes, as a live fret map. Idea stage; the phone-only experiment is built and measured.
+- [BD Soul Bike AR](https://www.blankframe.tech/ar/filter/): On-device face-tracked AR randomizer powered by suggest.bike: open your mouth, blink, or tap to discover which Bangladeshi bike you are. Camera video is processed in the browser and never uploaded. Lab demo.
 - [Indriyo](https://www.blankframe.tech/indriyo/): Rear blind-spot and closing-vehicle warnings for motorcyclists from a tail camera. Archived lab project: a lab benchmark, not shipped.
 - [ITL_Reserver](https://www.blankframe.tech/itl-reserver/): Agentic coordination for the Intelligent Labs network. Concept, coming soon.
 - [Protiti](https://www.blankframe.tech/brand/protiti/): Research prototype evidence vault for women facing online harassment in Bangladesh (DKC Fellowship 2026). Not for real use; this page describes its design.
@@ -50,7 +55,6 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 ## Contact
 
 - [Email](mailto:hello@blankframe.tech): hello@blankframe.tech, for work enquiries and corrections.
-- [Newsletter](https://blankframe.substack.com/subscribe): Build notes on Substack: new products and how they're built. Four emails a month at most.
 - [GitHub](https://github.com/blankframe-tech): The blankframe-tech organisation.
 - [LinkedIn](https://www.linkedin.com/in/abraar3/): Linked from the site footer.
 
@@ -81,9 +85,9 @@ Topics: Agentic workflows · Embedded systems · On-device LLMs · Ambient intel
 
 ### Portfolio: What we're building.
 
-Products in beta, live tools and lab work. 11 projects.
+Products in beta, live tools and lab work. 12 projects.
 
-- **01 · Mobility · [ThrottleIQ](/throttle-iq/)**: Ride recording with a riding score, maintenance by the kilometre, rider places and group rides. Offline-first, in English and বাংলা. Status: on Google Play (Android).
+- **01 · Mobility · [ThrottleIQ](/throttle-iq/)**: Ride recording with a riding score, maintenance by the kilometre, a places directory and group rides. Offline-first, in English and বাংলা. Status: on Google Play (Android).
 - **02 · Diagnostic · [MacBook Pre-Purchase Checker](/mac-check/)**: Field inspection guide, hardware stress testers, model benchmarks and a cash negotiation calculator for the BD market. Status: Live tool.
 - **03 · Open research · [r1_Fuel](/research/r1_Fuel/)**: Open research on the 21 September 2026 Tk 20/litre fuel hike: a sourced impact analysis, five costed study designs and a 3,883-article discourse corpus. Status: Seeking collaborators.
 - **04 · Utility · [Bijoy to Unicode](/tools/bijoy-to-unicode/)**: Turns Bijoy-encoded Word files into Unicode Bangla in your browser. Files are never uploaded. Status: Live tool.
@@ -91,8 +95,11 @@ Products in beta, live tools and lab work. 11 projects.
 - **06 · Developer tool · [TRACON](/tracon/)**: Air traffic control for your AI coding agents: a local, read-only radar for Claude Code and Antigravity sessions that flags who's waiting on you. Status: Beta.
 - **07 · Retail · [PoreDekho VTO](/poredekho-vto/)**: Phone-camera try-on for earrings and necklaces, in the browser. Testing with Bangladeshi online jewellery sellers. Status: Free pilot.
 - **08 · Music R&D · [FretGPS](/fret-gps/)**: A positioning system for your fretboard: which string and fret every note came from, bends and mutes, as a live fret map. Status: Idea stage.
-- **09 · AI infra · [ReserveMyTokens](/reserve-my-tokens/)**: A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. Status: Concept.
+- **09 · AI infra · [ReserveMyTokens](/reserve-my-tokens/)**: A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves. Status: Archived.
+- **10 · Teaching · [AI Coding for Software Engineers](/teach/ai-coding/)**: A free, open course in English and Bangla: plan, test and review what a coding agent writes, and get real work out of free and low-cost models. Status: Lessons 1–2 out.
+- **Case study · [Kestra, open source](/cases/kestra/)**: Two blueprints and a plugin fix, merged into the Kestra project: Firestore settings get a Git history, and an AI agent reviews each change. Status: Merged upstream.
 - **Experiments · [The lab](/experiments/)**: Early work that hasn't earned a spot up front yet. Everything new starts here and graduates to products once it matures. Status: Early-stage.
+- **WebAR · [BD Soul Bike AR](/ar/filter/)**: On-device face-tracked AR randomizer powered by suggest.bike: open your mouth, blink, or tap to discover which Bangladeshi bike you are. Status: Lab demo.
 - **Lab (archived) · [Indriyo (ইন্দ্রিয়)](/indriyo/)**: Rear blind-spot and closing-vehicle warnings for motorcyclists, from a tail camera. A lab benchmark on recorded dashcam clips. Status: Not shipped.
 
 From our collaborators:
@@ -135,21 +142,64 @@ A future where intelligent systems quietly coordinate in the background — so p
 - [NJN Perio and Implant Center](https://njndental.com/)
 - [Farzana Reza Shifa](https://farzana.sch.ac/)
 
-### Newsletter: Build notes, straight from the workbench.
-
-Cool updates only: new products as they ship, and how they're built. Architecture, trade-offs and the parts that broke. Written for developers.
-
-- 4 emails a month, max
-- New products + their architecture
-- No spam, unsubscribe anytime
-
-[Subscribe on Substack](https://blankframe.substack.com/subscribe)
-
 ### Let's build the invisible.
 
 If quiet, dependable systems are your kind of thing, tell us what you want built. [hello@blankframe.tech](mailto:hello@blankframe.tech)
 
 Footer: © BlankFrame Technologies · [GitHub](https://github.com/blankframe-tech) · [LinkedIn](https://www.linkedin.com/in/abraar3/) · [Privacy](/privacy/) · [Brand](/brand/)
+
+---
+
+## Kestra case study (/cases/kestra/)
+
+URL: https://www.blankframe.tech/cases/kestra/
+
+# Kestra
+
+Three merged changes to an open-source orchestrator. Settings kept in Firestore have no history: change a value in the console and the old one is gone. These changes to [Kestra](https://github.com/kestra-io/kestra) keep that history in Git and have an AI agent read it.
+
+[AI review blueprint](https://kestra.io/blueprints/firestore-snapshot-ai-change-review) · [Snapshot blueprint](https://kestra.io/blueprints/firestore-collection-git-snapshot) · [plugin-gcp v2.16.3](https://github.com/kestra-io/plugin-gcp/releases/tag/v2.16.3)
+
+Contributed by [Abrar Masud Nafiz](/abraar/), founder of BlankFrame. This page is ours; Kestra didn't write or endorse it.
+
+### What was built
+
+- **1 · Nightly snapshots**: A flow that reads small Firestore collections every night and commits them to Git, one JSON line per document. Edit one field in the console and the next commit is a one-line diff. No change, no commit. If a run fails, it posts to Slack.
+- **2 · AI change review**: When a snapshot lands, a Gemini agent explains each changed document and rates it HIGH, MEDIUM or LOW. The review goes to Slack and mentions the collection's owner next to each HIGH change.
+- **3 · The missing ID**: Kestra's Firestore `Query` task returned documents without their IDs, so you couldn't tell which document a row came from. Now every row carries the ID.
+
+### From workaround to fix
+
+The first blueprint had to read Firestore with a short Python script, because the built-in task left out the document ID. We [reported the gap](https://github.com/kestra-io/plugin-gcp/issues/750), then fixed it in the plugin. The same row, before and after:
+
+```
+before  {"enabled": true, "rollout_percent": 100}
+after   {"_id": "dark_mode", "enabled": true, "rollout_percent": 100}
+```
+
+A document that already has its own `_id` field keeps that value. A Kestra maintainer added the final tweaks before merging, and the fix shipped the same day in plugin-gcp v2.16.3.
+
+### How it was tested
+
+Both flows ran on Kestra 2.0.7 against a real Firebase project; the review also ran against a real Slack workspace.
+
+- Changed one field: A one-line diff in the next commit
+- Ran the snapshot with no changes: No commit
+- Raised a rollout from 50 to 100%: Rated HIGH, owner mentioned in Slack
+- Cut a monthly price from 499 to 49: Rated HIGH, owner mentioned in Slack
+- Raised a rollout from 0 to 5%: Rated MEDIUM, nobody mentioned
+- Used a wrong project ID or repository URL: The run failed and the alert fired
+
+### The record
+
+Every pull request is public, including the one that didn't make it.
+
+- [blueprints #4825](https://github.com/kestra-io/blueprints/pull/4825): Firestore snapshots to Git. Merged 29 October 2026
+- [plugin-gcp #760](https://github.com/kestra-io/plugin-gcp/pull/760): Document ID in Firestore `Query` rows. Merged 30 October 2026
+- [blueprints #4940](https://github.com/kestra-io/blueprints/pull/4940): AI review of each change, with Slack alerts. Merged 30 October 2026
+- [blueprints #4991](https://github.com/kestra-io/blueprints/pull/4991): Mask secret-looking values before the review. Not merged, closed 14 December 2026
+
+If you use the review flow: it sends the changed values to Gemini and can repeat them in Slack. The masking change was closed before we finished the end-to-end run the maintainers asked for, so keep passwords and API keys out of the collections you snapshot.
 
 ---
 
@@ -253,7 +303,7 @@ Machine memory for motorcycles · Offline-first
 
 # Every car has a black box. Now your motorcycle does too.
 
-Cars get trip computers and service reminders. Riders get guesswork. ThrottleIQ turns your phone into your motorcycle's memory: background GPS plus motion sensors read 20 times a second, a riding score for every ride, maintenance tracked by the kilometre, and a directory of fuel stations, garages and parts shops. It works offline, in English and বাংলা.
+Cars get trip computers and service reminders. Riders get guesswork. ThrottleIQ turns your phone into your motorcycle's memory: background GPS plus motion sensors read 20 times a second, a riding score for every ride, maintenance tracked by the kilometre, and fuel stations, garages and parts shops around Dhaka. It works offline, in English and বাংলা.
 
 [Get it on Google Play](/throttle-iq/install/)
 
@@ -279,7 +329,7 @@ If a rider goes down on an empty road, the first question is where they are and 
 
 - Live location link: share it from the ride screen. Family see your position in any browser, no app or account needed, and you can stop sharing at any time.
 - SafeQR: a QR with your blood group, allergies, conditions, medications and first emergency contact. Any phone camera reads it.
-- Crash detection, in testing: calibration data is collected only if a rider turns that on in Settings. Alerts come after it is proven on real rides.
+- Crash detection, in testing: the detector runs in shadow mode to collect calibration data. Alerts come after it is proven on real rides.
 
 ### More than a ride log.
 
@@ -287,7 +337,7 @@ Five tabs: Social, Places, Record, Rides and Garage. Don't want some of it? Sett
 
 1. Year in review (new): total distance, ride time, your busiest month and the change on last year, with your favourite bike. Share it as a 9:16 image.
 2. Replay and import (new): watch a ride play back on the map. Bring old rides in from GPX, and mark a trip as "not a motorcycle ride" to keep your stats clean.
-3. Fuel, garages, parts: a directory riders can rate, with tags like octane 95 or puncture repair. Saved places work offline, and nearby places show on the ride map.
+3. Fuel, garages, parts: a directory around Dhaka with tags like octane 95 or puncture repair. Saved places work offline, and nearby places show on the ride map.
 4. Group rides: start a group ride with a 6-letter code. Everyone shows on one live map, and push-to-talk voice notes keep the group in touch.
 5. Social: share rides with photos, ask owners of your bike model in the forums, follow riders by QR code and message them directly. Badges and streaks for the long haul.
 
@@ -328,7 +378,7 @@ In the cloud (Firebase and Cloudinary):
 
 ### Built by a rider, for riders.
 
-ThrottleIQ is free on Google Play for Android. We're looking for feedback from riders in Bangladesh, and contributors for code and Bangla review.
+ThrottleIQ is free on Google Play for Android. Tell us what's missing, and help with code or Bangla review.
 
 TSAL v1.1 source-available · 2,500+ automated tests · English + বাংলা
 
@@ -346,7 +396,7 @@ TSAL v1.1 source-available · 2,500+ automated tests · English + বাংল�
 
 **How do I delete my data?** In the app: Settings → Delete account. Your sign-in and the data on your phone go at once, and we remove your cloud data by hand within 30 days. You can also [send a deletion request](/throttle-iq/accdel.html). No ride data is sold to insurers or advertisers.
 
-**Is there an iPhone version?** Not in the App Store yet. Android riders get ThrottleIQ on Google Play; the iPhone version is in private testing. [Install](/throttle-iq/install/).
+**Is there an iPhone version?** Not in the App Store yet. The Android app is free on [Google Play](/throttle-iq/install/). For iPhone news, email hello@blankframe.tech.
 
 **Can I use it only for maintenance?** Yes. Settings → Advanced → Your ThrottleIQ can turn off the community (or keep forums only), Places, or ride tracking. With tracking off, ThrottleIQ is a maintenance-only app that never uses your location.
 
@@ -354,7 +404,15 @@ TSAL v1.1 source-available · 2,500+ automated tests · English + বাংল�
 
 URL: https://www.blankframe.tech/throttle-iq/install/
 
-Ride tracking, maintenance and riding buddies, built for Bangladesh. ThrottleIQ isn't public on Google Play or the App Store yet; the Android and iPhone versions are in private testing. To join, [ask on GitHub](https://github.com/blankframe-tech/ThrottleIQ/issues).
+Your bike's service book and ride recorder. Made in Bangladesh. Android · Free · No ads · English and Bangla. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.bft.throttleiq)
+
+- A service book for your bike: See what is due next, by kilometres or by date. Log services at any garage, with the bill. Get reminded before your tax token or insurance runs out.
+- Rides record with no signal: Every ride is saved on your phone first: route, distance, speed, and time moving or stopped.
+- Fuel and running costs: Log fill-ups to see km per litre and what each kilometre costs you.
+- Live link for family: Share a link and they see where you are in any browser, no app needed. You start it and you can stop it.
+- Riders, places and forums: Find fuel stops, garages and parts shops, and ask owners of your bike model.
+
+ThrottleIQ is not on the App Store yet. Email hello@blankframe.tech and we will tell you when it is.
 
 ---
 
@@ -579,7 +637,7 @@ URL: https://www.blankframe.tech/tracon/
 
 Air traffic control for your AI coding agents. TRACON watches every Claude Code and Antigravity session on your Mac, across all your Claude profiles, and shows each one as a flight on a radar. You see which agent is working, which one is waiting on you, and when two of them are editing the same file.
 
-Beta 0.1 · macOS · MIT licensed. [Download beta for macOS](https://github.com/the-abraar/TRACON/releases/tag/beta_0.1) · [Source on GitHub](https://github.com/the-abraar/TRACON)
+Beta 0.3 · macOS · Apache 2.0 licensed. [Download beta for macOS](https://github.com/the-abraar/TRACON/releases/tag/beta_0.3) · [Source on GitHub](https://github.com/the-abraar/TRACON)
 
 ### Why it exists
 
@@ -588,11 +646,13 @@ Running one agent is easy. Running several, across a few accounts and terminal t
 ### What it does today
 
 - Live fleet radar: one card per active session: callsign, plan, state, the tool running right now, subagents, burn rate and token totals.
-- Holding alerts: when a session stops to wait for you, its card pulses amber, a chime plays and your Mac shows a notification.
+- Holding alerts: when a session stops to wait for you, its card pulses amber. Switch alerts on once and a chime plays and your Mac shows a notification.
 - Collision warnings: two sessions writing the same file within five minutes get a red card, before it turns into a merge conflict.
 - Execution graph: open any session to see its turns, tool calls and subagents as a graph, with latency and token badges on each step.
 - Terminal too: run `tracon` for a live radar right in your terminal, or `tracon status` for a one-shot snapshot.
 - Many profiles, two runtimes: reads every Claude Code config folder on the machine plus Antigravity transcripts, side by side.
+
+Also in the beta: TRACON Hub, a plain-markdown list of owner and agent work shared across your repos, with a HUB tab in the Flight Deck. Set it up with `tracon setup`, then `/tracon:setup` in Claude Code.
 
 ### Answer from anywhere
 
@@ -606,7 +666,7 @@ Antigravity sessions show as holding but can only be answered at the Mac.
 
 ### Read-only, local only
 
-TRACON reads session transcripts from your Claude Code and Antigravity folders. It never writes to them and needs no changes to your CLI tools. The engine listens on 127.0.0.1, so the data stays on your machine. The one exception is opt-in: `tracon hooks install` adds two hooks to each profile's settings (with backups), and `tracon hooks uninstall` removes exactly those two.
+TRACON reads session transcripts from your Claude Code and Antigravity folders. It never writes to them and needs no changes to your CLI tools. The engine listens on 127.0.0.1, so the data stays on your machine. Changing a profile is opt-in: `tracon hooks install` adds two hooks to each profile's settings (with backups), and `tracon hooks uninstall` removes exactly those two. `tracon setup` adds the same hooks plus the TRACON plugin, starts TRACON at login, and installs a second login job that checks for due hub syncs (manual by default; an automatic schedule runs Claude Code and uses your tokens).
 
 ### Get the beta
 
@@ -614,7 +674,7 @@ With Homebrew (no Gatekeeper warning, picks the right chip):
 
     brew install the-abraar/tap/tracon && tracon
 
-Or download a zip from the [beta release](https://github.com/the-abraar/TRACON/releases/tag/beta_0.1): arm64 for Apple Silicon, x64 for Intel. It is one self-contained file, no Node or git needed.
+Or download a zip from the [beta release](https://github.com/the-abraar/TRACON/releases/tag/beta_0.3): arm64 for Apple Silicon, x64 for Intel. It is one self-contained file, no Node or git needed.
 
 1. Unzip it. The build isn't notarized yet, so run `xattr -d com.apple.quarantine tracon` once in that folder.
 2. `./tracon` opens the radar in your terminal. Press w for the browser Flight Deck, q to quit.
@@ -645,13 +705,32 @@ Your shoppers open a link, point their phone's front camera at themselves, and s
 
 URL: https://www.blankframe.tech/reserve-my-tokens/
 
-Status on the home page: Concept. The page is a concept preview.
+# ReserveMyTokens: the ledger worked, the workers could lie
 
-# An AI Capacity Cooperative.
+Post-mortem, not a product. ReserveMyTokens was stopped before launch: there is no network, no workers and no users, and credits never had cash value. The ledger rows and receipts on the page were exported by running the real coordinator code on a throwaway database with a scripted worker that replays one real Ollama job.
 
-Give when idle. Use when needed. Donate what matters. Turn your unused AI subscription and local compute into a shared public good.
+A lab project from October 2026: volunteers run a local open-weight model, a coordinator sends them prompts, and they earn test credits per completion token. The accounting held up under every race we threw at it. The project still had to stop, because a worker is paid on a number it reports itself, and nobody had asked for the capacity in the first place.
 
-The rest of the page is a "Live Network Status" dashboard that, as the page says, simulates a high-scale network. Its numbers (users, tokens, compute, settlements, open-source project routing) are simulated, not real usage, and are left out here.
+The page steps through one job as double-entry postings and lets the browser check the worker's signed receipt (Ed25519). The catch: the lying worker's receipt is valid too. A signature proves which worker made a claim, not that the claim is true. The lying worker returned an empty answer, signed a claim of 64 tokens, and the coordinator paid it 64, because the charge is min(reported tokens, max_tokens).
+
+### What the tests proved
+
+- Every ledger transaction sums to zero in integer units, and each write has a fixed idempotency key, so a retry is a no-op.
+- Two workers racing for one job: exactly one gets it. Six identical results fired at once: one settles, five are no-ops. A late result racing the lease timeout either settles or refunds, never both.
+- The whole backend suite passed on Postgres 15 (38 tests) and on SQLite (36, plus 2 Postgres-only skips), in normal and reversed file order. Removing the compare-and-set on results makes the race test fail.
+
+### Someone already runs this: AI Horde
+
+[AI Horde](https://github.com/Haidra-Org/AI-Horde) is a running, free, community-run service where volunteers' own GPUs earn kudos that "cannot be bought or sold" (accessed 2026-11-10). ReserveMyTokens was never deployed.
+
+### Why it stopped
+
+1. Terms came after the pitch. The first page offered to pool people's AI subscriptions. The provider terms, read three days later, bar sharing an account or handing over API keys. The only clean supply left was local open-weight models, which are cheap to get elsewhere.
+2. No one was asked. No consumer or donor interview happened before or during the build.
+3. Payouts rest on what the worker says.
+4. Prior art found late.
+
+The full write-up, with sources for every number: [LEARNINGS.md](https://github.com/the-abraar/ReserveMyTokens/blob/main/LEARNINGS.md).
 
 ---
 
@@ -666,7 +745,7 @@ One layer beneath the website.
 New ideas land here first. Once they mature, they move up to [Products](/#products).
 
 - **PoreDekho VTO** (Computer Vision, free pilot): Phone-camera try-on for earrings and necklaces, in the browser. Testing with Bangladeshi online jewellery sellers: free pilot. [See the pilot](/poredekho-vto/)
-- **ReserveMyTokens** (AI Infrastructure, concept): A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. [View preview](/reserve-my-tokens/)
+- **ReserveMyTokens** (Lab, stopped, never launched): A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves. [Read the post-mortem](/reserve-my-tokens/)
 - **FlowTrace** (Edge Analytics, experiment): Invisible local positioning and agentic analytics for physical venues, powered by passive BLE tracking. [View on GitHub](https://github.com/the-abraar/FlowTrace)
 - **Protiti** (Civic Tech, experiment): Protiti (প্রতীতি) — project for the DKC Fellowship 2026. [View project](/brand/protiti/)
 - **FretGPS** (Hardware, R&D): A positioning system for your fretboard: which string and fret every note came from, bends and mutes, as a live fret map. [View project](/fret-gps/)
@@ -755,6 +834,18 @@ Python 3.11 and ffmpeg. Record a riff on your phone and get ASCII tab or JSON no
     python fretmap.py ~/Downloads/riff.m4a             # any phone recording → ASCII tab
     python fretmap.py ~/Downloads/riff.m4a --around 7  # tell it roughly where your hand is
     python fretmap.py ~/Downloads/riff.m4a --json
+
+---
+
+## BD Soul Bike AR
+
+URL: https://www.blankframe.tech/ar/filter/
+
+# Which Bangladeshi bike are you?
+
+Head-tracked AR randomizer running locally in your browser. Open your mouth, blink, or tap to roll your motorcycle destiny. The page also has a mode without the camera. In-app browsers (Facebook, Instagram, Messenger) often block the camera, so open it in Chrome or Safari.
+
+On-device face tracking: your video stays strictly on your phone, nothing is uploaded. A self-hosted MediaPipe Face Landmarker runs locally in the browser. Data and bike photos come from [suggest.bike](https://suggest.bike/).
 
 ---
 
