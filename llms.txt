@@ -22,7 +22,7 @@ BlankFrame Technologies builds infrastructure that reduces human cognitive load:
 - [Taka Note Check](https://www.blankframe.tech/tools/taka-check/): Feel-tilt-hold checklist for spotting fake new-series ৳1000, ৳100, ৳50 and ৳20 notes, from Bangladesh Bank's guide. English and Bangla. Live tool.
 - [TRACON](https://www.blankframe.tech/tracon/): Local, read-only radar for Claude Code and Antigravity sessions on a Mac; flags sessions waiting on you and two sessions editing the same file. Beta, macOS.
 - [PoreDekho VTO](https://www.blankframe.tech/poredekho-vto/): Phone-camera try-on for earrings and necklaces in the browser, for Bangladeshi online jewellery sellers. Free pilot.
-- [ReserveMyTokens](https://www.blankframe.tech/reserve-my-tokens/): A community resource bank for AI developers: contribute unused tokens, borrow capacity later, or donate to open source. Concept.
+- [ReserveMyTokens](https://www.blankframe.tech/reserve-my-tokens/): A ledger for volunteers serving local AI models for test credits. Stopped before launch: the ledger held up, but workers were paid on token counts they reported themselves. Archived; the page is the post-mortem.
 
 ## Research
 
