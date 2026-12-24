@@ -329,7 +329,7 @@ If a rider goes down on an empty road, the first question is where they are and 
 
 - Live location link: share it from the ride screen. Family see your position in any browser, no app or account needed, and you can stop sharing at any time.
 - SafeQR: a QR with your blood group, allergies, conditions, medications and first emergency contact. Any phone camera reads it.
-- Crash detection, in testing: calibration data is collected only if a rider turns that on in Settings. Alerts come after it is proven on real rides.
+- Crash detection, in testing: the detector runs in shadow mode to collect calibration data. Alerts come after it is proven on real rides.
 
 ### More than a ride log.
 
