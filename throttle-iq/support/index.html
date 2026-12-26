@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support ThrottleIQ</title>
+<meta name="description" content="ThrottleIQ is free with no ads. If it helps you ride, you can chip in. Bangla and English.">
+<link rel="canonical" href="https://www.blankframe.tech/throttle-iq/support/">
+<link rel="icon" href="/throttle-iq/assets/app-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ThrottleIQ">
+<meta property="og:url" content="https://www.blankframe.tech/throttle-iq/support/">
+<meta property="og:title" content="Support ThrottleIQ">
+<meta property="og:description" content="ThrottleIQ is free with no ads. If it helps you ride, you can chip in. Bangla and English.">
+<meta property="og:image" content="https://www.blankframe.tech/throttle-iq/assets/feature_graphic.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --bg:#0D0D0D; --surf:#161616; --line:rgba(244,244,244,.12); --text:#F4F4F4; --sec:#B4B4B4; --mut:#8D8D8D; --lime:#C8FF3D; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Bengali",Helvetica,Arial,sans-serif; line-height:1.55; -webkit-font-smoothing:antialiased; }
+  main { max-width:480px; margin:0 auto; padding:24px 20px 40px; }
+  html[data-lang="en"] [lang="bn"], html[data-lang="bn"] [lang="en"] { display:none; }
+  html:not([data-lang]) [lang="en"] + [lang="bn"] { display:block; }
+  .top { display:flex; justify-content:flex-end; min-height:36px; }
+  #lang { background:none; border:1px solid var(--line); color:var(--text); border-radius:999px; padding:6px 16px; font:inherit; font-size:13px; cursor:pointer; }
+  header { text-align:center; }
+  header img { width:72px; height:72px; border-radius:18px; margin:8px 0 12px; }
+  h1 { font-size:28px; letter-spacing:-.5px; }
+  h2 { font-size:17px; margin:32px 0 8px; }
+  p { color:var(--sec); font-size:15px; }
+  .btn { display:block; padding:16px; border-radius:14px; font-size:17px; font-weight:700; text-align:center; text-decoration:none; }
+  .btn-primary { background:var(--lime); color:#0D0D0D; margin-top:20px; }
+  .btn-secondary { border:1px solid var(--line); color:var(--text); font-size:15px; margin-top:12px; }
+  .meta { text-align:center; font-size:13px; color:var(--mut); margin-top:10px; }
+  .shots { display:flex; gap:10px; margin-top:28px; }
+  .shots img { width:calc((100% - 20px)/3); height:auto; border-radius:14px; border:1px solid var(--line); }
+  ul { list-style:none; margin-top:28px; }
+  li { background:var(--surf); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin-bottom:10px; color:var(--sec); font-size:14px; }
+  li strong { display:block; color:var(--text); font-size:15px; }
+  footer { margin-top:32px; text-align:center; font-size:13px; color:var(--mut); }
+  footer a { color:var(--sec); }
+  .num { font-size:22px; font-weight:700; color:var(--text); letter-spacing:.5px; user-select:all; }
+  button.copy { background:none; border:1px solid var(--line); color:var(--text); border-radius:999px; padding:10px 16px; min-height:44px; font:inherit; font-size:14px; cursor:pointer; margin-top:8px; }
+</style>
+<!-- DRAFT: not linked, not published. Before publishing: put the real number and link in, remove noindex, then add the page to tools/visit-count, sitemap.xml, llms.txt and llms-full.txt (AGENTS.md section 1). Never link it from the Android app: Google Play has its own payment rules. -->
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/brand/motion.css">
+</head>
+<body>
+<main>
+  <div class="top"><button type="button" id="lang" hidden>বাংলা</button></div>
+  <header>
+    <img src="/throttle-iq/assets/app-icon.png" alt="" width="72" height="72">
+    <h1><span lang="en">Support ThrottleIQ</span><span lang="bn">ThrottleIQ-এর পাশে থাকুন</span></h1>
+    <p><span lang="en">ThrottleIQ is free, with no ads. One rider in Dhaka builds it. If it has helped you, you can help keep it going.</span><span lang="bn">ThrottleIQ ফ্রি, কোনো বিজ্ঞাপন নেই। ঢাকার একজন রাইডার এটা বানান। কাজে লাগলে, চালু রাখতে সাহায্য করতে পারেন।</span></p>
+  </header>
+
+  <section>
+    <h2><span lang="en">In Bangladesh: bKash</span><span lang="bn">বাংলাদেশ থেকে: বিকাশ</span></h2>
+    <p><span lang="en">Send Money to this number, any amount. Write “ThrottleIQ” as the reference.</span><span lang="bn">এই নম্বরে Send Money করুন, যেকোনো পরিমাণ। রেফারেন্সে “ThrottleIQ” লিখুন।</span></p>
+    <p class="num" id="bkash">[bKash NUMBER]</p>
+    <button type="button" class="copy" id="copy"><span lang="en">Copy number</span><span lang="bn">নম্বর কপি করুন</span></button>
+    <span role="status" id="copied"></span>
+  </section>
+
+  <section>
+    <h2><span lang="en">From anywhere else</span><span lang="bn">অন্য দেশ থেকে</span></h2>
+    <p><span lang="en">Pay by card, once or every month.</span><span lang="bn">কার্ডে দিন, একবার বা প্রতি মাসে।</span></p>
+    <a class="btn btn-primary" href="[SPONSOR LINK]"><span lang="en">Support by card</span><span lang="bn">কার্ডে সাহায্য করুন</span></a>
+  </section>
+
+  <section>
+    <h2><span lang="en">Where the money goes</span><span lang="bn">টাকা কোথায় যায়</span></h2>
+    <ul>
+      <li><span lang="en">Servers and storage: ride backup, photos and live links.</span><span lang="bn">সার্ভার আর স্টোরেজ: রাইড ব্যাকআপ, ছবি আর লাইভ লিংক।</span></li>
+      <li><span lang="en">An Apple developer account ($99 a year), so ThrottleIQ can come to the App Store.</span><span lang="bn">Apple ডেভেলপার অ্যাকাউন্ট (বছরে $99), যাতে ThrottleIQ App Store-এ আসতে পারে।</span></li>
+      <li><span lang="en">Time to fix bugs and build what riders ask for.</span><span lang="bn">সমস্যা ঠিক করার আর রাইডারদের চাওয়া জিনিস বানানোর সময়।</span></li>
+    </ul>
+    <p><span lang="en">Giving is optional and unlocks nothing: everyone gets the same app. It is not a charity donation, so there is no tax receipt.</span><span lang="bn">দেওয়া পুরোপুরি আপনার ইচ্ছা, এতে বাড়তি কিছু খোলে না: সবার অ্যাপ একই। এটা দাতব্য দান নয়, তাই ট্যাক্স রসিদ নেই।</span></p>
+  </section>
+
+  <section>
+    <h2><span lang="en">No money? You can still help</span><span lang="bn">টাকা ছাড়াও সাহায্য করতে পারেন</span></h2>
+    <ul>
+      <li><span lang="en">Rate the app on Google Play.</span><span lang="bn">Google Play-তে রেটিং দিন।</span></li>
+      <li><span lang="en">Add a garage you trust to Places.</span><span lang="bn">ভরসার একটা গ্যারেজ Places-এ যোগ করুন।</span></li>
+      <li><span lang="en">Invite the people you ride with.</span><span lang="bn">যাদের সাথে রাইড করেন, তাদের ডাকুন।</span></li>
+    </ul>
+    <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.bft.throttleiq"><span lang="en">Open Google Play</span><span lang="bn">Google Play খুলুন</span></a>
+  </section>
+
+  <footer>
+    <a href="/throttle-iq/"><span lang="en">About ThrottleIQ</span><span lang="bn">ThrottleIQ সম্পর্কে</span></a> ·
+    <a href="mailto:hello@blankframe.tech?subject=ThrottleIQ%20support">hello@blankframe.tech</a>
+    <p class="meta">BlankFrame Technologies · Dhaka</p>
+  </footer>
+</main>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var toggle = document.getElementById('lang');
+    function setLang(l) {
+      root.setAttribute('data-lang', l);
+      root.lang = l;
+      toggle.textContent = l === 'bn' ? 'English' : 'বাংলা';
+    }
+    setLang(/^bn/i.test(navigator.language || '') ? 'bn' : 'en');
+    toggle.hidden = false;
+    toggle.onclick = function () {
+      setLang(root.getAttribute('data-lang') === 'bn' ? 'en' : 'bn');
+    };
+    document.getElementById('copy').onclick = function () {
+      navigator.clipboard.writeText(document.getElementById('bkash').textContent).then(function () {
+        document.getElementById('copied').textContent = root.lang === 'bn' ? 'কপি হয়েছে' : 'Copied';
+      });
+    };
+  })();
+</script>
+<!-- GoatCounter Analytics (Privacy-friendly, 0 cookies) -->
+<script data-goatcounter="https://blankframe.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
